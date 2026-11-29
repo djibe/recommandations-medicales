@@ -10,7 +10,7 @@ auteurs = ["Jean-Baptiste FRON"]
 relecteur = "Pr B. HOUSSET (SPLF)"
 date = "2021-03-28T23:07:00+02:00"
 publishdate = "2021-04-14"
-lastmod = "2026-11-23"
+lastmod = "2026-11-29"
 specialites = ["pneumologie"]
 annees = "2027"
 sources = ["GOLD", "ERS", "HAS", "SPLF"]
@@ -29,14 +29,14 @@ todo = "PLAN D'ACTION - TargetCOPD, action plan <https://www.livingwellwithcopd.
 
 {{%article-summary%}}
 
-- La bronchopneumopathie chronique obstructive (BPCO) est une maladie respiratoire fréquente, grave et d'aggravation progressive, caractérisée par un trouble ventilatoire obstructif non réversible
-- {{< modal-btn modal-depistage-bpco >}}Dépister systématiquement les facteurs de risque de BPCO{{< /modal-btn >}} (tabagisme +20 PA, infections respiratoires récidivantes) et sevrage tabagique pour tout le monde
-- Le diagnostic de BPCO est spirométrique: VEMS/CV < 0,7 et non réversible. Le VEMS est le facteur pronostique majeur ({{< modal-btn modal-severite-bpco >}}classification GOLD{{< /modal-btn >}})
-- Le suivi des symptômes est facilité par le {{< modal-btn modal-score-caat >}}questionnaire CAAT™/CAT™{{< /modal-btn >}}, la dyspnée par le {{< modal-btn modal-score-mmrc >}}mMRC{{< /modal-btn >}}
+- La bronchopneumopathie chronique obstructive (BPCO) est une maladie respiratoire fréquente, grave et d'aggravation progressive, caractérisée par un trouble ventilatoire obstructif (TVO) non réversible
+- Dépister systématiquement les facteurs de risque de BPCO (tabagisme +20 PA, infections respiratoires récidivantes) ou repérer avec un questionnaire validé ([LFQ](/scores/lfq/), COPD-PS...) et sevrage tabagique pour tout le monde
+- Le diagnostic de BPCO est spirométrique: VEMS/CV < 0,7, non réversible. Le VEMS est le facteur pronostique majeur ({{< modal-btn modal-severite-bpco >}}classification GOLD{{< /modal-btn >}})
+- Le suivi des symptômes est facilité par le {{< modal-btn modal-score-caat >}}questionnaire CAAT™/CAT™{{< /modal-btn >}}, la dyspnée par le {{< modal-btn modal-score-mmrc >}}score mMRC{{< /modal-btn >}}
 - La prise en charge de la BPCO associe: spirométrie annuelle, bronchodilatateurs (ci-dessous), arrêt du tabac (facteur principal du déclin du VEMS), réhabilitation respiratoire, vaccinations (covid-19, grippe, {{< modal-btn modal-vaccin-pneumocoque >}}pneumocoque{{< /modal-btn >}}, VRS si +65 ans (NR)), activité physique et prévention cardiovasculaire
-- Le choix des bronchodilatateurs de longue durée d'action dépend du groupe GOLD ABE (tableau ci-dessous): {{< modal-btn modal-ttt-laba >}}LABA{{< /modal-btn >}} ou {{< modal-btn modal-ttt-lama >}}LAMA{{< /modal-btn >}}, {{< modal-btn modal-ttt-laba-lama >}}bithérapie LABA + LAMA{{< /modal-btn >}}, trithérapie {{< modal-btn modal-ttt-laba-lama-csi >}}LABA + LAMA + corticoïdes inhalés CSI{{< /modal-btn >}} (guidée par les EFR, les exacerbations)
-- En cas d'exacerbation: évaluation des paramètres vitaux, {{< modal-btn modal-ttt-bdca >}}bronchodilatateurs de courte durée{{< /modal-btn >}}, surveillance
-- La BPCO n'est pas une contre-indication aux bêtabloquants (*GOLD 2027*, *ESC 2016 IC*)
+- Le choix des bronchodilatateurs de longue durée d'action dépend du groupe GOLD ABE (tableau ci-dessous): {{< modal-btn modal-ttt-lama >}}LAMA{{< /modal-btn >}}, {{< modal-btn modal-ttt-laba-lama >}}bithérapie LABA + LAMA{{< /modal-btn >}}, trithérapie {{< modal-btn modal-ttt-laba-lama-csi >}}LABA + LAMA + corticoïdes inhalés CSI{{< /modal-btn >}} (guidée par les EFR, les exacerbations)
+- En cas d'exacerbation: critères d"hospitalisation, {{< modal-btn modal-ttt-bdca >}}bronchodilatateurs de courte durée d'action{{< /modal-btn >}}, surveillance
+- La BPCO n'est pas une contre-indication aux bêtabloquants (cardio-sélectifs de préférence -- *GOLD 2027*, *ESC 2026 HF*)
 
 Supports: [vidéos des techniques d'inhalation](https://splf.fr/videos-zephir/) ([autre set de vidéos](https://www.asthmaandlung.org.uk/living-with/inhaler-videos))
 
@@ -477,7 +477,7 @@ Mesures générales de prise en charge de la BPCO:
   Systématique, cf chapitre suivant.
 - Réévaluation de médicaments bronchoconstricteurs  
   - Ticagrélor, adénosine, latanoprost
-  - Absence de contre-indication aux bêtabloquants, préférer biso/méto-prolol ou nébivolol (*ESC 2016 IC*)
+  - Absence de contre-indication aux bêtabloquants, préférer bisoprolol, métoprolol, nébivolol (*GOLD 2027*, *ESC 2026 HF*)
 - Observance et [techniques de prises](https://splf.fr/videos-zephir/) de tous les traitements
 - Soutien psychologique
 - Personne de confiance
@@ -502,13 +502,12 @@ La [technique d'inhalation](https://splf.fr/videos-zephir/) (> 2/3 font des erre
 
 ### 2) Dyspnée persistante
 
-{{< modal-btn modal-ttt-laba >}}LABA{{< /modal-btn >}} ou {{< modal-btn modal-ttt-lama >}}LAMA{{< /modal-btn >}}.
+{{< modal-btn modal-ttt-lama >}}LAMA{{< /modal-btn >}}.
 
 Si insuffisant:
 
 - Vérifier l'observance et la [technique d'inhalation](https://splf.fr/videos-zephir/)
 - Essayer un autre dispositif d'inhalation voire une chambre d'inhalation (15-25 cL)
-- Changer de classe de bronchodilatateur
 
 ### 3) Dyspnée résistante
 
@@ -616,21 +615,20 @@ Reprendre régulièrement tous les points du *Traitement de fond* ainsi que les 
 {{% /collapse %}}
 {{%collapse "Prise en charge de la BPCO" "show" %}}
 
-{{< mermaid title="Prise en charge de la BPCO, diagnostique et thérapeutique. Dr JB Fron d'après SPLF, ERS et GOLD 2025" >}}
+{{< mermaid title="Prise en charge de la BPCO, diagnostique et thérapeutique. Dr JB Fron d'après GOLD 2027, SPLF, ERS" >}}
 graph TB
-  dépister["<b>Dépister</b><br>—<br>- Mini spiromètre<br>- Questionnaire GOLD<br>- ≥ 40 ans avec ≥ 1 parmi:<br>tabagisme, env. pollué,<br>chauffage charbon/bois,<br>exposition professionnelle,<br>toux chronique, expectorations,<br>dyspnée"]
+  dépister["<b>Dépister la BPCO</b><br>—<br>- Mini spiromètre<br>- ou questionnaire LFQ,<br> COPD-PS, ...<br>- +40 ans avec ≥ 1 parmi:<br>tabagisme, env. pollué,<br>chauffage charbon/bois,<br>exposition professionnelle,<br>toux chronique, expectorations,<br>dyspnée"]
   style dépister stroke:#4150f5, stroke-width:1px
-    dépister --> spirométrie("- Spirométrie avec test de réversibilité<br>—<br>- Évaluation dyspnée: CAAT™, échelle mMRC<br>- NFS, glycémie, lipides, Radio thorax<br>- Consultations pneumo et cardio")
-spirométrie -- TVO non réversible --> rhd("<b>Mesures générales</b><br>—<br>- Sevrage tabagique<br>- Vaccin covid-19, grippe, pneumo, VRS<br>- Activité physique<br>- Réadaptation respiratoire<br>- Équilibre diététique<br>- Traitement des comorbidités")
-  rhd --> bdca("Bronchodilatateur de courte durée<br>en cas de gêne")
-    bdca -- Dyspnée ou exacerbation --> bdla("Bronchodilatateur de longue durée:<br>LABA ou LAMA")
+    dépister --> spirométrie("<b>Spirométrie</b> avec test de réversibilité<br>—<br>- Évaluation dyspnée: CAAT™, échelle mMRC<br>- NFS, glycémie, lipides, Radio thorax<br>- Scanner thoracique<br>- Consultations pneumo et cardiologiques")
+spirométrie -- TVO non réversible --> rhd("<b>Mesures générales</b><br>—<br>- Sevrage tabagique<br>- Vaccin covid-19, grippe, pneumocoque, VRS<br>- Activité physique<br>- Réadaptation respiratoire<br>- Équilibre diététique<br>- Traitement des comorbidités")
+  rhd --> bdca("<b>Inhalateurs</b><br>—<br>Bronchodilatateur de courte durée<br>en cas de gêne")
+    bdca -- Dyspnée ou exacerbation --> bdla("Bronchodilatateur de longue durée:<br>LAMA")
 bdla -- Dyspnée ou exacerbation --> bitherapie(Bithérapie LABA + LAMA) -. Insuffisant .-> pneumologue(Avis pneumologique)
 spirométrie -- Diagnostic différentiel --> differentiel("- Asthme<br>- Cancer du poumon<br>- Tuberculose<br>- DDB et emphysème<br>- Insuff. cardiaque<br>- Pneumopathie interstitielle<br>- Mucoviscidose<br>- Idiopathique")
 {{< /mermaid >}}
 
 > Dyspnée persistante: {{< modal-btn modal-score-caat >}}Évaluation CAAT™{{< /modal-btn >}} ou {{< modal-btn modal-score-mmrc >}}échelle de dyspnée mMRC{{< /modal-btn >}}  
 {{< modal-btn modal-ttt-bdca >}}BDCA{{< /modal-btn >}} = bronchodilatateur de courte durée d'action  
-{{< modal-btn modal-ttt-laba >}}LABA{{< /modal-btn >}} = bêta2-agoniste de longue durée d'action  
 {{< modal-btn modal-ttt-lama >}}LAMA{{< /modal-btn >}} = anticholinergique de longue durée d'action  
 {{< modal-btn modal-ttt-laba-lama >}}Associations LABA + LAMA{{< /modal-btn >}}
 
