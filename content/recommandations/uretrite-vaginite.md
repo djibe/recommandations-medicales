@@ -8,7 +8,7 @@ synonyms = []
 auteurs = ["Jean-Baptiste FRON"]
 date = "2024-02-06T09:05:23+01:00"
 publishdate = "2025-01-05"
-lastmod = "2026-02-16"
+lastmod = "2026-11-27"
 specialites = ["gynécologie-obstétrique"]
 annees = "2025"
 sources = ["SPILF", "HAS", "SFD"]
@@ -55,8 +55,8 @@ Leucorrhées
 
 Vaginose bactérienne
 : Syndrome traduisant un déséquilibre de la flore vaginale avec remplacement des lactobacilles (flore de Döderlein) par des micro-organismes commensaux: anaérobies (*Mobiluncus sp* ...), *Mycoplasma hominis* et *Gardnerella vaginalis* dont la prolifération est responsable des symptômes (leucorrhées malodorantes).
-: Le diagnostic de vaginose est le plus souvent clinique.
-: Facteurs de risque de vaginose: toilette intravaginale, partenaires multiples et homosexualité.
+: Le diagnostic de vaginose est le plus souvent clinique. Elle est bénigne en dehors de la grossesse (prématurité, chorioamniotite, fausse couche spontanée, petit poids de naissance).
+: Facteurs de risque de vaginose: antibiotiques, toilette intravaginale, partenaires multiples et homosexualité.
 : ==Pas de traitement du partenaire ou d'une patiente asymptomatique (sauf trichomonose)== (ceci pourrait changer prochainement).
 
 Mycoplasmes
@@ -96,14 +96,23 @@ Un dépistage est recommandé chez la femme enceinte au premier trimestre en cas
 
 <!-- TODO: Atopobium spp, Sneathia spp-->
 
-### *Gardnerella vaginalis* et vaginite bactérienne (VB)
+### Infection à *Gardnerella vaginalis* et vaginite bactérienne (VB)
 
 > [!INFO]
 > [Métronidazole 500 mg](https://base-donnees-publique.medicaments.gouv.fr/medicament/60416081/extrait#tab-rcp) x 2/j pendant 7 jours (*SFD 2016*; possible [pendant la grossesse](https://www.lecrat.fr/10412/).)
 
-Leucorrhées malodorantes (odeur de poisson pourri) grisâtres fluides.
+**Leucorrhées malodorantes** (odeur de poisson pourri) **grisâtres** fluides, **clue-cells** à l'examen direct.
 
-### *Trichomonas vaginalis* (TV)
+#### Traitement des vaginoses bactériennes récidivantes
+
+En cas de vaginose récidivante, le traitement associé du partenaire est envisageable par (*[Vodstrcil L et al; NEJM 2025](https://pubmed.ncbi.nlm.nih.gov/40043236/)*):
+
+- métronidazole 400 mg x 2/j pendant 7 jours (500 mg seulement disponible en France)
+- clindamycine 2 % crème pendant 7 jours (1 % seulement disponible en France)
+
+L'efficacité des **probiotiques** vaginaux est limitée (*Cochrane*).
+
+### Infection à *Trichomonas vaginalis* (TV)
 
 Métronidazole 500 mg x 2/j pendant 7 jours
 {.alert .alert-info}
@@ -131,12 +140,14 @@ La prise en charge de la vaginite à *Trichomonas vaginalis* comprend:
 
 ### Mycoplasmes
 
-*M. hominis* a un rôle pathogène controversé et il n'est pas recommandé de le rechercher systématiquement.
+Pour *Mycoplasma genitalium*, voir *Traitement des urétrite et cervicite*.
+
+*Mycoplasma hominis* a un rôle pathogène controversé et il n'est pas recommandé de le rechercher systématiquement.
 
 {{% /collapse %}}
 {{%collapse "Traitement des urétrite et cervicite non compliquées" %}}
 
-Ceftriaxone 1g IM dose unique  
+Ceftriaxone 1 g IM dose unique  
 et doxycycline 100 mg x 2/j pendant 7 jours
 {.alert .alert-info}
 
@@ -171,9 +182,11 @@ En cas d'urétrite ou cervicite à *Mycoplasma genitalium* (Mg symptomatique san
 {{% /collapse %}}
 {{%sources%}}
 
+- [Wouters S. Le traitement du partenaire permet-il de prévenir les récidives de vaginose bactérienne ?. Minerva Analyse. 2026.](https://minerva-ebp.be/FR/Analysis/982)
 - [SPILF. Info-antibio N°107. 25/12/2025. (PDF)](https://www.infectiologie.com/UserFiles/File/spilf/atb/info-antibio/info-antibio-dureeatb.pdf)
 - [HAS, ANRS, CNS. Traitement curatif des personnes infectées par Mycoplasma genitalium. 2025.](https://www.has-sante.fr/jcms/p_3604652/fr/traitement-curatif-des-personnes-infectees-par-mycoplasma-genitalium)
 - [HAS, ANRS, CNS. Recommandations de prise en charge des personnes infectées par Neisseria gonorrhoeae. 2025.](https://www.has-sante.fr/jcms/p_3604670/fr/recommandations-de-prise-en-charge-des-personnes-infectees-par-neisseria-gonorrhoeae)
+- [HAS, ANRS, CNS. Traitement curatif des personnes infectées par Chlamydia trachomatis. 2025.](https://www.has-sante.fr/jcms/p_3604614/fr/traitement-curatif-des-personnes-infectees-par-chlamydia-trachomatis)
 - [HAS, SPILF. Choix et durée de l'antibiothérapie : Urétrites et cervicites non compliquées. 2025.](https://www.has-sante.fr/jcms/c_2038472/fr/choix-et-durees-d-antibiotherapies-uretrites-et-cervicites-non-compliquees)
 - [HAS, ANRS, CNS. Prise en charge du patient atteint d'infection à trichomonas vaginalis. 2024.](https://www.has-sante.fr/jcms/p_3562494/fr/prise-en-charge-du-patient-atteint-d-infection-a-trichomonas-vaginalis)
 - [CMIT. Infections sexuellement transmissibles (IST) : gonococcies, chlamydioses, syphilis, papillomavirus humains (HPV), trichomonose. Item 162. ECN.Pilly. 2023. (PDF)](https://www.infectiologie.com/UserFiles/File/pilly-etudiant/items-edition-2023/pilly-2023-item-162.pdf)
@@ -184,12 +197,12 @@ En cas d'urétrite ou cervicite à *Mycoplasma genitalium* (Mg symptomatique san
 - [Alcaraz I, et al; SFD. Trichomonose. Recommandations diagnostiques et thérapeutiques pour les Maladies Sexuellement transmissibles. 2016. (PDF)](https://www.sfdermato.org/upload/recommandations/trichomonose-c45b526c66838139b708515093a8be44.pdf)
 - [Vexiau-Robert D, et al; SFD. Leucorrhées. Recommandations diagnostiques et thérapeutiques pour les Maladies Sexuellement transmissibles. 2016. (PDF)](https://www.sfdermato.org/upload/recommandations/leucorrhees-c145eb55e49c2c5c6b7aa0e28b8a77ca.pdf)
 - [Janier M, et al. Gonococcie. Recommandations diagnostiques et thérapeutiques pour les Maladies Sexuellement transmissibles. 2016. (PDF)](https://www.sfdermato.org/upload/recommandations/gonococcie-8e5167e17549b4912a1f1a4b3011eda7.pdf)
+- [Senok  AC, et al. Probiotics for the treatment of bacterial vaginosis. Cochrane Database of Systematic Reviews. 2009.](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006289.pub2/full/fr)
+- [Bohbot JM; CNGOF. Vaginose bactérienne. Extrait des Mises à jour en Gynécologie Médicale. 2007. (PDF)](http://www.cngof.asso.fr/d_livres/2007_GM_141_bohbot.pdf)
 
 ### Bibliographie en attente
 
-- [HAS, ANRS, CNS. Traitement curatif des personnes infectées par Chlamydia trachomatis. 2025.](https://www.has-sante.fr/jcms/p_3604614/fr/traitement-curatif-des-personnes-infectees-par-chlamydia-trachomatis)
 - [Janier M, et al. MST et grossesse. Recommandations diagnostiques et thérapeutiques pour les Maladies Sexuellement transmissibles. 2016.](https://www.sfdermato.org/upload/recommandations/mst-et-grossesse-8d334c94352709631c8240d4ff4466b7.pdf)
-- [Bohbot JM; CNGOF. Vaginose bactérienne. Extrait des Mises à jour en Gynécologie Médicale. 2007. (PDF)](http://www.cngof.asso.fr/d_livres/2007_GM_141_bohbot.pdf)
 - Collège gynéco p234
 
 {{%/sources%}}

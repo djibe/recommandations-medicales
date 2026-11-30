@@ -477,7 +477,8 @@ Mesures générales de prise en charge de la BPCO:
   Systématique, cf chapitre suivant.
 - Réévaluation de médicaments bronchoconstricteurs  
   - Ticagrélor, adénosine, latanoprost
-  - Absence de contre-indication aux bêtabloquants, préférer bisoprolol, métoprolol, nébivolol (*GOLD 2027*, *ESC 2026 HF*)
+  - Absence de contre-indication aux bêtabloquants  
+    Préférer les bêtabloquants cardio-sélectifs bisoprolol, métoprolol, nébivolol (*GOLD 2027*, *ESC 2026 HF*).
 - Observance et [techniques de prises](https://splf.fr/videos-zephir/) de tous les traitements
 - Soutien psychologique
 - Personne de confiance
@@ -521,7 +522,7 @@ Si insuffisant:
 
 ### 4) Prescription initiale spécialisée
 
-Triple association si GOLD groupe E avec éosinophiles ≥ 100/µL: {{< modal-btn modal-ttt-laba-lama-csi >}}LABA + LAMA + CSI{{< /modal-btn >}}.
+Triple association si GOLD groupe E avec éosinophiles ≥ 100/µL: {{< modal-btn modal-ttt-laba-lama-csi >}}LABA + LAMA + CSI{{< /modal-btn >}} (ou {{< modal-btn modal-ttt-laba-lama >}}bithérapies LABA + LAMA{{< /modal-btn >}} + {{< modal-btn modal-ttt-csi >}}CSI{{< /modal-btn >}} | Alternative: {{< modal-btn modal-ttt-laba-csi >}}LABA + CSI{{< /modal-btn >}} +  {{< modal-btn modal-ttt-lama >}}LAMA{{< /modal-btn >}}).
 
 Arrêter le corticoïde inhalé en cas de [pneumonies]({{% relref "pneumonie-aigue-communautaire.md" %}}) ou d'autres effets indésirables.
 
@@ -750,9 +751,19 @@ spirométrie -- Diagnostic différentiel --> differentiel("- Asthme<br>- Cancer 
 {{< traitements/laba-lama >}}
 
 {{% /modal %}}
+{{% modal title="LABA + CSI inhalés" id="modal-ttt-laba-csi"%}}
+
+{{< traitements/laba-csi >}}
+
+{{% /modal %}}
 {{% modal title="Trithérapies inhalées" id="modal-ttt-laba-lama-csi"%}}
 
 {{< traitements/laba-lama-csi >}}
+
+{{% /modal %}}
+{{% modal title="Corticostéroïdes inhalés" id="modal-ttt-csi"%}}
+
+{{< traitements/csi >}}
 
 {{% /modal %}}
 {{% modal title="Vaccination anti-pneumococcique" id="modal-vaccin-pneumocoque"%}}

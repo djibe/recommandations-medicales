@@ -97,6 +97,11 @@ window.addEventListener('load', () => {
 {{< card-link-external title="Examens nécessaires pour la reconnaissance de certaines maladies professionnelles" url="https://www.ameli.fr/val-de-marne/content/liste-des-examens-medicaux-effectuer-en-cas-de-maladie-professionnelle" subtitle="par Ameli" >}}
 
 {{% /collapse %}}
+{{%collapse "FMC en ligne" %}}
+
+{{< card-link-external title="eLearning Maladies professionnelles : démarches et bonnes pratiques" url="https://www.elearning.ameli.fr/maladiesprosmedecins/" subtitle="Ameli">}}
+
+{{% /collapse %}}
 {{%sources%}}
 
 - Ameli Médecin. Maladies professionnelles : l'essentiel sur le certificat médical initial. 13/06/2025.
