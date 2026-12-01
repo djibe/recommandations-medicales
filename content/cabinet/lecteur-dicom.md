@@ -30,7 +30,7 @@ Ce lecteur d'imagerie DICOM préserve la confidentialité des informations en ut
     }
   }
 </script>
-<script type="module" src="https://cdn.jsdelivr.net/npm/dwv-simplistic@0.11.0/dist/dwvsimplistic.min.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/dwv-simplistic@0.10.0/dist/dwvsimplistic.min.js"></script>
 
 <dwv-simple showlegend loadfromwindowlocation class="d-block w-100" style="height: 512px; width: 512px;"></dwv-simple>
 
