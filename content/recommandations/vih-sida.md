@@ -19,7 +19,9 @@ sctid = "86406008"
 icd10 = ["B24", "B20", "B21", "B22", "B23", "Z21"]
 image = true
 imageSrc = "Photo de NIAID sur Foter.com"
-todo = "SEO, Le dépistage VHB - VHC - VIH doit être combiné (*AFEF*), relecture CNS, TPE, VIHclic, RT-PCR en urg, CAT en urgence TPE, https://cns.sante.fr/actualites/prise-en-charge-du-vih-recommandations-du-groupe-dexperts/, complications, depistage DT2, info transmission/guérison, méningo C 26 ans ?"
+rank = "false"
+writing = "false"
+todo = "Le dépistage VHB - VHC - VIH doit être combiné (*AFEF*), relecture CNS, TPE, VIHclic, RT-PCR en urg, CAT en urgence TPE, https://cns.sante.fr/actualites/prise-en-charge-du-vih-recommandations-du-groupe-dexperts/, complications, depistage DT2, info transmission/guérison, méningo C 26 ans ?"
 +++
 
 {{%article-summary%}}
@@ -94,11 +96,10 @@ VIH
 #### Le VIH en France
 
 - 166.000 personnes infectées
-- **Non diagnostiquées:** 24 800 personnes (2013)  
-  70 % d'hommes (2x moins de dépistage chez les hommes).  
-  +50 % vivraient dans les 3 régions à risque (voir plus bas).
-- **Incidence:** 5000 nouveaux cas par an (25-49 ans surtout)
-- **Stade de la maladie au diagnostic:** 43 % au stade tardif  
+- **Non diagnostiquées:** 8463 personnes (estimation 2025), dont 40 % HSH
+- **Incidence sur le territoire:** 3464 cas (2025)
+- **Diagnostics:** 4983 diagnostics cas par an (2025), 25-49 ans surtout, 54 % nés à l'étranger
+- **Stade de la maladie au diagnostic:** 12,4 % au stade tardif  
   {{%class%}}SIDA ou taux de CD4 ≤ 200/mm³.{{%/class%}}  
   Surtout chez UDI (55%) et hétérosexuels (né en France ou non).  
 - **Délai entre infection et diagnostic:** ~3 ans
@@ -449,7 +450,7 @@ Recommandations pour la prise en charge du patient traité par antirétroviral:
 
 {{< youtube id="6ZoucMzi0eE" title="Infections fongiques (Webinaires Actualités Infectiologie SOBEPIT/CMIT/SPILF)" >}}
 
-- [Santé Publique France. VIH/sida. 2025.](https://www.santepubliquefrance.fr/maladies-et-traumatismes/infections-sexuellement-transmissibles/vih-sida/donnees/)
+- [Santé Publique France. VIH/sida. 2026.](https://www.santepubliquefrance.fr/maladies-et-traumatismes/infections-sexuellement-transmissibles/vih-sida/donnees/)
 - [Mach F, et al. 2025 Focused Update of the 2019 ESC/EAS Guidelines for the management of dyslipidaemias. Eur Heart J. 2025.](https://academic.oup.com/eurheartj/article/46/42/4359/8234482)
 - [Kunkel A, et al. Dépistage et diagnostic du VIH et de trois infections sexuellement transmissibles bactériennes chez les jeunes en France, 2014-2023. Bull Epidemiol Hebd. 2025.](https://beh.santepubliquefrance.fr/beh/2025/19-20/2025_19-20_3.html)
 - [ANRS, CNS. Vaccination des personnes vivant avec le VIH (label HAS). 2025.](https://www.has-sante.fr/jcms/p_3635651/fr/vaccination-des-personnes-vivant-avec-le-vih)

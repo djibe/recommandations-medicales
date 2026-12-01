@@ -137,4 +137,8 @@ graph TB
 - [Collège Français des Chirurgiens Orthopédistes et Traumatologues. Suivi d'un nourrisson, d'un enfant, et d'un adolescent normal. Dépistage des anomalies orthopédiques. Orthopédie Traumatologie. 3e édition. 2020. (PDF)](https://www.sofcot.fr/sites/www.sofcot.fr/files/medias/documents/CollegeOrthop%C3%A9dieTraumatologieELLIPSES%203%C3%A8me%20%C3%A9dition.pdf)
 - [Docquier PL. Troubles statiques des membres inférieurs de l'enfant : genu varum et genu valgum : quand s'inquiéter ?. La Revue de la Médecine Générale. n°334. 2016. (PDF)](https://www.ssmg.be/images/ssmg/files/RMG/334/RMG334_06-09.pdf)
 
+### Bibliographie en attente
+
+- [Amouroux C, et al; Filière de santé OSCAR. Les Clés du Diagnostic. 2025.](https://clesdudiagnostic.fr/cles-du-diagnostic/deformation-des-membres-inferieurs-chez-lenfant/)
+
 {{%/sources%}}

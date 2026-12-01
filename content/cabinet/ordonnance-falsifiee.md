@@ -6,8 +6,8 @@ description = "Ordonnances falsifiées du médecin: procédures à réaliser. Po
 auteurs = ["Jean-Baptiste FRON"]
 date = "2025-09-02T19:20:00+02:00"
 publishdate = "2025-09-03"
-lastmod = "2025-09-03"
-annees = "2025"
+lastmod = "2026-12-01"
+annees = "2026"
 sources = []
 tags = []
 image = true
@@ -53,8 +53,19 @@ Le signalement est obligatoire pour toute ordonnance falsifiée pour pharmacodé
 1. Compléter le formulaire **ANSM** [Déclaration obligatoire d'un cas de pharmacodépendance grave ou d'abus grave d'une substance, plante, médicament ou tout autre produit ayant un effet psychoactif (docx)](https://ansm.sante.fr/uploads/2020/10/20/stupsy-signalement-pharmacodependance-mai2012.docx)
 2. L'envoyer au CEIP-A régional ([annuaire](https://ansm.sante.fr/page/liste-des-centres-devaluation-et-dinformation-sur-la-pharmacodependance-addictovigilance-ceip-a))
 
+## Médicaments les plus détournés {.mt-5}
+
+En 2025, selon l'[observatoire OSIAP](https://addictovigilance.fr), les 5 médicaments les plus détournés étaient par ordre de fréquence:
+
+1. Tramadol
+2. Paracétamol
+3. Codéine
+4. Prégabaline
+5. Alprazolam
+
 ## Sources {.mt-5}
 
-- [ANSM. Comment déclarer si vous êtes professionnel de santé ?. 05/08/2025.](https://ansm.sante.fr/documents/reference/declarer-un-effet-indesirable/comment-declarer-si-vous-etes-professionnel-de-sante)
+- [Addictovigilance. Le programme national d'addictovigilance OSIAP a 25 ans : quel bilan de la surveillance des ordonnances suspectes en France ?. Bulletin n°30. 2026. (PDF)](https://sfpt-fr.org/images/documents/Bulletin_Addictovigilance_OSIAP_N30_novembre_2026.pdf)
+- [ANSM. Comment déclarer si vous êtes professionnel de santé ?. 23/06/2026.](https://ansm.sante.fr/documents/reference/declarer-un-effet-indesirable/comment-declarer-si-vous-etes-professionnel-de-sante)
 - [CNOM. Une ordonnance, pour quoi faire ?. 2019.](https://www.conseil-national.medecin.fr/medecin/exercice/gerer-ordonnances)
 - [CDOM Maine-et-Loire. Falsifications et vols d'ordonnances.](https://conseil49.ordre.medecin.fr/falsifications-et-vols-dordonnances)

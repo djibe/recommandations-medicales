@@ -326,6 +326,7 @@ Mesures hygiéno-diététiques pour la prise en charge de l'insuffisance cardiaq
   - Dépister des [apnées du sommeil]({{% relref "syndrome-apnees-obstructives-sommeil.md" %}})
   - Mesure systématique de l'**IPS** (*ESC 2017 LEAD*)
   - Permis de conduire: interdit si NYHA IV, NYHA III sur avis spécialisé
+  - Séjour en haute altitude: consultation d'altitude avant le séjour
 - Comorbidités
   - [Obésité]({{% relref "obesite-adulte.md" %}}): prise en charge spécifique, chirurgie bariatrique peut être considérée ≥ 35 kg/m²
   - {{< modal-btn modal-depistage-bpco >}}Dépister une BPCO{{< /modal-btn >}}
@@ -612,7 +613,7 @@ style ICFEd stroke:#4150f5, stroke-width:1px
 - [Fervers B, et al; Santé Publique France. Indications d'un programme d'activité physique, en complément au traitement médical. BEH. 2020.](https://www.santepubliquefrance.fr/determinants-de-sante/nutrition-et-activite-physique/documents/article/indications-d-un-programme-d-activite-physique-en-complement-au-traitement-medical)
 - Collège National des Enseignants de Cardiologie. Insuffisance cardiaque. Item 232 UE8. Cardiologie 2e édition. 2019.
 - [Santé Publique France. Insuffisance cardiaque. 17/06/2019.](https://www.santepubliquefrance.fr/maladies-et-traumatismes/maladies-cardiovasculaires-et-accident-vasculaire-cerebral/insuffisance-cardiaque)
-- {{< references/esc-hta >}}
+- [Commission médicale de la fédération française de la montagne et de l'escalade. Pathologies chroniques et séjour en altitude : Recommandations pour le médecin généraliste. 2019. (PDF)](https://www.ffme.fr/wp-content/uploads/2019/06/recommandations-bonne-pratique.pdf) (ffme)
 - [SFC. Recommandations de la Société Française de Cardiologie pour les épreuves d'effort. 2018.](https://sfcardio.fr/publication/recommandations-pour-les-epreuves-deffort)
 - [HAS. Insuffisance cardiaque. Guide du parcours de soins. 2014.](https://www.has-sante.fr/jcms/c_1242988/fr/guide-parcours-de-soins-insuffisance-cardiaque)
 - [Lainscak M, et al. Self-care management of heart failure: practical recommendations from the Patient Care Committee of the Heart Failure Association of the European Society of Cardiology. European Journal of Heart Failure. 2014.](https://onlinelibrary.wiley.com/doi/full/10.1093/eurjhf/hfq219)

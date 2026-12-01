@@ -127,7 +127,7 @@ CNGOF
 : Collège national des gynécologues et obstétriciens français
 
 HCSP
-: Haut Conseil de la santé publique.
+: Haut Conseil de la santé publique
 
 SEDEN
 : systèmes électroniques de délivrance de la nicotine (ou cigarette électronique - CE)
