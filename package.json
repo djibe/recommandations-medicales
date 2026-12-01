@@ -57,7 +57,7 @@
     "cli-real-favicon": "^0.0.9",
     "cross-env": "^10.1.0",
     "dwv": "0.37.0",
-    "dwv-simplistic": "^0.10.0",
+    "dwv-simplistic": "^0.11.0",
     "hint": "^7.1.13",
     "html-validate": "^11.6.2",
     "hugo-extended": "^0.166.0",
