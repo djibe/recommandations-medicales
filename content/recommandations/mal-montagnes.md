@@ -15,18 +15,24 @@ tags = ["céphalées", "dyspnée"]
 english = ["Acute mountain sickness"]
 sctid = "78590007"
 icd10 = ["T70.2", "W94"]
-draft = true
 image = true
 imageSrc = "Le mal des montagnes. muhammad.abdullah / Magnific"
 rank = "false"
 writing = "ok"
-todo = "summary > liens > newsletter > flow > Kanban"
+todo = "flow"
 +++
 
 {{%article-summary%}}
 
-- 
-TODO: (at the end)
+- Le mal des montagnes, ensemble des troubles liés au défaut d'acclimatation à l'altitude, intervient rapidement (6 à 12 heures) après une arrivée sans transition en haute altitude (2500-3000 mètres) ou au-delà lors d'ascensions rapides (300-500 m/jour)
+- La prévention du mal des montagnes comprend:
+  - La vérification des comorbidités, le renoncement des sujets à risque (nourrisson, femme enceinte, malade)
+  - Ne pas monter trop vite, trop haut, dormir bas
+  - Maintenir une bonne hydratation
+  - L'acétazolamide en cas de situations à risque ...
+- Le mal aigu des montagnes (MAM) se présente sous forme de céphalées, insomnie, anorexie et nausées. Le traitement est l'arrêt de l'ascension et selon la sévérité la redescente voire un traitement par acétazolamide ou dexaméthasone
+- L'œdème cérébral de haute altitude (OCHA) est une urgence avec confusion, somnolence, ataxie. Le traitement est la redescente immédiate, la dexaméthasone et l'oxygénothérapie
+- L'œdème pulmonaire de haute altitude (OPHA) est une urgence avec dyspnée, orthopnée, toux sèche puis mousseuse. Traitement similaire à l'œdème cérébral avec en complément la nifédipine
 
 {{%/article-summary%}}
 {{%collapse "Définition" %}}
@@ -81,11 +87,12 @@ Les **symptômes** du mal aigu des montagnes surviennent après un intervalle li
   - Les symptômes régressent dès le retour à une altitude inférieure.
 - Signes et symptômes de l'œdème cérébral de haute altitude (OCHA, urgence vitale):
   - **Céphalées**
-  - Confusion voire coma
+  - Confusion
+  - Somnolence voire coma
   - Ataxie
 - Signes et symptômes de l'œdème pulmonaire de haute altitude (OPHA, urgence vitale):
   - **Dyspnée**, orthopnée, détresse respiratoire
-  - Toux sèche puis expectorations mousseuse blanchâtre puis rosée
+  - Toux sèche puis expectorations mousseuses blanchâtres puis rosées
   - {{< clinique/detresse-respiratoire >}}
 
 ### Examen clinique
