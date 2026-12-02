@@ -1,0 +1,255 @@
+
+<div id="score-madrs">
+  <p>
+    L'échelle <dfn><abbr title="Montgomery-Asberg Depression Rating Scale">MADRS</abbr></dfn> (Montgomery-Asberg Depression Rating Scale, échelle de dépression de Montgomery et Asberg)
+    est un score de référence, validé pour l’hétéro-évaluation de la sévérité de la dépression et apprécier son évolution.
+  </p>
+  <p>
+    Chaque item est coté de 0 à 6. Les valeurs paires (0, 2, 4 et 6)
+    correspondent aux repères définis de l'échelle. Les valeurs
+    impaires (1, 3 et 5) correspondent à des niveaux intermédiaires,
+    à utiliser selon l'appréciation clinique.
+  </p>
+  <p>Score maximal : 60 points.</p>
+  <hr>
+  <div id="madrs-items"></div>
+  <div class="alert bg-light d-flex my-md-4">
+    <div class="d-flex flex-column align-items-center justify-content-evenly">
+      <p class="typography-overline score-output-title">Score MADRS</p>
+      <output class="score-output" id="madrsScore">-</output>
+      <small>/ 60</small>
+    </div>
+    <p id="madrsText" class="lead m-auto">
+      Veuillez coter les 10 items
+    </p>
+    <button type="button" id="copyMadrsBtn" class="btn btn-outline-primary m-3" disabled="">
+      Copier le bilan
+    </button>
+  </div>
+  <p id="madrsSuicideAlert" class="alert alert-warning mt-3" hidden>
+    <strong>Attention :</strong> une cotation positive à l'item
+    « Pensées suicidaires » nécessite une évaluation clinique
+    spécifique du risque suicidaire, indépendamment du score total.
+  </p>
+</div>
+<blockquote class="blockquote">
+  <p class="small">
+    <a href="https://pubmed.ncbi.nlm.nih.gov/444788/" rel="externel nofollow noopener">Montgomery SA, Asberg M. A new depression scale designed to be sensitive to change.
+      Br J Psychiatry. 1979;134:382-389. doi:10.1192/bjp.134.4.382</a>
+  </p>
+</blockquote>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const madrsItems = [
+    {
+      title: 'Tristesse apparente',
+      description: 'Évaluer l’abattement et le désespoir visibles dans le discours, l’expression faciale ou la posture, ainsi que la capacité à retrouver une expression plus positive.',
+      anchors: {
+        0: 'Pas de tristesse visible.',
+        2: 'Semble abattu mais retrouve facilement une expression positive.',
+        4: 'Paraît triste et malheureux la plupart du temps.',
+        6: 'Semble constamment très malheureux ou profondément abattu.'
+      }
+    },
+    {
+      title: 'Tristesse décrite',
+      description: 'Évaluer l’humeur dépressive rapportée par le patient, même si elle ne se manifeste pas extérieurement. Tenir compte de son intensité, de sa durée et de son influence par les circonstances.',
+      anchors: {
+        0: 'Tristesse occasionnelle et adaptée aux circonstances.',
+        2: 'Tristesse présente mais amélioration facile de l’humeur.',
+        4: 'Tristesse persistante, encore influencée par les événements extérieurs.',
+        6: 'Tristesse continue, sentiment permanent de misère ou de découragement.'
+      }
+    },
+    {
+      title: 'Tension intérieure',
+      description: 'Évaluer l’inconfort psychique, l’irritabilité, la tension mentale, l’anxiété et les manifestations de panique. Tenir compte de leur intensité, fréquence et durée.',
+      anchors: {
+        0: 'Calme, avec seulement quelques tensions passagères.',
+        2: 'Sentiments occasionnels d’irritabilité ou d’inconfort.',
+        4: 'Tension intérieure persistante ou épisodes de panique difficilement contrôlables.',
+        6: 'Angoisse ou panique incessante et irrépressible.'
+      }
+    },
+    {
+      title: 'Réduction du sommeil',
+      description: 'Évaluer la durée et la qualité du sommeil par rapport aux habitudes habituelles du patient lorsqu’il va bien.',
+      anchors: {
+        0: 'Dort comme à son habitude.',
+        2: 'Légères difficultés d’endormissement ou sommeil un peu diminué et moins réparateur.',
+        4: 'Difficultés de sommeil modérées.',
+        6: 'Sommeil réduit ou interrompu pendant au moins deux heures.'
+      }
+    },
+    {
+      title: 'Réduction de l’appétit',
+      description: 'Évaluer la diminution de l’appétit par rapport à l’état habituel, notamment la perte d’envie de manger et la nécessité de se forcer.',
+      anchors: {
+        0: 'Appétit normal ou augmenté.',
+        2: 'Légère diminution de l’appétit.',
+        4: 'Absence d’appétit, les aliments ont perdu leur goût.',
+        6: 'Doit être encouragé ou persuadé pour parvenir à manger.'
+      }
+    },
+    {
+      title: 'Difficultés de concentration',
+      description: 'Évaluer les difficultés à rassembler ses pensées et à maintenir son attention, ainsi que leur retentissement fonctionnel.',
+      anchors: {
+        0: 'Aucune difficulté de concentration.',
+        2: 'Difficultés occasionnelles à organiser ses pensées.',
+        4: 'Concentration difficile, avec diminution des capacités de lecture ou de conversation.',
+        6: 'Incapacité à lire ou à converser sans grande difficulté.'
+      }
+    },
+    {
+      title: 'Lassitude',
+      description: 'Évaluer les difficultés à démarrer les activités et le ralentissement dans leur réalisation au quotidien.',
+      anchors: {
+        0: 'Presque aucune difficulté à commencer les activités.',
+        2: 'Difficultés à commencer les activités.',
+        4: 'Les activités routinières simples demandent un effort important.',
+        6: 'Lassitude complète, incapacité à réaliser quoi que ce soit sans aide.'
+      }
+    },
+    {
+      title: 'Incapacité à ressentir',
+      description: 'Évaluer la diminution de l’intérêt pour l’environnement, les activités habituellement plaisantes et la capacité à éprouver des émotions.',
+      anchors: {
+        0: 'Intérêt normal pour l’environnement et les autres.',
+        2: 'Diminution de la capacité à apprécier les centres d’intérêt habituels.',
+        4: 'Perte d’intérêt pour l’environnement et diminution des sentiments envers les proches.',
+        6: 'Paralysie émotionnelle, incapacité à ressentir les émotions habituelles, même envers les proches.'
+      }
+    },
+    {
+      title: 'Pensées pessimistes',
+      description: 'Évaluer les pensées de culpabilité, d’infériorité, d’autodépréciation, de remords et les idées de ruine.',
+      anchors: {
+        0: 'Aucune pensée pessimiste.',
+        2: 'Idées fluctuantes d’échec, autocritique ou dévalorisation personnelle.',
+        4: 'Auto-accusations persistantes ou culpabilité encore rationnelle, avec pessimisme croissant concernant l’avenir.',
+        6: 'Idées délirantes de ruine ou de culpabilité irréparable, avec auto-accusations absurdes et inébranlables.'
+      }
+    },
+    {
+      title: 'Pensées suicidaires',
+      description: 'Évaluer le sentiment que la vie ne vaut pas la peine d’être vécue, les idées de mort, les pensées suicidaires et la préparation éventuelle d’un passage à l’acte. Les tentatives antérieures ne doivent pas influencer directement cette cotation.',
+      anchors: {
+        0: 'Apprécie la vie ou la prend comme elle vient.',
+        2: 'Fatigue de vivre, avec des pensées suicidaires uniquement passagères.',
+        4: 'Pense qu’il serait préférable d’être mort. Idées suicidaires habituelles, suicide envisagé comme une possibilité, sans plan ni intention précise.',
+        6: 'Plans explicites de suicide dès qu’une occasion se présente, avec préparation active.'
+      }
+    }
+  ];
+  const container = document.getElementById('score-madrs');
+  const itemsContainer = document.getElementById('madrs-items');
+  const scoreMadrs = document.getElementById('madrsScore');
+  const textMadrs = document.getElementById('madrsText');
+  const suicideAlert = document.getElementById('madrsSuicideAlert');
+  const copyMadrsBtn = document.getElementById('copyMadrsBtn');
+  const renderMadrsItems = () => {
+    itemsContainer.innerHTML = madrsItems.map((item, index) => {
+      const number = index + 1;
+      let radios = '';
+      let anchors = '';
+      for (let score = 0; score <= 6; score++) {
+        const inputId = 'madrs' + number + '-' + score;
+        radios +=
+          '<input type="radio" id="' + inputId +
+          '" name="madrs' + number +
+          '" class="d-input-none" value="' + score + '"' +
+          (score === 0 ? ' required' : '') +
+          '>' +
+          '<label for="' + inputId +
+          '" class="chip chip-action chip-sm chip-choice">' +
+          score +
+          '</label>';
+      }
+      [0, 2, 4, 6].forEach(score => {
+        anchors +=
+          '<li><strong>' + score + ' :</strong> ' +
+          item.anchors[score] +
+          '</li>';
+      });
+      return `
+        <fieldset class="mb-4">
+          <legend>${number}. ${item.title}</legend>
+          <p>${item.description}</p>
+          <div class="d-flex flex-wrap gap-2">
+            ${radios}
+          </div>
+          <ul class="typography-body-2 text-black-secondary mt-3">
+            ${anchors}
+          </ul>
+        </fieldset>
+      `;
+    }).join('');
+  };
+  const calcMadrs = () => {
+    const elemsChecked = container.querySelectorAll(
+      'input[type="radio"]:checked'
+    );
+    if (elemsChecked.length !== madrsItems.length) {
+      const remaining = madrsItems.length - elemsChecked.length;
+      scoreMadrs.textContent = '-';
+      textMadrs.textContent = remaining === 1
+        ? 'Veuillez encore coter 1 item.'
+        : 'Veuillez coter les ' + remaining + ' items restants.';
+      copyMadrsBtn.disabled = true;
+      suicideAlert.hidden = true;
+      return;
+    }
+    let score = 0;
+    elemsChecked.forEach(elem => {
+      score += parseInt(elem.value, 10);
+    });
+    scoreMadrs.textContent = score;
+    textMadrs.textContent = 'Score total : ' + score + ' / 60';
+    const suicideScore = parseInt(
+      container.querySelector('input[name="madrs10"]:checked').value,
+      10
+    );
+    suicideAlert.hidden = suicideScore === 0;
+    copyMadrsBtn.disabled = false;
+  };
+  copyMadrsBtn.addEventListener('click', async () => {
+  const selectedScores = madrsItems.map((item, index) => {
+    const selected = container.querySelector(
+      'input[name="madrs' + (index + 1) + '"]:checked'
+    );
+    return {
+      title: item.title,
+      score: parseInt(selected.value, 10)
+    };
+  });
+  const total = selectedScores.reduce(
+    (sum, item) => sum + item.score,
+    0
+  );
+  const itemsText = selectedScores.map((item, index) =>
+    (index + 1) + '. ' + item.title + ' : ' + item.score
+  ).join('\n');
+  const report =
+    'Score de dépression MADRS : ' + total + '/60\n' +
+    '---\n' +
+    itemsText;
+  try {
+    await navigator.clipboard.writeText(report);
+    const originalText = copyMadrsBtn.textContent;
+    copyMadrsBtn.textContent = 'Bilan copié';
+    setTimeout(() => {
+      copyMadrsBtn.textContent = originalText;
+    }, 2000);
+  } catch (error) {
+    console.error('Erreur lors de la copie du bilan :', error);
+  }
+  });
+  renderMadrsItems();
+  container.addEventListener('change', event => {
+    if (event.target.matches('input[type="radio"]')) {
+      calcMadrs();
+    }
+  });
+});
+</script>

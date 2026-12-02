@@ -147,7 +147,7 @@ En **gras**, échelles pouvant donner lieu à la [cotation annuelle ALQP003]({{%
 - {{< modal-btn modal-phq9 >}}Questionnaire PHQ-9{{< /modal-btn >}}
 - [Échelle d'Hamilton]({{% relref "hamilton.md" %}}) (HDRS ou HAM-D, suivi de l'évolution ++)
 - **[Échelle de dépression de Beck]({{% relref "beck.md" %}})** (auto-questionnaire)
-- **[Échelle MADRS](https://www.psychiaclic.fr/media/pages/ressources/ressource-lien/82949d2960-1633341129/madrs.pdf)** (Montgomery Asberg depression rating Scale)
+- **[Échelle MADRS]({{% relref "madrs.md" %}})** (Montgomery Asberg depression rating Scale)
 
 </div>
 </div>

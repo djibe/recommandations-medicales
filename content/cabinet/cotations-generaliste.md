@@ -185,7 +185,7 @@ Pour les sutures, voir la [fiche Omniprat](https://omniprat.org/fiches-pratiques
 | ----------- | ----------- | -------------: |
 | + DEQP003   | ECG 12 dérivations | 14,52   |
 | + JKHD001   | Frottis cervico-vaginal | 12,73 |
-| ALQP003     | Test standardisé d'évaluation d'une dépression: [Hamilton]({{% relref "hamilton.md" %}}),<br> Beck, MADRS, MMPI et STAI (max 1/an) | 69,12 |
+| ALQP003     | Test standardisé d'évaluation d'une dépression: [Hamilton]({{% relref "hamilton.md" %}}),<br> [Beck]({{% relref "beck.md" %}}), [MADRS]({{% relref "madrs.md" %}}), MMPI et STAI (max 1/an) | 69,12 |
 | ALQP006     | Test standardisé d'évaluation d'un déficit cognitif: [MMSE](https://www.has-sante.fr/upload/docs/application/pdf/2012-04/mmse.pdf),<br> {{< scores/moca >}}, GP-COG, MIS, Codex, 5 mots de Dubois (max 1/an) | 69,12 |
 | JKLD001     | Pose d'un stérilet | 38,40 |
 | JKKD001     | Changement d'un stérilet | 38,40 |
