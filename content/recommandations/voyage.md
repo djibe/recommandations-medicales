@@ -145,19 +145,7 @@ Les tatouages éphémères noirs exposent au risque de dermite de contact.
 
 ### Haute altitude
 
-La haute altitude est déconseillée chez le nourrisson (mort subite augmentée après 1600 m -- [fiche bébé en altitude](https://www.ffme.fr/wp-content/uploads/2019/06/bebe-altitude.pdf)). Chez l'adulte, au-delà 3500 mètres, la vitesse d'ascension maximale est de 400 mètres par jour.
-
-Symptômes du mal aigu des montagnes (après 4 à 8 heures d'intervalle libre, en général au-dessus de 3500 mètres): **céphalées** (96%), insomnie (70%), anorexie (38%), nausées (35%), œdèmes. Les symptômes régressent dès le retour à une altitude inférieure.
-
-#### Prévention du Mal Aigu des Montagnes (MAM ou mal des montagnes)
-
-- Ne pas monter trop vite, trop haut
-- Bonne hydratation
-- [Acétazolamide](https://base-donnees-publique.medicaments.gouv.fr/medicament/68693244/extrait#tab-rcp) (Diamox, gén), 2 jours avant l'arrivée en haute montagne et poursuivi 2 jours après le point culminant si la descente n'est pas effectuée rapidement  
-  125 mg matin et début d'après-midi (+80 kg: 250 mg; enfant: 2,5-5 mg/kg/j en 2 prises et max 125 mg/prise) sauf contre-indication aux sulfamides (alternative: dexaméthasone 4 mg x 2/j).
-- [Fiche info MAM (PDF)](https://www.ffme.fr/wp-content/uploads/2019/06/mal-aigu-montagne.pdf)
-
-Sources *HCSP* et *SMV*. Pour plus d'information, voir *Derstine et al* dans les *Sources*.
+Voir [Mal des montagnes]({{% relref "mal-montagnes.md" %}})
 
 ### Protection contre les animaux
 
@@ -366,7 +354,6 @@ N'ont pas démontré d'efficacité: gingembre, homéopathie, acupressure du poin
 
 ### Bibliographie en attente
 
-- [Derstine M, et al. Prevention, Diagnosis, and Treatment of Acute Altitude Illness. JAMA. 2024.](https://jamanetwork.com/journals/jama/article-abstract/2825331)
 - [Société de Médecine des Voyages. Articles et fiches guides.](https://www.medecine-voyages.fr/les-articles-et-fiches-guides/)
 
 {{%/sources%}}
