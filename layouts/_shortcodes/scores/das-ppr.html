@@ -1,0 +1,255 @@
+
+<div class="my-4" id="score-das-ppr">
+  <p>
+    Le <dfn><abbr title="Disease Activity Score for Polymyalgia Rheumatica">DAS-PPR</abbr></dfn>
+    (Disease Activity Score for Polymyalgia Rheumatica)
+    est un score de référence, recommandé pour évaluer l’activité inflammatoire de la
+    pseudopolyarthrite rhizomélique (PPR).
+  </p>
+    <div class="form-group floating-label textfield-box form-ripple w-50">
+      <label for="dasPprPain">EVA</label>
+      <input type="number" id="dasPprPain" class="form-control"
+        min="0" max="10" required>
+      <small class="form-text text-muted">
+        Échelle visuelle analogique (0 à 10).
+      </small>
+    </div>
+  <fieldset class="mt-4">
+    <legend>Paramètre inflammatoire</legend>
+    <input type="radio" id="dasPprMarkerCRP"
+      name="dasPprMarker" class="d-input-none"
+      value="crp" checked>
+    <label for="dasPprMarkerCRP"
+      class="chip chip-action chip-sm chip-choice">CRP</label>
+    <input type="radio" id="dasPprMarkerVS"
+      name="dasPprMarker" class="d-input-none"
+      value="vs">
+    <label for="dasPprMarkerVS"
+      class="chip chip-action chip-sm chip-choice">VS</label>
+    <div class="form-group floating-label textfield-box form-ripple w-50 mt-3">
+      <label for="dasPprMarkerValue" id="dasPprMarkerLabel">
+        CRP (mg/dL)
+      </label>
+      <input type="number" id="dasPprMarkerValue"
+        class="form-control" min="0" step="any"
+        required>
+      <small class="form-text text-muted" id="dasPprMarkerHelp">
+        CRP en mg/dL (5 mg/L = 0,5 mg/dL).
+      </small>
+    </div>
+  </fieldset>
+  <fieldset>
+    <div class="form-group floating-label textfield-box form-ripple w-50">
+      <label for="dasPprStiffness">Durée du dérouillage matinal</label>
+      <input type="number" id="dasPprStiffness"
+        class="form-control" min="0" step="any"
+        required placeholder="Durée en minutes">
+      <small class="form-text text-muted">
+        Durée en minutes.
+      </small>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Élévation active des membres supérieurs</legend>
+    <input type="radio" id="dasPprLimbs0"
+      name="dasPprLimbs" class="d-input-none" value="0" required>
+    <label for="dasPprLimbs0"
+      class="chip chip-action chip-sm chip-choice">
+      &gt; 90°
+    </label>
+    <input type="radio" id="dasPprLimbs1"
+      name="dasPprLimbs" class="d-input-none" value="1">
+    <label for="dasPprLimbs1"
+      class="chip chip-action chip-sm chip-choice">
+      90°
+    </label>
+    <input type="radio" id="dasPprLimbs2"
+      name="dasPprLimbs" class="d-input-none" value="2">
+    <label for="dasPprLimbs2"
+      class="chip chip-action chip-sm chip-choice">
+      &lt; 90°
+    </label>
+    <input type="radio" id="dasPprLimbs3"
+      name="dasPprLimbs" class="d-input-none" value="3">
+    <label for="dasPprLimbs3"
+      class="chip chip-action chip-sm chip-choice">
+      Impossible
+    </label>
+    <small class="form-text text-muted mt-2">
+      0 : élévation au-dessus de la ceinture scapulaire ;
+      1 : au niveau de la ceinture scapulaire ;
+      2 : en-dessous de la ceinture scapulaire ;
+      3 : absence d'élévation possible.
+    </small>
+  </fieldset>
+  <fieldset>
+    <div class="form-group floating-label textfield-box form-ripple w-50">
+      <label for="dasPprPhysician">EVA globale du médecin</label>
+      <input type="number" id="dasPprPhysician"
+        class="form-control" min="0" max="10" step="any"
+        required>
+      <small class="form-text text-muted">
+        Échelle visuelle analogique (0 à 10).
+      </small>
+    </div>
+  </fieldset>
+  <div class="alert bg-light d-flex flex-column flex-md-row mt-md-4"
+    role="status" aria-live="polite">
+    <div class="d-flex flex-column align-items-center justify-content-evenly mr-md-4">
+      <p class="typography-overline score-output-title mb-1">
+        Score DAS-PPR
+      </p>
+      <output class="score-output" id="dasPprScore">-</output>
+    </div>
+    <p id="dasPprText" class="lead m-auto">
+      Veuillez renseigner tous les critères.
+    </p>
+  </div>
+</div>
+<blockquote class="mt-4">
+  <p class="small" lang="en">
+    <a href="https://doi.org/10.1136/ard.2003.011379"
+      rel="external nofollow noopener">
+      Leeb BF, Bird HA. A disease activity score for polymyalgia
+      rheumatica. Ann Rheum Dis. 2004;63:1279-1283.
+    </a>
+  </p>
+  <p class="small" lang="en">
+    <a href="https://doi.org/10.1136/ard.2002.002618"
+      rel="external nofollow noopener">
+      Leeb BF, Bird HA, Nesher G, et al. EULAR response criteria
+      for polymyalgia rheumatica. Ann Rheum Dis. 2003;62:1189-1194.
+    </a>
+  </p>
+  <p class="small" lang="en">
+    <a href="https://doi.org/10.1093/rheumatology/kex477"
+      rel="external nofollow noopener">
+      Devauchelle-Pensec V, Saraux L, Berthelot JM, et al.
+      Assessing polymyalgia rheumatica activity when C-reactive
+      protein is unavailable or uninterpretable.
+      Rheumatology. 2018;57:666-670.
+    </a>
+  </p>
+</blockquote>
+<script>
+// Score DAS-PPR by djibe
+document.addEventListener('DOMContentLoaded', () => {
+  const scoreDASPPR = document.getElementById('dasPprScore');
+  const textDASPPR = document.getElementById('dasPprText');
+  const painInput = document.getElementById('dasPprPain');
+  const markerInput = document.getElementById('dasPprMarkerValue');
+  const stiffnessInput = document.getElementById('dasPprStiffness');
+  const physicianInput = document.getElementById('dasPprPhysician');
+  const markerLabel = document.getElementById('dasPprMarkerLabel');
+  const markerHelp = document.getElementById('dasPprMarkerHelp');
+  const radios = document.querySelectorAll(
+    '#score-das-ppr input[type="radio"]'
+  );
+  const numberInputs = document.querySelectorAll(
+    '#score-das-ppr input[type="number"]'
+  );
+  const formatScore = value => new Intl.NumberFormat('fr-FR', {
+    maximumFractionDigits: 2
+  }).format(value);
+  function getMarkerType() {
+    return document.querySelector(
+      '#score-das-ppr input[name="dasPprMarker"]:checked'
+    ).value;
+  }
+  function updateMarkerLabel() {
+    const markerType = getMarkerType();
+    if (markerType === 'vs') {
+      markerLabel.textContent = 'VS (mm/h)';
+      markerInput.placeholder = 'Valeur de la VS';
+      markerHelp.textContent =
+        'VS en mm/h (coefficient multiplicateur : 0,1).';
+    } else {
+      markerLabel.textContent = 'CRP (mg/dL)';
+      markerInput.placeholder = 'Valeur de la CRP';
+      markerHelp.textContent =
+        'CRP en mg/dL (5 mg/L = 0,5 mg/dL).';
+    }
+  }
+  function calcDASPPR() {
+    const pain = painInput.valueAsNumber;
+    const marker = markerInput.valueAsNumber;
+    const stiffness = stiffnessInput.valueAsNumber;
+    const physician = physicianInput.valueAsNumber;
+
+    const limbsChecked = document.querySelector(
+      '#score-das-ppr input[name="dasPprLimbs"]:checked'
+    );
+    const valuesValid =
+      painInput.value !== '' &&
+      markerInput.value !== '' &&
+      stiffnessInput.value !== '' &&
+      physicianInput.value !== '' &&
+      Number.isFinite(pain) &&
+      Number.isFinite(marker) &&
+      Number.isFinite(stiffness) &&
+      Number.isFinite(physician) &&
+      pain >= 0 && pain <= 10 &&
+      physician >= 0 && physician <= 10 &&
+      marker >= 0 &&
+      stiffness >= 0 &&
+      limbsChecked !== null;
+
+    if (!valuesValid) {
+      scoreDASPPR.textContent = '-';
+      textDASPPR.textContent =
+        'Veuillez renseigner tous les critères avec des valeurs valides.';
+      return;
+    }
+    const markerType = getMarkerType();
+    const limbs = Number(limbsChecked.value);
+    const markerScore = markerType === 'vs'
+      ? marker * 0.1
+      : marker;
+    const stiffnessScore = stiffness * 0.1;
+    const total =
+      pain +
+      markerScore +
+      stiffnessScore +
+      limbs +
+      physician;
+    scoreDASPPR.textContent = formatScore(total);
+    let interpretation = '';
+    let interpretationClass = '';
+    if (total < 7) {
+      interpretation = 'Activité faible';
+      interpretationClass = 'text-success';
+    } else if (total <= 17) {
+      interpretation = 'Activité modérée';
+      interpretationClass = 'text-warning';
+    } else {
+      interpretation = 'Activité élevée';
+      interpretationClass = 'text-danger';
+    }
+    const markerName = markerType === 'vs' ? 'VS pondérée' : 'CRP';
+    const calculation =
+      'Détail du calcul : EVA patient ' + formatScore(pain) +
+      ' + ' + markerName + ' ' + formatScore(markerScore) +
+      ' + dérouillage ' + formatScore(stiffnessScore) +
+      ' + membres supérieurs ' + limbs +
+      ' + EVA médecin ' + formatScore(physician) +
+      ' = ' + formatScore(total) + '.';
+    textDASPPR.innerHTML =
+      '<strong class="' + interpretationClass + '">' +
+      interpretation +
+      '</strong>' +
+      '<span class="d-block text-muted mt-2">' +
+      calculation +
+      '</span>';
+  }
+  numberInputs.forEach(input => {
+    input.addEventListener('input', calcDASPPR);
+  });
+  radios.forEach(radio => {
+    radio.addEventListener('change', () => {
+      updateMarkerLabel();
+      calcDASPPR();
+    });
+  });
+  updateMarkerLabel();
+});
+</script>
