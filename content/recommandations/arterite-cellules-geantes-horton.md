@@ -28,12 +28,14 @@ todo = "flow PNDSp13/50"
 
 - L'artérite à cellules géantes (ACG) ou maladie de Horton est rare et atteint 3 femmes pour 1 homme, toujours après 50 ans (age moyen de 70 ans)
 - Les symptômes de l'artérite à cellules géantes sont dominés par des [céphalées](/tags/cephalees/) inhabituelles (récentes, nocturnes ou matinales), une claudication de la mâchoire, une hyperesthésie du scalp ou des symptômes visuels (signe de gravité: baisse d'acuité visuelle, amaurose, diplopie)
-- Une pseudo-polyarthrite rhizomélique (PPR) est fréquemment associée avec des arthralgies et des myalgies des épaules et du bassin
+- Une pseudopolyarthrite rhizomélique (PPR) est fréquemment associée avec des arthralgies et des myalgies des épaules et du bassin
 - Le bilan affirme un syndrome inflammatoire quasi constant: NFS, CRP supérieure à 10 mg/L, fibrinogène élevés
 - Adresser en semi-urgence toute suspicion de maladie de Horton au spécialiste (rhumatologue, interniste) du centre de compétence ([annuaire FAI²R](https://www.fai2r.org/les-centres-fai2r/centres-competence/)) pour affirmer le diagnostic (échographie ou biopsie de l'artère temporale BAT, imagerie des gros vaisseaux ...)
-- La [corticothérapie à forte dose]({{% relref "corticoides.md" %}}) est immédiate en cas de symptômes visuels (intra-veineuse) ou en cas de signes céphaliques avec CRP > 10 mg/L (prednisone 0,7-1 mg/kg/j, max 80 mg/j)
-- Mesures associées aux corticoïdes: activité physique, [traitement anti-ostéoporotique]({{% relref "osteoporose.md" %}}) systématique, supplémentation en [vitamine D]({{% relref "vitamine-d.md" %}}), évaluer les [apports en calcium]({{% relref "apports-calcium.md" %}}), [vaccinations]({{% relref "vaccination.md" %}}) (grippe, covid, pneumocoque -- vaccins vivants contre-indiqués)
+- La corticothérapie à forte dose est immédiate en cas de symptômes visuels (intra-veineuse) ou en cas de signes céphaliques avec CRP > 10 mg/L (prednisone 0,7-1 mg/kg/j, max 80 mg/j)
+- Mesures associées aux corticoïdes: activité physique, traitement anti-ostéoporotique systématique, supplémentation en [vitamine D]({{% relref "vitamine-d.md" %}})-[calcium]({{% relref "apports-calcium.md" %}}), [vaccinations]({{% relref "vaccination.md" %}}) (grippe, covid, pneumocoque -- vaccins vivants contre-indiqués)
 - Prise en charge du [risque cardiovasculaire](/tags/risque-cardiovasculaire/) à long terme (tabac, activité physique, dyslipidémie)
+
+Chapitres liés: [pseudopolyarthrite rhizomélique (PPR)]({{% relref "pseudopolyarthrite-rhizomelique-ppr.md" %}}), [corticothérapie]({{% relref "corticoides.md" %}})
 
 {{%/article-summary%}}
 {{%collapse "Définition" %}}
@@ -127,7 +129,7 @@ Signes et symptômes à rechercher chez le sujet de plus de 50 ans lorsqu'une ma
   - **Fièvre** prolongée
   - Toux sèche rebelle
 - Symptômes des comorbidités
-  - Pseudo-polyarthrite rhizomélique (50%): arthromyalgies inflammatoires des ceintures (épaules et bassin) et mains et poignets: raideur matinale, douleurs en palpation.
+  - [Pseudopolyarthrite rhizomélique]({{% relref "pseudopolyarthrite-rhizomelique-ppr.md" %}}) (50 %): arthromyalgies inflammatoires des ceintures (épaules et bassin) et mains et poignets: raideur matinale, douleurs en palpation.
   - Aortite: claudication des bras, asymétrie tensionnelle et du pouls, acrocyanose.
 
 ### Examen clinique
