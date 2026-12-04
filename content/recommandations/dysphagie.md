@@ -17,6 +17,8 @@ sctid = "40739000"
 icd10 = ["R13"]
 image = false
 imageSrc = ""
+rank = "ok"
+writing = "ok"
 todo = "photo > flow"
 flowchart = true
 +++

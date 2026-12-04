@@ -7,16 +7,18 @@ synonyms = ["Arthrose du genou"]
 auteurs = ["Jean-Baptiste FRON"]
 date = "2021-01-15T19:21:00+02:00"
 publishdate = "2021-01-17"
-lastmod = "2026-03-13"
+lastmod = "2026-12-03"
 specialites = ["rhumatologie"]
 annees = "2021"
-sources = ["SFRhumato", "AASM"]
+sources = ["SFR", "AASM"]
 tags = ["AINS", "obésité"]
 english = ["Osteoarthritis of knee", "gonarthrosis"]
 sctid = "239873007"
 icd10 = ["M17", "M17.9"]
 image = true
 imageSrc = "Arthrose sévère du genou (gonarthrose) avec disparition de l'interligne des 3 compartiments, ostéophytose et sclérose sous-chondrale. Dr Ian Bickle sur Radiopaedia.org"
+rank = "false"
+writing = "ok"
 todo = "relecture"
 flowchart = true
 +++
@@ -206,10 +208,10 @@ Recommandations pour la prise en charge des douleurs de gonarthrose et mesures g
 - **Traitement fonctionnel**
   - Repos, canne
   - Chaussures souples avec semelles amortissantes
-  - **Activité physique régulière** des membres inférieurs (aquatique ou non). Renforcement musculaire, étirements et travail aérobie  
+  - **Activité physique adaptée** (APA) des membres inférieurs (aquatique ou non). Renforcement musculaire, étirements et travail aérobie  
     Tai Chi, yoga, cyclisme, renforcement musculaire.
   - Kinésithérapie: renforcement du quadriceps, équilibre, agilité, coordination, auto-exercices
-  - Arthrose fémoro-tibiale: orthèse (genouillère) articulée de décharge unicompartimentale à visée antalgique
+  - Arthrose fémoro-tibiale: **orthèse** (genouillère) articulée de décharge unicompartimentale à visée antalgique
   - Adaptation du poste avec le Médecin du travail ou à défaut un Centre Régional de Pathologies Professionnelles et Environnementales
 - Correction d'un **surpoids**
 - Pourraient être proposés: acupuncture, TENS, cure thermale
@@ -303,6 +305,7 @@ graph TB
 
 {{< card-link-external title="Quand adresser un patient gonarthrosique au chirurgien ?" subtitle="par La Minute Rhumato" url="https://podcastaddict.com/la-minute-rhumato/episode/174175700" image="podcast" >}}
 
+- [Rausch Osthoff AK, et al. EULAR recommendations for physical activity in people with inflammatory arthritis and osteoarthritis: 2025 update. Ann Rheum Dis. 2026.](https://ard.eular.org/article/S0003-4967(26)00150-0/fulltext)
 - [Pacheco-Brousseau L, et al. Total and partial knee arthroplasty versus non‐surgical interventions of the knee for moderate to severe osteoarthritis. Cochrane Database of Systematic Reviews. 2026.](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD015378.pub2/full/fr)
 - [Whittle SL, et al. Stem cell injections for osteoarthritis of the knee. Cochrane Database of Systematic Reviews. 2025.](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD013342.pub2/full/fr)
 - Prescrire Redaction. Douleurs liées à une arthrose du genou ou de la hanche. Premiers Choix Prescrire. Rev Prescrire. 2024.
@@ -318,10 +321,8 @@ graph TB
 
 ### Bibliographie en attente
 
-- [Rausch Osthoff AK, et al. EULAR recommendations for physical activity in people with inflammatory arthritis and osteoarthritis: 2025 update. Ann Rheum Dis. 2026.](https://ard.eular.org/article/S0003-4967(26)00150-0/fulltext)
 - [Duong V, et al. Evaluation and Treatment of Knee Pain: A Review. JAMA. 2023.](https://jamanetwork.com/journals/jama/article-abstract/2811009) (payant)
-- [Rausch Osthoff AK, et al. 2018 EULAR recommendations for physical activity in people with inflammatory arthritis and osteoarthritis. Ann Rheum Dis. 2018.](https://ard.eular.org/article/S0003-4967(24)02411-7/abstract)
-- [Zhang W, et al. EULAR evidence-based recommendations for the diagnosis of knee osteoarthritis. Ann Rheum Dis. 2010;69(3):483-489. doi:10.1136/ard.2009.113100](https://ard.eular.org/article/S0003-4967(24)19583-0/abstract) (payant)
+- [Zhang W, et al. EULAR evidence-based recommendations for the diagnosis of knee osteoarthritis. Ann Rheum Dis. 2010.](https://ard.eular.org/article/S0003-4967(24)19583-0/abstract) (payant)
 
 {{%/sources%}}
 {{% modal title="Indice de Lequesne du genou" id="modal-score-lequesne-genou"%}}

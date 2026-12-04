@@ -8,7 +8,7 @@ synonyms = []
 auteurs = ["Jean-Baptiste FRON"]
 date = "2025-05-15T16:33:31+02:00"
 publishdate = "2025-05-22"
-lastmod = "2025-05-22"
+lastmod = "2026-12-03"
 specialites = ["orthopédie"]
 annees = "2023"
 sources = ["AAOS", "NICE"]
@@ -18,6 +18,8 @@ sctid = "239872002"
 icd10 = ["M16", "M16.9"]
 image = true
 imageSrc = "Disparition du cartilage, ostéophytes et ostéosclérose sous-chondrale bilatéraux confirmant une coxarthrose sévère chez une femme de 75 ans. Cas de Leonardo Lustosa, Radiopaedia.org, rID: 190114"
+rank = "false"
+writing = "ok"
 todo = "flow"
 modele = true
 +++
@@ -129,9 +131,9 @@ La prise en charge de la coxarthrose (arthrose de la hanche) associe:
   - Application locale de chaleur ou de glace
 - **Ménagement articulaire**
   - Éviter les marches en période douloureuse, le port de charges lourdes et les stations debout prolongées
-  - Renforcement musculaire (marche, vélo, natation)
+  - **Activité physique adaptée** (APA), renforcement musculaire (marche, vélo, natation)
   - Canne
-  - Correction d'un surpoids
+  - Correction d'un **surpoids**
 - **Kinésithérapie**: en cas de symptômes légers à modérés
 - Infiltrations de corticoïdes: pourraient être considérées en cas de symptômes  
   Soulage de 2 à 10 semaines.
@@ -174,7 +176,9 @@ Le suivi de la coxarthrose est réalisé à la demande du patient, avec pour ré
 {{% /collapse %}}
 {{%sources%}}
 
+- [Rausch Osthoff AK, et al. EULAR recommendations for physical activity in people with inflammatory arthritis and osteoarthritis: 2025 update. Ann Rheum Dis. 2026.](https://ard.eular.org/article/S0003-4967(26)00150-0/fulltext)
 - [Hall M, et al. Exercise for osteoarthritis of the hip. Cochrane Database of Systematic Reviews. 2026.](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007912.pub3/full/fr)
+- [Moseng T, et al. EULAR recommendations for the non-pharmacological core management of hip and knee osteoarthritis: 2023 update. Ann Rheum Dis. 2024.](https://ard.bmj.com/content/early/2024/01/11/ard-2023-225041.long)
 - Prescrire Redaction. Douleurs liées à une arthrose du genou ou de la hanche. Premiers Choix Prescrire. Rev Prescrire. 2024.
 - [American Academy of Orthopaedic Surgeons. Management of Osteoarthritis of the Hip Evidence-Based Clinical Practice Guideline. 2023. (PDF)](http://www.aaos.org/oahcpg2)
 - [NICE. Osteoarthritis in over 16s: diagnosis and management. NICE guideline. 2022.](https://www.nice.org.uk/guidance/ng226)
@@ -182,10 +186,6 @@ Le suivi de la coxarthrose est réalisé à la demande du patient, avec pour ré
 - Prescrire Redaction. Amplitude normale des mouvements de hanche. Rev Prescrire. 2021.
 - [Collège Français des Enseignants en Rhumatologie (COFER). Arthrose. Item 129 UE 6. 7e édition. 2020.](https://www.lecofer.org/item-cours-1-8-0.php)
 - {{< references/aderim >}}
-
-### Bibliographie en attente
-
-- [Moseng T, et al. EULAR recommendations for the non-pharmacological core management of hip and knee osteoarthritis: 2023 update. Ann Rheum Dis. 2024.](https://ard.bmj.com/content/early/2024/01/11/ard-2023-225041.long)
 
 {{%/sources%}}
 {{% modal title="Indice de Lequesne" id="modal-score-lequesne"%}}

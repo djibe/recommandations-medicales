@@ -117,6 +117,8 @@ Essai possible des traitements suivants pour l'épicondylite (efficacité très 
 {{% /collapse %}}
 {{%sources%}}
 
+{{< card-link-external title="Podcast -- Epicondylite rebelle" subtitle="par La Minute Rhumato" url="https://podcastaddict.com/la-minute-rhumato/episode/237299352" image="podcast" >}}
+
 - [Pelletier A. Thérapie manuelle et exercices pour les épicondylites. Minerva. 2025.](https://minerva-ebp.be/FR/Article/2429)
 - [Karjalainen TV, et al. Autologous blood and platelet‐rich plasma injection therapy for lateral elbow pain. Cochrane Database of Systematic Reviews. 2021.](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD010951.pub2/full)
 - [Lenoir H, Mares O, Carlier Y. Management of lateral epicondylitis. Orthop Traumatol Surg Res. 2019.](https://www.sciencedirect.com/science/article/pii/S1877056819302609)
@@ -137,5 +139,7 @@ Essai possible des traitements suivants pour l'épicondylite (efficacité très 
 ### Travaux en cours
 
 - [HAS. Épicondylite latérale du coude : diagnostic et traitement médical de première intention - Note de cadrage. 2025.](https://www.has-sante.fr/jcms/p_3577763/fr/epicondylite-laterale-du-coude-diagnostic-et-traitement-medical-de-premiere-intention-note-de-cadrage)
+
+Mots-clé: epichondylite
 
 {{%/sources%}}

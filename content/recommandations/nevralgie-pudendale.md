@@ -148,6 +148,8 @@ Autres traitements spécialisés de la douleur: bloc nerveux (également test di
 {{% /collapse %}}
 {{%sources%}}
 
+{{< card-link-external title="Podcast -- La névralgie pudendale" subtitle="par La Minute Rhumato" url="https://podcastaddict.com/la-minute-rhumato/episode/224833262" image="podcast" >}}
+
 {{< youtube id="DoZD-WV75RU" title=" Traitements de la névralgie pudendale (CREGG)" >}}
 
 - [Pigot F, Levesque A. Névralgie pudendale, une démarche diagnostique initiale d'élimination ?. La Revue Colo-Proctologie. 2022.](https://larevue.snfcp.org/chapitre-2-nevralgie-pudendale-une-demarche-diagnostique-initiale-delimination/)

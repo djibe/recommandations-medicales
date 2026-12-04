@@ -19,6 +19,7 @@ icd10 = ["Q61.2"]
 image = true
 imageSrc = "Kystes rénaux et hépatiques multiples affirmant une polykystose chez une femme de 45 ans. Cas d'Erik Ranschaert, Radiopaedia.org, rID: 11109"
 rank = "ok"
+writing = "ok"
 flowchart = true
 +++
 

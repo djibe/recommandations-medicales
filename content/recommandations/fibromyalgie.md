@@ -343,6 +343,8 @@ graph TB
 
 {{< youtube id="Tf0p4KZVsnk" title="La minute RECO HAS | Fibromyalgie : conduite diagnostique et stratégie thérapeutique" >}}
 
+{{< card-link-external title="Podcast -- Fibromyalgie : conduite diagnostique et stratégie thérapeutique (recommandations HAS)" subtitle="par La Minute Rhumato" url="https://podcastaddict.com/la-minute-rhumato/episode/223306179" image="podcast" >}}
+
 {{< card-link-external title="Journée Inserm sur la présentation de la synthèse fibromyalgie en vidéo" url="https://www.inserm.fr/expertise-collective/fibromyalgie/" subtitle="Inserm">}}
 
 {{< video mp4="https://media.frequencemedicale.com/JDF/EM238/20230314_JDF_FIBRO_NEURO.mp4" poster="https://www.frequencemedicale.com/media/fmtype/images/jdf238-1678872447.png" description="Douleur chronique diffuse : fibromyalgie ou neuropathie des petites fibres ? (Dr Florian Bailly par FréquenceMédicale)" >}}

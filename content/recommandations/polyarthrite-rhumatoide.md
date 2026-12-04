@@ -11,7 +11,7 @@ publishdate = "2020-10-23"
 lastmod = "2026-05-17"
 specialites = ["rhumatologie"]
 annees = "2025"
-sources = ["EULAR", "SFRhumato", "ACR", "HAS"]
+sources = ["EULAR", "SF", "ACR", "HAS"]
 tags = ["biothérapie", "vaccin"]
 english = ["Rheumatoid arthritis"]
 sctid = "69896004"
@@ -156,7 +156,7 @@ L'examen clinique a une place primordiale dans la détection et le traitement de
 
 ### Bilan d'une polyarthrite
 
-- NFS CRP
+- NFS, CRP
 - ASAT, ALAT
 - Créatininémie, DFG selon {{< modal-btn modal-ckd-epi >}}CKD-EPI{{< /modal-btn >}}
 - Bandelette urinaire
