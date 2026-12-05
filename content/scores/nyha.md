@@ -1,6 +1,6 @@
 +++
-title = "Classification NYHA (New York Heart Association Classification)"
-description = "La classification NYHA (New York Heart Association Classification) est une échelle de référence pour l'évaluation de la gravité des symptômes de l'insuffisance cardiaque."
+title = "Classification NYHA (insuffisance cardiaque)"
+description = "La classification NYHA (New York Heart Association Classification) est une échelle de référence pour évaluer les symptômes de l'insuffisance cardiaque"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "420816009"
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/nyha >}}

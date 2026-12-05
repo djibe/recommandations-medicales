@@ -1,6 +1,6 @@
 +++
 title = "Score hémorragique VTE-BLEED"
-description = "Le score hémorragique VTE-BLEED est validé pour identifier les patients à risque élevé de saignement en cas d'anticoagulation pour embolie pulmonaire ou thrombose veineuse profonde."
+description = "Le score hémorragique VTE-BLEED est un test validé pour rechercher un risque élevé de saignement pour une anticoagulation pour embolie pulmonaire ou TVP"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/vte-bleed >}}

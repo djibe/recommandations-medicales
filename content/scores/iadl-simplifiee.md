@@ -1,7 +1,6 @@
 +++
-title = "Échelle d'autonomie IADL simplifiée (Instrumental Activities of Daily Living)"
-titleSeo = "Échelle d'autonomie IADL simplifiée"
-description = "L'échelle IADL simplifiée (Instrumental Activities of Daily Living) est validée pour l'évaluation de l'autonomie."
+title = "Échelle d'autonomie IADL simplifiée"
+description = "L'échelle IADL simplifiée (Instrumental Activities of Daily Living) est un score validé pour l'évaluation de l'autonomie"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -11,7 +10,9 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
-todo = "seo, source"
+rank = "ok"
+writing = "ok"
+todo = "source"
 +++
 
 {{< scores/iadl-simplifiee >}}

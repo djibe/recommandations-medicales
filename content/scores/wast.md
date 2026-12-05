@@ -1,5 +1,5 @@
 +++
-title = "Questionnaire WAST (Woman Abuse Screening Tool)"
+title = "Questionnaire WAST (violences faites aux femmes)"
 description = "Le questionnaire WAST (Woman Abuse Screening Tool) est validé pour le repérage des des violences faites aux femmes."
 longHtml = true
 noSearch = true
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/wast >}}

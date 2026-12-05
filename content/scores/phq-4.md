@@ -1,6 +1,6 @@
 +++
-title = "Questionnaire PHQ-4 (Patient Health Questionnaire-4)"
-description = "L'auto-questionnaire PHQ-4 (Patient Health Questionnaire 4) est un score de référence validé pour l'évaluation d'un adulte présentant des symptômes dépressifs et anxieux."
+title = "Questionnaire PHQ-4 (anxio-dépression)"
+description = "L'auto-questionnaire PHQ-4 (Patient Health Questionnaire 4) est un score validé pour l'évaluation d'un adulte présentant des symptômes dépressifs et anxieux."
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "865935003"
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/phq4 >}}

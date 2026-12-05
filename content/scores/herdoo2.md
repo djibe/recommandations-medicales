@@ -1,6 +1,6 @@
 +++
 title = "Score HERDOO2"
-description = "Le score HERDOO2 est validé pour décider de l'arrêt d'un traitement anticoagulant oral chez une femme ayant présenté un épisode idiopathique de maladie veineuse thrombo-embolique (MVTE ou MTEV)."
+description = "Le score HERDOO2 est validé pour décider de l'arrêt d'un traitement anticoagulant oral chez une femme après thrombose veineuse"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/herdoo2 >}}

@@ -1,6 +1,6 @@
 +++
-title = "Score qSOFA (quick Sequential Organ Failure Assessment)"
-description = "Le score qSOFA (quick Sequential [Sepsis-related] Organ Failure Assessment) est un score validé prédictif de mortalité par sepsis (hors des services d'urgences)."
+title = "Score qSOFA (sepsis)"
+description = "Le score qSOFA (quick Sequential [Sepsis-related] Organ Failure Assessment) est un test prédictif de mortalité par sepsis (hors service d'urgences)."
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/qsofa >}}

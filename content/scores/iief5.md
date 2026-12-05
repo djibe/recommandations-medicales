@@ -1,7 +1,6 @@
 +++
-title = "Questionnaire IIEF-5 (Simplified International Index of Erectile Function)"
-titleSeo = "Questionnaire IIEF-5"
-description = "Le questionnaire IIEF-5 (Simplified International Index of Erectile Function) est validé pour l'évaluation de la dysfonction érectile chez l'adulte."
+title = "Questionnaire IIEF-5 (dysfonction érectile)"
+description = "Le questionnaire IIEF-5 (Simplified International Index of Erectile Function) est un score validé pour l'évaluation de la dysfonction érectile chez l'adulte"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -11,7 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
-todo = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/iief5 >}}

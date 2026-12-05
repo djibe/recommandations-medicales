@@ -1,6 +1,6 @@
 +++
-title = "SCORE2-HF pour l'évaluation du risque d'insuffisance cardiaque"
-description = "Le SCORE2-HF est le score de référence de la Société européenne de cardiologie (ESC) pour l'estimation du risque d'insuffisance cardiaque"
+title = "SCORE2-HF (risque d'insuffisance cardiaque)"
+description = "Le SCORE2-HF est le test de référence de la Société européenne de cardiologie (ESC) pour l'estimation du risque d'insuffisance cardiaque"
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,8 +10,9 @@ lastmod = "2026-11-26"
 specialites = ["cardiologie"]
 tags = ["risque cardiovasculaire"]
 sctid = ""
+rank = "ok"
+writing = "ok"
 slider = true
-todo = ""
 +++
 
 Le SCORE2-HF (Systematic Coronary Risk Estimation version 2 - Heart Failure) est le score de référence de la Société européenne de cardiologie (*ESC 2026*) pour l'estimation du risque d'insuffisance cardiaque à 10 et 30 ans, en l'absence d'insuffisance cardiaque.

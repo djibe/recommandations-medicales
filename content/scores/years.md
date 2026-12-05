@@ -1,6 +1,6 @@
 +++
 title = "Score YEARS (embolie pulmonaire)"
-description = "L'algorithme YEARS est un score de référence, validé pour réfuter une suspicion d'embolie pulmonaire ou demander un angioscanner chez l'adulte, même pendant la grossesse."
+description = "L'algorithme YEARS est un score validé pour réfuter une suspicion d'embolie pulmonaire ou demander un angioscanner chez l'adulte, même pendant la grossesse."
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]

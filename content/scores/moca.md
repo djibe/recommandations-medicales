@@ -1,6 +1,6 @@
 +++
-title = "Échelle MoCA (Montreal Cognitive Assessment)"
-description = "Le MoCA est un test de référence pour le dépistage de la démence."
+title = "Échelle MoCA (démence)"
+description = "L'échelle MoCA (Montreal Cognitive Assessment) est un test de référence pour le dépistage de la démence."
 longHtml = true
 noSearch= true
 noindex = true
@@ -11,7 +11,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
-todo = "TODO:"
+rank = "false"
+writing = "ok"
 +++
 
 {{< scores/moca >}}

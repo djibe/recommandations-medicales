@@ -1,6 +1,6 @@
 +++
-title = "Questionnaire IPSS (International Prostate Score Symptom)"
-description = "Le questionnaire IPSS (International Prostate Score Symptom) est validé pour l'évaluation d'un adulte présentant une hypertrophie bénigne de la prostate."
+title = "Questionnaire IPSS (symptômes prostatiques)"
+description = "Le questionnaire IPSS (International Prostate Score Symptom) est un score validé pour évaluer les symptômes de l'hypertrophie bénigne de la prostate HBP"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,7 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
-todo = ""
+rank = "false"
+writing = "ok"
 +++
 
 {{< scores/ipss >}}

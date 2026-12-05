@@ -1,5 +1,5 @@
 +++
-title = "Échelle mEHRA (modified European Heart Rythm Association)"
+title = "Échelle mEHRA (fibrillation atriale)"
 aliases = ["ehra"]
 description = "L'échelle mEHRA (modified European Heart Rythm Association) permet de grader le retentissement de la fibrillation atriale (FA) sur le patient."
 longHtml = true
@@ -11,6 +11,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/mehra >}}

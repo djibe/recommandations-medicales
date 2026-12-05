@@ -1,5 +1,5 @@
 +++
-title = "SCORE2 et SCORE2-OP pour l'évaluation du risque cardiovasculaire"
+title = "SCORE2 pour l'évaluation du risque cardiovasculaire"
 description = "Le SCORE2 est le score de référence de la Société européenne de cardiologie (ESC) pour l'estimation à 10 ans du risque cardiovasculaire en prévention primaire"
 longHtml = true
 noSearchContent = true

@@ -1,6 +1,6 @@
 +++
-title = "Questionnaire PHQ-2 (Patient Health Questionnaire-2)"
-description = "L'auto-questionnaire PHQ-2 (Patient Health Questionnaire 2) est score de référence validé pour le repérage d'un adulte présentant des symptômes dépressifs."
+title = "Questionnaire PHQ-2 (dépression)"
+description = "L'auto-questionnaire PHQ-2 (Patient Health Questionnaire 2) est un score validé pour le repérage d'un adulte présentant des symptômes dépressifs."
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "1359725005"
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/phq2 >}}

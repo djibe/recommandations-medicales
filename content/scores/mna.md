@@ -1,7 +1,6 @@
 +++
-title = "Questionnaire MNA version courte (Mini Nutritional Assessment Short Form)"
-titleSeo = "Questionnaire MNA version courte (Mini Nutritional Assessment)"
-description = "Le questionnaire MNA (Mini Nutritional Assessment Short Form) est validé pour le dépistage de la dénutrition."
+title = "Questionnaire MNA court (dénutrition)"
+description = "Le questionnaire MNA (Mini Nutritional Assessment Short Form) est un score validé pour le dépistage de la dénutrition."
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -11,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/mna >}}

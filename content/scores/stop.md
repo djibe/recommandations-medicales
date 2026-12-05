@@ -1,6 +1,6 @@
 +++
-title = "Score STOP (apnée du sommeil)"
-description = "Le score STOP (Snoring - Tired - Observed - Pressure) est validé pour le dépistage du syndrome d'apnées du sommeil avec le meilleur compromis vitesse/sensibilité."
+title = "Score STOP (apnées du sommeil)"
+description = "Le score STOP est un test validé pour le dépistage du syndrome d'apnées du sommeil avec le meilleur compromis vitesse/sensibilité."
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/stop >}}

@@ -1,6 +1,6 @@
 +++
 title = "Indice algo-fonctionnel de Lequesne du genou"
-description = "L'indice algo-fonctionnel de Lequesne est validé pour le suivi de l'arthrose et évaluer le retentissement fonctionnel pour l'indication d'une prothèse de genou"
+description = "L'indice algo-fonctionnel de Lequesne est une échelle validée pour le suivi de l'arthrose, le retentissement et l'indication d'une prothèse de genou"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "273567003"
+rank = "ok"
+writing = "ok"
 todo = ""
 +++
 

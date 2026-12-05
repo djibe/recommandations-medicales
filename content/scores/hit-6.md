@@ -1,6 +1,6 @@
 +++
-title = "Questionnaire HIT-6 (Headache Impact Test 6)"
-description = "Le questionnaire HIT-6 (Headache Impact Test 6) est validé pour évaluer la sévérité de la migraine."
+title = "Questionnaire HIT-6 (migraine)"
+description = "Le questionnaire HIT-6 (Headache Impact Test 6) est un score validé pour évaluer la sévérité de la migraine"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "865926005"
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/hit6 >}}

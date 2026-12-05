@@ -1,7 +1,6 @@
 +++
-title = "Questionnaire M-TOQ (Migraine Treatment Optimization Questionnaire)"
-titleSeo = "Questionnaire M-TOQ (migraine)"
-description = "Le questionnaire M-TOQ (Migraine Treatment Optimization Questionnaire) est une échelle de référence pour évaluer le contrôle de la migraine."
+title = "Questionnaire M-TOQ (migraine)"
+description = "Le questionnaire M-TOQ (Migraine Treatment Optimization Questionnaire) est un score de référence pour évaluer le contrôle de la migraine"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -11,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/m-toq >}}

@@ -1,6 +1,6 @@
 +++
 title = "Questionnaire SCOFF (conduites alimentaires)"
-description = "Le questionnaire SCOFF (Sick - Control - One - Fat - Food) est validé pour le dépistage des troubles des conduites alimentaires (TCA)."
+description = "Le questionnaire SCOFF (Sick - Control - One - Fat - Food) est un score validé pour le dépistage des troubles des conduites alimentaires (TCA)."
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "false"
+writing = "ok"
 +++
 
 {{< scores/scoff >}}

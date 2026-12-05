@@ -1,6 +1,6 @@
 +++
-title = "Score PEDT (Premature Ejaculation Diagnostic Tool)"
-description = "Le score PEDT (Premature Ejaculation Diagnostic Tool) est validé pour la recherche d'une éjaculation précoce."
+title = "Score PEDT (éjaculation précoce)"
+description = "Le score PEDT (Premature Ejaculation Diagnostic Tool) est un test validé pour la recherche d'une éjaculation précoce."
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,7 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
-todo = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/pedt >}}

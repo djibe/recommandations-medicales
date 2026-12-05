@@ -1,6 +1,6 @@
 +++
 title = "Échelle MADRS (Montgomery et Asberg, dépression)"
-description = "L'échelle MADRS (échelle de dépression de Montgomery et Asberg) est un score de référence, validé pour l'hétéro-évaluation de la sévérité de la dépression et son suivi."
+description = "L'échelle MADRS (échelle de dépression de Montgomery et Asberg) est un score de référence pour l'hétéro-évaluation de la sévérité de la dépression et son suivi"
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -9,7 +9,7 @@ publishdate = "2026-12-02"
 lastmod = "2026-12-02"
 specialites = []
 tags = []
-sctid = ""
+sctid = "446087008"
 rank = "false"
 writing = "ok"
 +++

@@ -1,6 +1,6 @@
 +++
-title = "Lung Function Questionnaire - LFQ (BPCO)"
-description = "Le questionnaire LFQ (Lung Function Questionnaire Version 2) est un questionnaire validé pour le dépistage de la BPCO en consultation ou sous forme d'auto-questionnaire"
+title = "Questionnaire LFQ (BPCO)"
+description = "Le questionnaire LFQ (Lung Function Questionnaire Version 2) est un score validé pour le dépistage de la BPCO en consultation ou sous forme d'auto-questionnaire"
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -12,7 +12,7 @@ annees = "2026"
 sources = []
 tags = []
 sctid = ""
-rank = "false"
+rank = "ok"
 writing = "ok"
 +++
 

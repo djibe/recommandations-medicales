@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "273566007"
+rank = "ok"
+writing = "ok"
 todo = ""
 +++
 
