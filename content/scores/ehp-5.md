@@ -1,5 +1,5 @@
 +++
-title = "Échelle EHP-5 (Endometriosis health profile 5)"
+title = "Échelle EHP-5 (endométriose)"
 description = "L'échelle EHP-5 (Endometriosis health profile 5) explore la qualité de vie chez la femme atteinte d'endométriose."
 longHtml = true
 noSearchContent = true
@@ -10,7 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
-todo = "G indexing requested"
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/ehp5 >}}

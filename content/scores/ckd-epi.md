@@ -1,7 +1,7 @@
 +++
-title = "Formule d'estimation du débit de filtration glomérulaire (DFG) CKD-EPI 2009"
-titleSeo = "Formule du DFG CKD-EPI 2009"
-description = "La formule CKD-EPI 2009 est la formule de référence recommandée pour l'estimation du débit de filtration glomérulaire (DFGe) chez l'adulte en Europe"
+title = "Formule d'estimation du débit de filtration glomérulaire (DFG) CKD-EPI"
+titleSeo = "Formule du DFG CKD-EPI (fonction rénale)"
+description = "La formule CKD-EPI 2009 est la formule de référence recommandée pour l'estimation du débit de filtration glomérulaire (DFGe) ou fonction rénale, chez l'adulte en Europe"
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -11,6 +11,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 todo = "G indexing requested"
 +++
 

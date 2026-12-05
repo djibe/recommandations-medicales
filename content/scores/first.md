@@ -1,6 +1,6 @@
 +++
-title = "Questionnaire FiRST (Fibromyalgia Rapid Screening Tool)"
-description = "Le questionnaire FiRST est un questionnaire validé pour l'auto-dépistage d'une fibromyalgie."
+title = "Questionnaire FiRST (fibromyalgie)"
+description = "Le questionnaire FiRST (Fibromyalgia Rapid Screening Tool) est un questionnaire validé pour l'auto-dépistage d'une fibromyalgie"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "false"
+writing = "ok"
 +++
 
 {{< scores/first >}}

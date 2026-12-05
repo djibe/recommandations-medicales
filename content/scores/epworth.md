@@ -10,7 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "708735004"
-todo = "G indexing requested"
+rank = "false"
+writing = "ok"
 +++
 
 {{< scores/epworth >}}

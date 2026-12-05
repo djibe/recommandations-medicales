@@ -1,6 +1,6 @@
 +++
-title = "Questionnaire DN4"
-description = "Le questionnaire DN4 est un test validé et fiable pour le diagnostic des douleurs neuropathiques."
+title = "Questionnaire DN4 (douleur neuropathique)"
+description = "Le questionnaire DN4 est une échelle clinique, validée et fiable pour le diagnostic des douleurs neuropathiques."
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,7 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
-todo = "G indexing requested"
+rank = "false"
+writing = "ok"
 +++
 
 {{< scores/dn4 >}}

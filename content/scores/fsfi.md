@@ -1,6 +1,6 @@
 +++
-title = "Questionnaire FSFI (Female Sexual Function Index)"
-description = "Le questionnaire FSFI (Female Sexual Function Index) est validé pour l'évaluation de la santé sexuelle d'une femme adulte."
+title = "Questionnaire FSFI (dysfonction sexuelle)"
+description = "Le questionnaire FSFI (Female Sexual Function Index) est validé pour l'évaluation de la santé sexuelle d'une femme adulte"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "false"
+writing = "false"
 draft = true
 +++
 

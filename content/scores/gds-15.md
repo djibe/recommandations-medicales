@@ -1,6 +1,6 @@
 +++
 title = "Échelle de Dépression Gériatrique GDS-15"
-description = "L'échelle de Dépression Gériatrique GDS-15 (15-items Geriatric Depression Scale) est validée pour l'aide au diagnostic de la dépression chez le sujet âgé non dément."
+description = "L'échelle de Dépression Gériatrique GDS-15 est un questionnaire validé pour l'aide au diagnostic de la dépression chez le sujet âgé"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,7 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "273481004"
-todo = "G indexing requested"
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/gds15 >}}

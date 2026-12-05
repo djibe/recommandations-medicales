@@ -1,7 +1,7 @@
 +++
-title = "Questionnaire AUDIT (Alcohol Use Disorders Identification Test Consumption)"
+title = "Questionnaire AUDIT (alcool)"
 titleSeo = "Questionnaire AUDIT (alcool)"
-description = "Le questionnaire AUDIT est un score de référence, validé pour le repérage d'un mésusage de l'alcool chez l'adolescent"
+description = "Le questionnaire AUDIT est un score de référence, validé pour le repérage d'un mésusage de l'alcool"
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -13,7 +13,6 @@ tags = []
 sctid = "273265007"
 rank = "false"
 writing = "ok"
-todo = "seo score audit"
 +++
 
 {{< scores/audit >}}

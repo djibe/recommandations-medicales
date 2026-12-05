@@ -1,7 +1,6 @@
 +++
-title = "Questionnaire FACE (Formule pour approcher la consommation d'alcool par entretien)"
-titleSeo = "Questionnaire FACE (alcool)"
-description = "Le questionnaire FACE (Formule pour approcher la consommation d'alcool par entretien) est un test validé pour le repérage d'un mésusage de l'alcool."
+title = "Questionnaire FACE (alcool)"
+description = "Le questionnaire FACE (Formule pour approcher la consommation d'alcool par entretien) est un test validé pour le repérage d'un mésusage de l'alcool"
 longHtml = true
 noSearch = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -11,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/face >}}

@@ -1,6 +1,6 @@
 +++
-title = "Test de Fagerström"
-description = "Le test de Fagerström en 6 questions est un test de référence pour l'évaluation de la dépendance à la nicotine"
+title = "Test de Fagerström (tabac)"
+description = "Le test de Fagerström en 6 questions est un test de référence pour l'évaluation de la dépendance à la nicotine (tabac)"
 longHtml = true
 noSearchContent = true
 auteurs = ["Jean-Baptiste FRON"]
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "273453005"
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/fagerstrom6 >}}

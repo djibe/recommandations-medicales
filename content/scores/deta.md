@@ -1,5 +1,5 @@
 +++
-title = "Questionnaire DETA (Diminuer, Entourage, Trop, Alcool)"
+title = "Questionnaire DETA (alcool)"
 description = "Le questionnaire DETA (Diminuer, Entourage, Trop, Alcool) est un test validé pour le repérage d'un mésusage de l'alcool."
 longHtml = true
 noSearch = true
@@ -10,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/deta >}}

@@ -1,6 +1,5 @@
 +++
-title = "Questionnaire ECAB (Échelle cognitive d'attachement aux benzodiazépines)"
-titleSeo = "Questionnaire ECAB (benzodiazépines)"
+title = "Questionnaire ECAB (benzodiazépines)"
 description = "L'échelle ECAB (Échelle cognitive d'attachement aux benzodiazépines) est un test validé pour le dépistage d'une dépendance aux benzodiazépines."
 longHtml = true
 noSearch = true
@@ -11,6 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = ""
+rank = "ok"
+writing = "ok"
 +++
 
 {{< scores/ecab >}}

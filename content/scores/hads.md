@@ -1,5 +1,5 @@
 +++
-title = "Échelle HADS (Hospital Anxiety and Depression Scale)"
+title = "Échelle HADS (anxiété et dépression)"
 description = "L'échelle HADS (Hospital Anxiety and Depression Scale) est un questionnaire validé pour le dépistage des troubles anxieux et dépressifs."
 longHtml = true
 noSearchContent = true
@@ -10,7 +10,8 @@ lastmod = "2026-09-15"
 specialites = []
 tags = []
 sctid = "273524006"
-todo = "G indexing requested"
+rank = "false"
+writing = "ok"
 +++
 
 {{< scores/hads >}}

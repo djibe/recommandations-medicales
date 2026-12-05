@@ -1,5 +1,6 @@
 +++
-title = "Test CAAT™ (Chronic Airways Assessment Test), ancien CAT (COPD Assessment Test)"
+title = "Test CAAT™ (Chronic Airways Assessment Test, BPCO), ancien CAT (COPD Assessment Test)"
+titleSeo = "Test CAAT™ (BPCO) "
 description = "Le test CAAT™ (Chronic Airways Assessment Test), anciennement appelé CAT™ (COPD Assessment Test) est un score recommandé pour l'évaluation du contrôle de la BPCO"
 longHtml = true
 noSearchContent = true
@@ -10,6 +11,8 @@ lastmod = "2026-09-22"
 specialites = []
 tags = []
 sctid = "57671000052108"
+rank = "ok"
+writing = "ok"
 slider = true
 +++
 
