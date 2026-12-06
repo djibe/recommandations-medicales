@@ -127,7 +127,7 @@ Chez l'adulte, au-delà **3500 mètres**, la vitesse d'ascension maximale est de
 - 1 jour de repos sans progression par palier de 1000 mètres
 - Éviter les exercices trop intenses, surtout en début de séjour
 - Bonne hydratation, ne pas boire d'alcool, ne pas fumer
-- ==**[Acétazolamide](https://base-donnees-publique.medicaments.gouv.fr/medicament/68693244/extrait#tab-rcp)**== (Diamox, gén), 2 jours avant l'arrivée en haute montagne et poursuivi 2 jours après le point culminant si la descente n'est pas effectuée rapidement:
+- ==**[Acétazolamide](https://base-donnees-publique.medicaments.gouv.fr/medicament/68693244/extrait#tab-rcp)**== (Diamox®, gén), 2 jours avant l'arrivée en haute montagne et poursuivi 2 jours après le point culminant si la descente n'est pas effectuée rapidement:
   - Indications: antécédents avec symptômes modérés à sévères, ascension rapide, 1^re^ nuit à +2800m, ascension > 500 m/j au-delà de 3000m
   - Posologie: 125 mg matin et début d'après-midi (+80 kg: 250 mg; enfant: 2,5-5 mg/kg/j en 2 prises et max 125 mg/prise) sauf contre-indication aux sulfamides (alternative: dexaméthasone 4 mg x 2/j).
 - [Guide ffme MAM (PDF)](https://www.ffme.fr/wp-content/uploads/2019/06/mal-aigu-montagne.pdf)
@@ -142,7 +142,7 @@ Le traitement du mal des montagnes peut être:
 - Symptômes léger: **arrêt de l'ascension** jusqu'à disparition des symptômes (souvent 24-48 h), traitement médicamenteux
 - En cas de persistance ou de symptômes plus marqués: redescendre à 500-1000 m, traitement médicamenteux
 - **Traitement médicamenteux:**
-  - Acétazolamide 125 mg x 2/j (forme sévère: 500 mg x 2/j)
+  - Acétazolamide 125 mg x 2/j (forme sévère: 500 mg x 2/j; Diamox®, gén)
   - Forme sévère: dexaméthasone 4 mg (ex [Dexliq](https://base-donnees-publique.medicaments.gouv.fr/medicament/67756414/extrait#tab-rcp) 4 mg/mL buvable x 2/j
   - Œdème cérébral de haute altitude (OCHA): urgence vitale, **redescente immédiate**, dexaméthasone (dose d'attaque doublée), oxygénothérapie
   - Œdème pulmonaire de haute altitude (OPHA): urgence vitale, redescente immédiate, corticoïde, nifédipine 20 mg toutes les 8h, oxygénothérapie pour SpO~2~ > 90 %

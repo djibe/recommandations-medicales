@@ -82,7 +82,7 @@ SPILF
 > [!WARNING]
 > À partir de 2 ans et chez l'adulte: << une méningite est hautement probable chez un patient présentant de la fièvre, une raideur de nuque et, soit des céphalées, soit des troubles de la conscience >>, << une méningite est hautement probable chez un patient présentant de la fièvre et un purpura >>. -- *SPILF 2018*
 
-> Évoquer une méningite en cas de fièvre avec signes de localisation ou convulsions. Y penser en cas de **céphalées fébriles**.
+> Évoquer une méningite en cas de fièvre avec signes de localisation ou convulsions. Y penser en cas de **céphalées fébriles**. << Devant toute fièvre, il faut rechercher un syndrome méningé (céphalée, photophobie, nausée, vomissement, raideur ou douleur de la nuque). >> -- *HAS 2026*
 
 ### Évaluation urgente
 
@@ -276,6 +276,7 @@ graph TB
 {{% /collapse %}}
 {{%sources%}}
 
+- [HAS. Flash Sécurité Patient - << Erreurs de diagnostic des méningites bactériennes. Faites chauffer vos méninges pour sauver les leurs >>. 2026.](https://has-sante.fr/jcms/p_4627083/fr/flash-securite-patient-erreurs-de-diagnostic-des-meningites-bacteriennes-faites-chauffer-vos-meninges-pour-sauver-les-leurs)
 - {{< references/calendrier-vaccinal >}}
 - [Collège national des généralistes enseignants. Quelles données sur l'obligation de la vaccination contre le méningocoque B (MenB) en France depuis le 1er janvier 2025 ?. 2025. (PDF)](https://www.cnge.fr/wp-content/uploads/2025/12/251222_Avis-Meningo-B_vbdd.pdf)
 - [HAS. Stratégie de vaccination contre les infections invasives à méningocoques. 2025.](https://www.has-sante.fr/jcms/p_3597524/fr/strategie-de-vaccination-contre-les-infections-invasives-a-meningocoques)

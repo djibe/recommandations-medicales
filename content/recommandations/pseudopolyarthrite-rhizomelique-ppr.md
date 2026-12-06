@@ -20,7 +20,7 @@ image = true
 imageSrc = "Sites atteints par pseudopolyarthrite rhizomélique (PPR) avec arthromyalgies inflammatoires. Twisp, Public domain, via Wikimedia Commons"
 rank = "false"
 writing = "ok"
-todo = "liens > Kanban"
+todo = "relecture > Kanban"
 flowchart = true
 +++
 
@@ -206,7 +206,7 @@ Ces traitements, avec le sarilumab (Kevzara®), peuvent aussi être discutés en
 {{< mermaid title="Prise en charge de la suspicion de pseudopolyarthrite rhizomélique (PPR) par le médecin généraliste. Dr JB Fron d'après SFR 2024" >}}
 graph TB
   suspicion("<b>Suspicion de PPR</b><br>—<br>+50 ans avec:<br>- Arthromyalgies inflammatoires des ceintures<br>- CRP élevée") --> clinique(Clinique) --> gravité("<b>Drapeaux rouges ?</b><br>—<br>- Perte de poids, fièvre<br>- Signes pelviens/lombaires prédominants<br>- Claudication mâchoire,<br>céphalées, hyperesthésie<br>cuir chevelu") -- Non --> bilan("<b>Bilan</b><br>—<br>- Biologique<br>- Anticorps<br>- TSH<br>- Électrophorèse<br>- Radiographies épaules<br>- ± Échographie articulaire") -- Diagnostic différentiel --> différentiel("- Rhumatisme inflammatoire<br>- Maladie inflammatoire<br>- Autre maladie<br>- Pathologie mécanique")
-    bilan --> PPR("<b>Diagnostic de PPR</b><br>—<br>- Rhumatologue<br>- Corticothérapie<br>- Mesures associées") --> suivi(Suivi spécialisé rapproché jusqu'au sevrage)
+    bilan --> PPR("<b>Diagnostic de PPR</b><br>—<br>- Rhumatologue<br>- Corticothérapie<br>- Mesures associées") --> suivi(Suivi spécialisé rapproché jusqu'au sevrage) -. "Cortico-<br>dépendance".-> petscan
     gravité -- Oui --> petscan("En complément, urgent:<br>- PETscan<br>- Échographie temporale<br>- PeC adaptée")
   style suspicion stroke:#4150f5, stroke-width:1px
 {{< /mermaid >}}
