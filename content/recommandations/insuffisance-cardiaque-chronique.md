@@ -30,7 +30,7 @@ todo = "Table 5; noms français (HAS, SFC); suppdata"
 - L'insuffisance cardiaque est un syndrome grave, caractérisé par des symptômes peu spécifiques (dyspnée, œdème des chevilles, fatigue ...) et des signes variables (crépitants, turgescence jugulaire ...), causé par un dysfonctionnement cardiaque
 - Le bilan initial d'une suspicion d'insuffisance cardiaque comprend: ECG, NT-proBNP avec biologie complète et consultation de cardiologie pour échocardiographie (mesure de la FEVG, autres anomalies)
 - Compléter le bilan des diagnostics différentiels et comorbidités: coronaropathie, [BPCO]({{% relref "bronchopneumopathie-chronique-obstructive.md" %}}), [apnées du sommeil]({{% relref "syndrome-apnees-obstructives-sommeil.md" %}}), anémie ...
-- La prévention consiste au contrôle les facteurs de risque cardiovasculaire: tabac, diabète, hypertension artérielle, obésité
+- La prévention consiste au contrôle des facteurs de risque cardiovasculaire: tabac, diabète, hypertension artérielle, obésité
 - Les mesures d'hygiènes associent: éviction des AINS, diurétiques symptomatiques, suivi tensionnel, éducation thérapeutique, activité physique adaptée, contrôle et surveillance des tensions et du poids, vaccinations et dépistages divers
 - La prise en charge de l'insuffisance cardiaque dépend de la fraction d'éjection (FEVG):
   - IC à fraction d'éjection diminuée (ICFEd): maximiser les posologies des {{< modal-btn modal-isglt2 >}}iSGLT2{{< /modal-btn >}} (dapa/empa-gliflozine), anti-aldostérone (spironolactone, éplérénone), {{< modal-btn modal-bb >}}bêtabloquant{{< /modal-btn >}}, {{< modal-btn modal-iec >}}IEC{{< /modal-btn >}}/IRAN, ferritine > 100 ng/mL voire autres traitements spécialisés

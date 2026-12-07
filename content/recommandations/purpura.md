@@ -144,7 +144,7 @@ Autres lésions cutanées:
 {{%collapse "Clinique" %}}
 
 > [!WARNING]
-> << La constatation d'un purpura comportant au moins un élément nécrotique ou ecchymotique de 3 mm de diamètre impose de délivrer immédiatement une dose d'antibiotique idéalement par voie intraveineuse, à défaut par voie intramusculaire, adaptée aux infections à méningocoques et ce quel que soit l'état hémodynamique du patient. >> -- *SFMU*
+> << La constatation d'un purpura comportant au moins un élément nécrotique ou ecchymotique de 3 mm de diamètre impose de délivrer immédiatement une dose d'antibiotique idéalement par voie intraveineuse, à défaut par voie intramusculaire, adaptée aux infections à méningocoques et ce quel que soit l'état hémodynamique du patient. >> -- *SFMU*  
 > Les signes d'urgence vitale sont la fièvre, l'hypotension / choc, désaturation, syndromes abdominal, méningé ou hémorragique, atteinte muqueuse, les céphalées, confusion, purpura nécrotique ou extensif.
 
 **Déshabiller** le patient pour l'examen (chaussettes, couche). << tout enfant présentant une fièvre ou un malaise doit être examiné entièrement nu, afin de détecter des lésions purpuriques. >> (*CE-MIR*).
