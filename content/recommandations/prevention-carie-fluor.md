@@ -8,10 +8,10 @@ synonyms = ["Apports en fluor"]
 auteurs = ["Jean-Baptiste FRON"]
 date = "2022-04-30T20:21:18+02:00"
 publishdate = "2022-05-09"
-lastmod = "2025-04-01"
+lastmod = "2026-12-07"
 specialites = ["pédiatrie"]
-annees = "2021"
-sources = ["CEOP", "HAS"]
+annees = "2026"
+sources = ["HAS", "CEOP"]
 tags = ["adolescent", "enfant", "prévention"]
 english = ["Dental caries"]
 sctid = "80967001"
@@ -26,14 +26,16 @@ flowchart = true
 
 Mesures d'hygiène bucco-dentaire pour la prévention des caries:
 
-- Pas de collation matinale, grignotage ou de boissons sucrées ([fiche ufsbd (PDF)](https://www.ufsbd.fr/wp-content/uploads/2023/11/2023-FICHE-CONSEIL-UFSBD-grignotage.pdf))
-- Brossage des dents au moins pendant 2 fois par jour pendant 2 minutes (au mieux peu après chaque repas)
+- Pas de [collation matinale]({{% relref "collation-scolaire.md" %}}), grignotage ou de boissons sucrées ([fiche ufsbd (PDF)](https://www.ufsbd.fr/wp-content/uploads/2023/11/2023-FICHE-CONSEIL-UFSBD-grignotage.pdf))
+- Brossage des dents au moins 2 fois par jour (dont le soir) pendant 2 minutes, au mieux peu après chaque repas
 - Enfants
   - Réaliser/superviser le brossage des dents jusqu'à 8 ans
-  - Dentifrice: teneur en fluor adaptée à l'âge (-6 ans: ≥ 1000 ppmF, 1450 ensuite), dose sur la brosse adaptée à l'âge (-3 ans: trace, petit pois jusqu'à 6 ans puis 1/3 longueur de brosse)
+  - Dentifrice: teneur en fluor adaptée à l'âge (-6 ans: ≥ 1000 ppmF, 1450 ensuite), dose sur la brosse adaptée à l'âge (-2 ans: trace, petit pois jusqu'à 6 ans puis 1/3 longueur de brosse)
   - Recracher le dentifrice sans rincer la bouche
-- Suivi M'T Dents tous les ans: consultation dentaire annuelle gratuite de 3 à 24 ans
-- Apports en fluor: selon avis du dentiste
+- Suivi dentaire:
+  - Consultation dès les premières dents
+  - << M'T Dents tous les ans >>: consultation dentaire annuelle gratuite de 3 à 24 ans
+- Apports en fluor: sur avis du dentiste
 
 Fiches patient: [soins dentaires au quotidien (PDF)](https://www.ufsbd.fr/wp-content/uploads/2022/12/2022-UFSBD-fiche-conseils-patient-RECOMMANDATIONS.pdf), [le fluor (PDF)](http://www.ufsbd.fr/wp-content/uploads/2020/12/Fluor_CB_260820.pdf) et [soins dentaires du jeune enfant (PDF)](http://www.ufsbd.fr/wp-content/uploads/2018/03/JEUNE-ENFANT_Fiche-profil-PDS2018_GP_vsOK.pdf)
 
@@ -80,10 +82,10 @@ Populations à risque élevé de carie:
 Soins dentaires minimum recommandés:
 
 - Brossage des dents
-  - Matin et soir pendant 2 minutes (plutôt après chaque repas)  
+  - Au moins 2 fois fois par jour (dont 1 après le dîner) pendant 2 minutes (plutôt après chaque repas)  
     Par un adulte jusqu'à 8 ans (ou supervisé).
   - Avec dentifrice fluoré ≥ 1000 ppm (ppmF)  
-    Avant 3 ans: trace | 3 à 5 ans: petit pois de dentifrice | À partir de 6 ans ou risque carieux élevé ≥ 3 ans: 1450 ppmF sur 1/3 de la longueur | ≥ 10/16 ans risque carieux élevé: respectivement 2400/5000 ppmF
+    Avant 2 ans: trace | 2 à 5 ans: petit pois de dentifrice | À partir de 6 ans ou risque carieux élevé ≥ 2 ans: 1450 ppmF sur 1/3 de la longueur | ≥ 10/16 ans risque carieux élevé: respectivement 2400/5000 ppmF
   - Recracher le dentifrice sans rincer la bouche
   - Ne jamais partager la brosse à dents
 - Soins dentaires
@@ -95,8 +97,8 @@ Soins dentaires minimum recommandés:
   - Alimentation équilibrée et diversifiée
   - Consommation d'eau pure
 
-**Brossage électrique:** sur des critères de jugement intermédiaires, il semble que le brossage soit plus efficace.
-{.alert .alert-info}
+> [!INFO]
+> **Brossage électrique:** sur des critères de jugement intermédiaires, il semble que le brossage soit plus efficace.
 
 Intérêt des gommes à mâcher contenant du xylitol après un repas quand le brossage n'est pas réalisé.
 
@@ -123,6 +125,9 @@ Intérêt des gommes à mâcher contenant du xylitol après un repas quand le br
 
 ### Suivi dentaire M'T dents tous les ans
 
+> [!INFO]
+> Le suivi dentaire au moins annuel doit débuter dès l'apparition des premières dents
+
 Examen dentaire gratuit annuel de 3 à 24 ans et pendant la grossesse.
 
 Le bon de prise en charge est envoyé par courrier (valable 1 an) ou disponible depuis le compte Ameli (Mon espace prévention > La santé de votre enfant).
@@ -131,7 +136,7 @@ Le bon de prise en charge est envoyé par courrier (valable 1 an) ou disponible 
 
 {{%/info%}}
 
-### Conseils spécifiques
+### Conseils spécifiques chez les personnes à risque
 
 #### Soins dentaires pendant la grossesse
 
@@ -184,6 +189,7 @@ graph TB
 {{% /collapse %}}
 {{%sources%}}
 
+- [HAS. Evaluation des stratégies de prévention de la carie dentaire. 2026.](https://www.has-sante.fr/jcms/p_3737852/fr/evaluation-des-strategies-de-prevention-de-la-carie-dentaire)
 - [Chou R, et al. Screening, Referral, Behavioral Counseling, and Preventive Interventions for Oral Health in Adults: A Systematic Review for the US Preventive Services Task Force. JAMA. 2023.](https://jamanetwork.com/journals/jama/fullarticle/2811707)
 - [Collège des Enseignants en Odontologie Pédiatrique. Le fluor en prévention primaire : Recommandations du Collège des Enseignants en Odontologie Pédiatrique. 2021. (PDF)](https://sfop.asso.fr/wp-content/uploads/2021/11/Le-fluor-en-pre%CC%81vention-primaire-Droz-et-al-CEOP-2021.pdf)
 - Prescrire Redaction. Caries dentaires chez les enfants et les adolescents. Premiers Choix Prescrire. Rev Prescrire. 2021.
@@ -194,6 +200,6 @@ graph TB
 
 ### Bibliographie en attente
 
-[Parosphère. Le brossage des dents.](https://fr.calameo.com/read/00004081837980b6f6e52)
+- [Parosphère. Le brossage des dents.](https://fr.calameo.com/read/00004081837980b6f6e52)
 
 {{%/sources%}}
