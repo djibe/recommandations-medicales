@@ -9,10 +9,10 @@ synonyms = []
 auteurs = ["Jean-Baptiste FRON"]
 date = "2023-10-19T15:57:14+02:00"
 publishdate = "2023-10-30"
-lastmod = "2025-09-16"
+lastmod = "2026-12-07"
 specialites = ["infectiologie", "neurologie"]
-annees = "2023"
-sources = ["GPIP", "SPILF", "MinSanté", "DGS"]
+annees = "2024"
+sources = ["NICE", "GPIP", "SPILF"]
 tags = ["céphalées", "éruption fébrile", "fièvre", "prévention", "vaccin"]
 english = ["Bacterial meningitis"]
 sctid = "95883001"
@@ -42,7 +42,7 @@ Ces recommandations n'abordent pas la méningite du nouveau-né.
 
 Méningite bactérienne
 : Inflammation méningée causée par une infection bactérienne. La méningite est une urgence vitale.
-: Les bactéries en causes diffèrent selon l'âge: nouveau-né **streptocoque du groupe B** (57%), 2-12 mois avec le **pneumocoque** (44%) puis le **méningocoque** (1/2, sérogroupe B pour moitié) et le pneumocoque (1/3) ensuite chez l'enfant (données GPIP/ACTIV 2010-2014).  
+: Les bactéries en causes diffèrent selon l'âge: nouveau-né **streptocoque du groupe B** (57 %), 2-12 mois avec le **pneumocoque** (44 %) puis le **méningocoque** (1/2, sérogroupe B pour moitié) et le pneumocoque (1/3) ensuite chez l'enfant (données GPIP/ACTIV 2010-2014).  
 Chez l'adulte, 1400 cas annuels de méningites bactériennes avec surtout le **pneumocoque** (méningocoque avant 30 ans) puis *Listeria monocytogenes* (sujet âgé ++). 20 % de mortalité et 30 % de séquelles.
 : Un tableau subaigu ou chronique est rare ([syphilis]({{% relref "syphilis.md" %}}), [maladie de Lyme]({{% relref "maladie-lyme.md" %}}), [tuberculose]({{% relref "tuberculose.md" %}})).
 
@@ -72,6 +72,9 @@ GPIP
 IIM
 : infection invasive à méningocoque
 
+NICE
+: {{%lang%}}National Institute for Health and Care Excellence{{%/lang%}}
+
 SPILF
 : Société de pathologie infectieuse de langue française
 {.dl-inline}
@@ -96,7 +99,7 @@ Déshabiller le patient:
   << au moins un élément nécrotique ou ecchymotique de diamètre supérieur ou égal à 3 millimètres >> (*DGS 2018*).
 - Signes neurologiques:
   - **raideur méningée** (résistance invincible et douloureuse de la nuque en flexion, rotation conservée), signes de Brudzinski et de Kerning, position en << chien de fusil >>
-  - **céphalées** diffuses en casque, résistantes, phonophotophobie, **vomissements** précoces en jet
+  - **céphalées** diffuses en casque, résistantes, **phonophotophobie**, **vomissements** précoces en jet
   - **troubles de la conscience** ou du comportement
   - convulsions
 - Autres signes: arthrites, douleurs abdominales
@@ -106,10 +109,13 @@ Toute convulsion fébrile avant 6 mois nécessite une ponction lombaire en urgen
 
 - Pression artérielle, fréquence cardiaque, {{< modal-btn modal-glasgow >}}score de Glasgow{{< /modal-btn >}}  
   Marbrures, temps de recoloration cutané.
+- Température
+- Nourrisson: fontanelles, léthargie, irritabilité
+- **Raideur de nuque**
 - Monitoring jusqu'à l'arrivée du SAMU
 - Glycémie capillaire
 - Examen neurologique complet
-- État cutané
+- État cutané (purpura)
 - Rechercher une porte d'entrée infectieuse:
   - otoscopie et hypoacousie, otalgie, otorrhée, douleurs mastoïdiennes
   - rhinorrhée claire, traumatisme crânien
@@ -281,6 +287,7 @@ graph TB
 - [Collège national des généralistes enseignants. Quelles données sur l'obligation de la vaccination contre le méningocoque B (MenB) en France depuis le 1er janvier 2025 ?. 2025. (PDF)](https://www.cnge.fr/wp-content/uploads/2025/12/251222_Avis-Meningo-B_vbdd.pdf)
 - [HAS. Stratégie de vaccination contre les infections invasives à méningocoques. 2025.](https://www.has-sante.fr/jcms/p_3597524/fr/strategie-de-vaccination-contre-les-infections-invasives-a-meningocoques)
 - [DGS-Urgent 2025_06. Augmentation des infections invasives à méningocoques en France. 21/02/2025.](https://sante.gouv.fr/professionnels/article/dgs-urgent)
+- [NICE. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management . NICE guideline. 2024.](https://www.nice.org.uk/guidance/ng240)
 - [HAS. Stratégie de vaccination contre les infections invasives à méningocoques : Révision de la stratégie contre les sérogroupes ACWY et B. 2024.](https://www.has-sante.fr/jcms/p_3460601/fr/strategie-de-vaccination-contre-les-infections-invasives-a-meningocoques-revision-de-la-strategie-contre-les-serogroupes-acwy-et-b)
 - [Journal Officiel. Décret n° 2024-694 du 5 juillet 2024 relatif à l'obligation vaccinale contre les méningocoques de type B et ACWY. 21/07/2023.](https://www.legifrance.gouv.fr/download/file/hhS68ECmVhDgElkqhy2ETAVq-2Yhrqjdh8OV3--WPN0=/JOE_TEXTE)
 - [CMIT. Méningites, méningo-encéphalites, abcès cérébral chez l'adulte et l'enfant. Item 151. Pilly Etudiant. 2023. (PDF)](https://www.infectiologie.com/UserFiles/File/pilly-etudiant/items-edition-2023/pilly-2023-item-151-version2024-copyright-1.pdf)
@@ -292,10 +299,6 @@ graph TB
 - [Instruction No DGS/SP/2018/163 du 27 juillet 2018 relative à la prophylaxie des infections invasives à méningocoque. (PDF)](https://www.infectiologie.com/UserFiles/File/spilf/recos/1-iim-instruction-dgs-07-2018.pdf)
 - [Société Française de Pédiatrie. Guide de prescription d'antibiotique en pédiatrie. Archives de Pédiatrie. 2016. (PDF)](https://www.sfmu.org/upload/consensus/arcped_gpip_15_juin_new_couv_bs.pdf)
 - [Meningitis.org](https://www.meningitis.org)
-
-### Bibliographie en attente
-
-- [NICE. Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management . NICE guideline. 2024.](https://www.nice.org.uk/guidance/ng240)
 
 {{%/sources%}}
 {{% modal title="Score de Glasgow" id="modal-glasgow" size="lg" %}}
