@@ -149,6 +149,7 @@ Le diagnostic est anatomopathologique avec l'ablation macroscopiquement totale d
   - Caractères  
   Prurit et saignement sont des signes tardifs.
 - Symptômes
+- État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
 - +75 ans: dépistage gériatrique ({{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...)
 
 ### Examen clinique
@@ -375,6 +376,11 @@ risque["<b>Sujet à risque de mélanome</b><br>—<br>- Phototype clair<br>- Ép
 - [Garbe C, et al. European consensus-based interdisciplinary guideline for melanoma. Part 2: Treatment - Update 2024. Eur J Cancer. 2025.](https://www.ejcancer.com/article/S0959-8049(24)01760-X/abstract)
 
 {{%/sources%}}
+{{% modal title="État général OMS" id="modal-OMS"%}}
+
+{{< scores/oms-ecogps >}}
+
+{{% /modal %}}
 {{% modal title="Score G8" id="modal-g8"%}}
 
 {{< scores/g8 >}}

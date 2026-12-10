@@ -134,6 +134,8 @@ Le diagnostic de cancer du poumon est évoqué devant les symptômes suivants (s
 - Palpation abdominale
 - Palpation des aires ganglionnaires
 - Examen cutané (Cushing) et des mains (hippocratisme digital)
+- État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
+- +75 ans: dépistage gériatrique ({{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...)
 
 {{% /collapse %}}
 {{%collapse "Examens complémentaires" %}}
@@ -166,7 +168,6 @@ En cas de diagnostic de cancer bronchopulmonaire avéré, le bilan est complét�
 - IRM cérébrale
 - PETscan
 - EFR
-- +75 ans: dépistage gériatrique ({{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...)
 
 {{% /collapse %}}
 {{%collapse "Dépistage du cancer du poumon" %}}
@@ -316,6 +317,11 @@ graph TB
 - [Reconnaissance possible en Maladie professionnelle dans le cadre du Tableau 10 TER](https://www.inrs.fr/publications/bdd/mp/tableau.html?refINRS=RG%2010%20TER), 20 BIS, 20 TER, 61 BIS
 
 {{%/sources%}}
+{{% modal title="État général OMS" id="modal-OMS"%}}
+
+{{< scores/oms-ecogps >}}
+
+{{% /modal %}}
 {{% modal title="Score G8" id="modal-g8"%}}
 
 {{< scores/g8 >}}

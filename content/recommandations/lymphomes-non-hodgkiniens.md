@@ -126,7 +126,8 @@ Les lymphomes non hodgkiniens sont le plus souvent révélés par des poly-adén
 - Poids et variations, taille
 - Hépatomégalie, [splénomégalie]({{% relref "splenomegalie.md" %}})
 - Examen neurologique
-- Palpation des aires ganglionnaires et schéma avec taille des lésions  
+- Palpation des aires ganglionnaires et schéma avec taille des lésions
+- État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
 - +75 ans: dépistage gériatrique {{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}
 
 {{% /collapse %}}

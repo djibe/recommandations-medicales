@@ -213,6 +213,7 @@ Toute suspicion diagnostique de cancer du sein justifie un avis spécialisé san
 - Aires ganglionnaires palpables  
   Axillaires, sus et sous-claviculaires.
 - Douleurs associées
+- État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
 - +75 ans: dépistage gériatrique ({{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...)
 
 {{% /collapse %}}
@@ -470,6 +471,11 @@ graph TB
 {{% modal title="Score d'Eisinger et consultation génétique" id="modal-eisinger"%}}
 
 {{< scores/eisinger >}}
+
+{{% /modal %}}
+{{% modal title="État général OMS" id="modal-OMS"%}}
+
+{{< scores/oms-ecogps >}}
 
 {{% /modal %}}
 {{% modal title="Score G8" id="modal-g8"%}}

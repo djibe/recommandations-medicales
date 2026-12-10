@@ -280,7 +280,7 @@ Mesures de prévention des thromboses veineuses profondes liées à un voyage a�
 - Bouger fréquemment les jambes, se déplacer dans l'avion
 - Programmes d'exercices sans quitter sa place
 - Boissons sans alcool régulières
-- Si facteur de risque de phlébite: bas ou chaussettes classe 2  
+- Si facteur de risque de phlébite: **bas ou chaussettes classe 2**  
   **Facteurs de risque de TVP:** antécédents personnels ou familiaux de MVTE, thrombophilie, [cancer actif](/tags/cancer/), grossesse ou [post-partum]({{% relref "post-partum.md" %}}), contraception œstroprogestative ou THM, [obésité]({{% relref "obesite-adulte.md" %}}), âge avancé, tailles extrêmes, hospitalisation pour traumatisme ou anesthésie générale récente (< 4 semaines), tabac.
 - Si risque élevé de MVTE: évaluer un anticoagulant  
   **Facteurs de risque élevé de TVP:** antécédent personnel de MVTE non provoquée ou liée à un voyage, chirurgie à risque (abdomen, bassin, jambes) ou traumatisme récent, cancer actif, 2 facteurs de risque.
@@ -292,11 +292,14 @@ En cas de risque élevé de thrombo-embolie veineuse, une injection sous-cutané
 | DCI          | Posologie |
 | ------------ | :-------: |
 | Daltéparine  |  5000 UI  |
-| Enoxaparine  |   40 mg   |
+| Enoxaparine  |  4000 UI  |
 | Tinzaparine  |  4500 UI  |
 | Nadroparine  |  2500 UI  |
 | Fondaparinux |  2,5 mg   |
 {caption="Principaux schémas d'anticoagulants à dose préventive pour les vols long courrier selon *HCSP 2026*"}
+
+> [!INFO]
+> << la place des anticoagulants oraux directs (AOD), rivaroxaban ou apixaban, n'est pas définie. >> -- *HCSP 2026*
 
 ### Prévention du jet lag
 

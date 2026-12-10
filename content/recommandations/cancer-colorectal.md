@@ -169,6 +169,7 @@ Indications à une **consultation d'oncogénétique**:
 - Activité physique, consommation de viande rouge, fibres
 - Symptômes digestifs (voir encadré plus bas)
 - AEG: amaigrissement, asthénie, anorexie
+- État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
 - +75 ans: dépistage gériatrique ({{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...)
 
 ### Examen clinique
@@ -406,6 +407,11 @@ graph TB
 {{% modal title="Mini Nutritional Assessment version courte" id="modal-mna"%}}
 
 {{< scores/mna >}}
+
+{{% /modal %}}
+{{% modal title="État général OMS" id="modal-OMS"%}}
+
+{{< scores/oms-ecogps >}}
 
 {{% /modal %}}
 {{% modal title="Score G8" id="modal-g8"%}}

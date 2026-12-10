@@ -9,33 +9,37 @@ auteurs = ["Jean-Baptiste FRON"]
 relecteur = "Pr C. COSTENTIN (AFEF)"
 date = "2023-10-30T19:19:57+01:00"
 publishdate = "2023-10-31"
-lastmod = "2025-06-30"
+lastmod = "2026-12-10"
 specialites = ["hépato-gastro-entérologie", "oncologie"]
 annees = "2025"
-sources = ["AFEF", "EASL", "SNFGE", "HAS", "INCa"]
+sources = ["SNFGE", "AFEF", "EASL", "HAS", "INCa"]
 tags = ["cancer", "ferritine", "hépatite"]
 english = ["Hepatocellular carcinoma (HCC)", "hepatocarcinoma"]
 sctid = "109841003"
 icd10 = ["C22.0"]
 image = true
 imageSrc = "Douleurs de l'hypocondre droit et ictère chez un homme de 80 ans faisant découvrir une large masse hépatique du lobe droit et de plus petites avec prise de contraste précoce, affirmant un carcinome hépatocellulaire (CHC). Cas de Mohammadtaghi Niknejad, Radiopaedia.org, rID: 21793"
+rank = "false"
+writing = "ok"
 todo = "relecture AFEF demandée, en prévenant NASH/MASLD | séparer cirrhose et nodule"
 flowchart = true
 +++
 
 {{%article-summary%}}
 
-- Le carcinome hépatocellulaire (CHC) survient le plus souvent sur foie cirrhotique ([alcool]({{% relref "sevrage-alcool.md" %}}) surtout, [hépatite C]({{% relref "hepatite-c.md" %}}) ou [B]({{% relref "hepatite-b.md" %}}), [NASH]({{% relref "steatose-hepatique-et-nash.md" %}}))
+- Le carcinome hépatocellulaire (CHC) survient le plus souvent sur foie cirrhotique (alcool) surtout, hépatite C ou B, [NASH]({{% relref "steatose-hepatique-et-nash.md" %}}))
 - Bilan d'un nodule hépatique: bilan hépatique, sérologies des hépatites, évaluer la consommation d'alcool et le {{< modal-btn modal-metabolique >}}syndrome métabolique{{< /modal-btn >}}, IRM hépatique ou TDM injectée multiphasique avec RCP dans le mois
 - Avis spécialisé de l'hépatologue en (semi) urgence
 - Le diagnostic de CHC peut être radiologique en cas de lésion typique sur foie cirrhotique, dans tous les autres cas le diagnostic de carcinome hépatocellulaire est histologique sur la biopsie hépatique
 - Dépister le carcinome hépatocellulaire (CHC) en cas de cirrhose (si un traitement est envisageable): échographie-doppler abdominale tous les 6 mois, << probablement associée >> au dosage de l'alpha-fœtoprotéine (AFP)
 
+Chapitres liés: [sevrage de l'alcool]({{% relref "sevrage-alcool.md" %}}, [hépatite B]({{% relref "hepatite-b.md" %}}), [hépatite C]({{% relref "hepatite-c.md" %}})
+
 {{%/article-summary%}}
 {{%collapse "Définition" %}}
 
 Carcinome hépatocellulaire (CHC)
-: Tumeur primitive du foie la plus fréquente (+70 %) à prédominance masculine (80%) par dégénérescence hépatocytaire et dont le pronostic est sombre. Le CHC survient le plus souvent sur une **cirrhose** (75%) et plus rarement sur une hépatopathie chronique non cirrhotique ([stéatopathie métabolique NASH]({{% relref "steatose-hepatique-et-nash.md" %}}) ...), exceptionnellement sur foie sain.
+: Tumeur primitive du foie la plus fréquente (+70 %) à prédominance masculine (80 %) par dégénérescence hépatocytaire et dont le pronostic est sombre. Le CHC survient le plus souvent sur une **cirrhose** (+75 %) et plus rarement sur une hépatopathie chronique non cirrhotique ([stéatopathie métabolique NASH]({{% relref "steatose-hepatique-et-nash.md" %}}) ...), exceptionnellement sur foie sain.
 : Les facteurs de risque majeurs de carcinome hépatocellulaire en France sont, par ordre de fréquence, l'**[alcool]({{% relref "sevrage-alcool.md" %}})** (plus de la moitié), la [stéatopathie métabolique]({{% relref "steatose-hepatique-et-nash.md" %}}) et les [hépatopathies virales B]({{% relref "hepatite-c.md" %}}) et [C]({{% relref "hepatite-c.md" %}}).
 
 ### Facteurs de risque de CHC
@@ -70,6 +74,9 @@ Encourager la consommation de **café** dans ces populations, en plus des mesure
 - L'[alcool]({{% relref "sevrage-alcool.md" %}}) est responsable de 50 à 70 % des cas de CHC sur foie cirrhotique
 
 ### Abréviations
+
+AEG
+: altération de l'état général
 
 AFEF
 : Association Française pour l'Étude du Foie
@@ -128,7 +135,7 @@ Le CHC reste longtemps **asymptomatique**, aboutissant souvent à un diagnostic 
 - Traitements en cours
 - Tabac
 - **Rechercher un mésusage de l'alcool**: {{< modal-btn modal-auditc >}}questionnaire AUDIT-C{{< /modal-btn >}}
-- Symptômes: AEG, douleurs de l'hypochondre droit
+- **Symptômes d'alerte:** amaigrissement, asthénie, anorexie (AEG), douleurs de l'hypochondre droit
 
 ### Examen clinique
 
@@ -171,17 +178,20 @@ Avis spécialisé hépatologique semi-urgent avec le bilan et/ou présentation e
 
 ### Bilan complémentaire au diagnostic de CHC
 
-Vérifier que le bilan est complet au diagnostic: IRM hépatique multiphasique injectée avec scanner thoracique ou scanner thoraco-abdomino-pelvien injecté; alpha-fœtoprotéine.
+Vérifier que le bilan est complet au diagnostic: IRM hépatique multiphasique injectée avec scanner thoracique ou scanner thoraco-abdomino-pelvien injecté et alpha-fœtoprotéine.
 {.alert .alert-info}
 
+- Score de {{< modal-btn modal-score-child >}}Child-Pugh{{< /modal-btn >}}, score MELD, score ALBI
+- Alpha-fœtoprotéine (AFP)
+- Endoscopie digestive haute (recherche de signe d'HTP)
 - Imagerie chez le patient cirrhotique:
   - Lésion typique ≥ 1 cm: le diagnostic de carcinome hépatocellulaire peut être porté sur des critères radiologiques (mais la confirmation histologique reste la référence)
   - Lésion < 1 cm: IRM avec lecture par un expert. Pour une lésion non évocatrice, suivi échographique (ou scanner/IRM) à 3 mois puis régulièrement, idéalement pendant 2 ans, puis échographie semestrielle.
 - En l'absence de cirrhose: la **biopsie hépatique** est nécessaire pour le diagnostic de CHC (négative elle n'élimine pas le diagnostic). En cas de biopsie négative, la conduite à tenir dépend de la recommandation de la RCP.
 
-### Alpha-fœtoprotéine
+### Alpha-fœtoprotéine (AFP)
 
-> << Le dosage de l'alpha-fœtoprotéine (AFP) n'est pas un examen diagnostique mais a une valeur pronostique >>. -- *CDU-HGE 2022*
+> L'AFP a un intérêt dans le pronostic et le suivi -- *SNFGE 2025*
 
 L'alpha-fœtoprotéine relève du bilan d'extension une fois le carcinome hépatocellulaire prouvé.
 
@@ -197,7 +207,9 @@ Pour le dépistage du CHC chez le patient cirrhotique, voir *Dépistage du CHC*.
 > [!INFO]
 > Dépistage du carcinome hépatocellulaire chez les patients cirrhotiques {{< modal-btn modal-score-child >}}Child A ou B{{< /modal-btn >}} (ou C en attente de transplantation) par échographie-doppler abdominale semestrielle << probablement associée >> au dosage de l'alpha-fœtoprotéine et suivi hépatologique au moins annuel. (*AFEF 2025*, *EASL*, *INCa*)
 
-Performances pour le dépistage de lésion précoce dans les études prospectives: échographie seule (sensibilité **40%**) ou couplée à l'AFP (sensibilité **60%**, au prix d'une spécificité réduite, mais préférée des patients).
+Performances pour le dépistage de lésion précoce dans les études prospectives: échographie seule (sensibilité **40 %**) ou couplée à l'AFP (sensibilité **60 %**, au prix d'une spécificité réduite, mais préférée des patients).
+
+> En cas de cirrhose: AFP + échographie semestrielles pour l'ACG 2026.
 
 {{% /collapse %}}
 {{%collapse "Traitement du carcinome hépatocellulaire" %}}
@@ -217,9 +229,12 @@ Mesures associées à la prise en charge du carcinome hépatocellulaire:
 - Association de patients: [Ligue contre le cancer](https://www.ligue-cancer.net), [roseup](https://www.rose-up.fr)
 - Déclarer l'[ALD n°30]({{% relref "affection-longue-duree.md" %}})
 
+> [!WARNING]
+> Ne pas utiliser l'aspirine ou une statine en prévention du CHC chez le cirrhotique (*ACG 2026*).
+
 ### Pour en savoir plus: les traitements du carcinome hépatocellulaire
 
-Le traitement du carcinome hépatocellulaire (CHC) peut être: ablation tumorale percutanée, chirurgie, transplantation hépatique, chimioembolisation, radiothérapie, anti-angiogénique, immunothérapie ou abstention thérapeutique.
+Le traitement du carcinome hépatocellulaire (CHC) peut être: ablation tumorale percutanée, chirurgie, transplantation hépatique, chimio-embolisation, radiothérapie, anti-angiogénique, immunothérapie ou abstention thérapeutique.
 
 Voir *AFEF 2025* pour les schémas de traitement selon les caractéristiques du patient.
 
@@ -243,9 +258,10 @@ graph TB
 {{% /collapse %}}
 {{%sources%}}
 
+- [Tapper EB, et al. ACG Clinical Guideline: Preventive Care for Patients With Cirrhosis. Am J Gastroenterol. 2026.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13836221/)
+- [Blanc JF, et al; AFEF. Carcinome hépatocellulaire (cancer primitif du foie). Thésaurus National de Cancérologie Digestive. 2025.](https://www.snfge.org/tncd/carcinome-hepatocellulaire-cancer-primitif-du-foie)
 - [Assenat E, et al; AFEF. Prise en charge du carcinome hépatocellulaire & outils pour la pratique. Recommandations de l'Association français pour l'étude du foie. 2025.](https://afef.asso.fr/recommandation/recommandations-afef-sur-la-prise-en-charge-du-carcinome-hepatocellulaire-outils-pour-la-pratique/)
 - [Sangro B, et al; European Association for the Study of the Liver (EASL). EASL Clinical Practice Guidelines on the management of hepatocellular carcinoma. J Hepatol. 2025.](https://www.journal-of-hepatology.eu/article/S0168-8278(24)02508-X/fulltext)
-- [Blanc JF, et al; AFEF. Carcinome hépatocellulaire (cancer primitif du foie). Thésaurus National de Cancérologie Digestive. 2023.](https://www.snfge.org/tncd/carcinome-hepatocellulaire-cancer-primitif-du-foie)
 - {{< references/beh-cancers-incidence >}}
 - [INCa. Cancer du foie - Repérage et suivi des patients à risque en médecine générale. 2022.](https://www.cancer.fr/professionnels-de-sante/recommandations-et-aide-a-la-pratique/outils-pour-la-pratique-des-medecins-generalistes/outils-par-localisation-de-cancer/outil-de-reperage-et-de-suivi-des-patients-a-risque-en-medecine-generale/cancer-du-foie)
 - {{< references/college-gastro >}}
@@ -283,5 +299,10 @@ graph TB
 {{% modal title="État général OMS" id="modal-OMS"%}}
 
 {{< scores/oms-ecogps >}}
+
+{{% /modal %}}
+{{% modal title="Score G8" id="modal-g8"%}}
+
+{{< scores/g8 >}}
 
 {{% /modal %}}

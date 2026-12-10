@@ -102,6 +102,7 @@ Signes et symptômes évocateurs à rechercher en cas de suspicion d'un cancer d
   - Leucorrhées
   - [Douleurs pelviennes](/tags/douleur-pelvienne/)
   - [Cystites répétées]({{% relref "infection-urinaire-cystite-pyelonephrite.md" %}})
+- État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
 - +75 ans: dépistage gériatrique ({{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...)
 
 > [!INFO]
@@ -205,6 +206,11 @@ graph TB
 - [Mager KL, McLean K. Endometrial Cancer: A Review. JAMA. 2026.](https://jamanetwork.com/journals/jama/article-abstract/2847570) (payant)
 
 {{%/sources%}}
+{{% modal title="État général OMS" id="modal-OMS"%}}
+
+{{< scores/oms-ecogps >}}
+
+{{% /modal %}}
 {{% modal title="Score G8" id="modal-g8"%}}
 
 {{< scores/g8 >}}

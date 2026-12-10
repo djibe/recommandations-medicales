@@ -281,6 +281,8 @@ Information du patient et de son entourage lors d'un traitement par morphiniques
 
 {{< youtube id="1N3l-FnLuPY" title="La minute RECO | Traitement antalgique opioïde : prendre en charge les douleurs aiguës (HAS)" >}}
 
+{{< youtube id="MxwL0H3o6a8" title="Webinaire Certification PEC de la douleur (Omédit Normandie)" >}}
+
 WIP [Aman MM, et al. The American Society of Pain and Neuroscience (ASPN) Best Practices and Guidelines for the Interventional Management of Cancer-Associated Pain. J Pain Res. 2021.]()
 
 - [Martinez V, et al; SFETD. Utilisation des opioïdes forts dans la douleur chronique non cancéreuse chez l'adulte. 2016. (PDF)](https://www.sfetd-douleur.org/wp-content/uploads/2019/06/recos_opioides_forts_sfetd_version_longue.compressed.pdf)

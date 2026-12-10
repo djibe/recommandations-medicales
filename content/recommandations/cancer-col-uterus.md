@@ -1,6 +1,6 @@
 +++
 id = "0190e8bd-5635-7fb9-a461-dc75c053cf67"
-title = "Cancer du col de l'utérus et infection par les papillomavirus (HPV)"
+title = "Cancer du col de l'utérus et infection à papillomavirus (HPV)"
 prefix = "le "
 titleSeo = "Cancer du col de l'utérus et HPV"
 description = "Recommandations pour le dépistage du cancer du col de l'utérus et des papillomavirus. Vaccination Gardasil, frottis cervico-vaginal et test HPV haut risque"
@@ -143,6 +143,7 @@ trachélectomie
   - [Douleurs pelviennes](/tags/douleur-pelvienne/)
   - Par compression: dysurie, ténesme, douleurs lombaires
   - Voire œdèmes des membres inférieurs et névralgie crurale
+- État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
 - +75 ans: dépistage gériatrique (score {{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...)
 
 ### Examen clinique
@@ -376,6 +377,11 @@ Le marqueur tumoral **SCC** n'a pas d'intérêt au cours de la prise en charge.
 - [Cibula D, et al. European Society of Gynaecological Oncology resource-stratified guidelines for the management of patients with cervical cancer. Int J Gynecol Cancer. 2026.](https://www.international-journal-of-gynecological-cancer.com/article/S1048-891X(25)01867-5/abstract)
 
 {{%/sources%}}
+{{% modal title="État général OMS" id="modal-OMS"%}}
+
+{{< scores/oms-ecogps >}}
+
+{{% /modal %}}
 {{% modal title="Score G8" id="modal-g8"%}}
 
 {{< scores/g8 >}}

@@ -146,6 +146,7 @@ La plupart des hommes atteints par le cancer de la prostate sont asymptomatiques
   - Prostate suspecte: nodule dur, irrégulier, indolore voire blindage pelvien
   - Sensibilité et spécificité en soins primaires < 60%
 - Nutritionnel  
+- État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
 - +75 ans: dépistage gériatrique ({{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...), cognitif [mini-COG (PDF)](http://mini-cog.com/wp-content/uploads/2022/09/FRENCH-Standardized-Mini-Cog-1-19-16-FR_v1-hi-3.pdf)
 
 **NB.** Toute anomalie au toucher rectal doit conduire à une consultation d'urologie.

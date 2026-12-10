@@ -8,7 +8,7 @@ synonyms = []
 auteurs = ["Jean-Baptiste FRON"]
 date = "2021-12-16T15:41:56+01:00"
 publishdate = "2022-01-07"
-lastmod = "2026-07-12"
+lastmod = "2026-12-10"
 specialites = ["hépato-gastro-entérologie", "oncologie"]
 annees = "2024"
 sources = ["SNFGE", "INCa"]
@@ -214,6 +214,7 @@ Signes évocateurs de cancer du pancréas, surtout après 50 ans (signes en **gr
   - Gastrine: syndrome de Zollinger-Ellison avec diarrhée et ulcères gastro-duodénaux multiples
   - Insuline: malaise hypoglycémiques sévères
   - VIPome: diarrhée sécrétoire
+- État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
 - +75 ans: dépistage gériatrique ({{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...)
 
 {{% /collapse %}}
@@ -292,6 +293,11 @@ graph TB
 - Barthet M, al. Conduite à tenir devant une lésion kystique pancréatique de découverte fortuite. SFED. 2007.
 
 {{%/sources%}}
+{{% modal title="État général OMS" id="modal-OMS"%}}
+
+{{< scores/oms-ecogps >}}
+
+{{% /modal %}}
 {{% modal title="Score G8" id="modal-g8"%}}
 
 {{< scores/g8 >}}
