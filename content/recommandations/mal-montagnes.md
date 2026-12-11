@@ -111,12 +111,14 @@ Les **symptômes** du mal aigu des montagnes surviennent après un intervalle li
 Le diagnostic du mal des montagnes est clinique.
 
 {{% /collapse %}}
-{{%collapse "Prévention" %}}
+{{%collapse "Prévention du mal des montagnes" %}}
 
 > [!WARNING]
 > La moyenne-haute altitude est déconseillée chez le nourrisson jusqu'à 12 mois (mort subite élevée au-delà de 1600 mètres -- *HCSP*, *[ffme](https://www.ffme.fr/wp-content/uploads/2019/06/bebe-altitude.pdf)*) et les femmes enceintes ne devraient pas dépasser 2500 m (*Vanderstraeten 2011*).
 
-Chez l'adulte, au-delà **3500 mètres**, la vitesse d'ascension maximale est de **400-500 mètres par jour**. En altitude, le cycle menstruel peut être perturbé.
+Chez l'adulte, au-delà **3500 mètres**, la vitesse d'ascension maximale est de **400-500 mètres par jour**.
+
+> En altitude, le cycle menstruel peut être perturbé.
 
 #### Prévention du Mal Aigu des Montagnes (MAM ou mal des montagnes)
 

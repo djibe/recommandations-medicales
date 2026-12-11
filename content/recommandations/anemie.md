@@ -59,9 +59,9 @@ VGM
 {{% /collapse %}}
 {{%collapse "Prise en charge de l'anémie" "show" %}}
 
-{{< mermaid title="Prise en charge d'une anémie. Dr JB Fron d'après Les Clés du Diagnostic et sfh" >}}
+{{< mermaid title="Conduite à tenir pour le bilan étiologique d'une anémie chez l'adulte. Dr JB Fron d'après Les Clés Clés du Diagnostic et sfh" >}}
 graph TB
-  anémie["<b>Anémie</b><br>—<br>- Femme: Hb &lt; 12 g/dL <br>- Homme: Hb &lt; 13 g/dL"] --> VGM(VGM ?) -- "&lt; 80 fl" --> microcytaire("Anémie microcytaire<br>± hypochrome<br>(CCMH &lt; 32)") --> ferritine("Ferritinémie<br>± CRP") --> ferriprive("Voir anémie<br>ferriprive")
+  anémie["<b>Anémie</b><br>—<br>Hémoglobine:<br>- Femme &lt; 12 g/dL <br>- Homme &lt; 13 g/dL"] --> VGM(VGM ?) -- "&lt; 80 fl" --> microcytaire("Anémie microcytaire<br>± hypochrome<br>(CCMH &lt; 32)") --> ferritine("Ferritinémie<br>± CRP") --> ferriprive("Voir anémie<br>ferriprive")
     VGM -- "Normal<br>80-98 fl" --> normocytaire(Anémie<br>normocytaire) --> réticulocytes(Réticulocytes)
       réticulocytes --"≥ 120 G/L:<br>Anémie<br>régénérative"--> hémolytique("- Régénération<br>post hémorragique<br>- ou mécanisme hémolytique:<br>Bilirubine libre,<br>LDH, haptoglobine") --> frottis("Frottis sanguin<br>Schizocytes ?") --> oui(Oui) -- "Thrombopénie<br>&lt; 100 G/L" --> thrombopénie("Sd de microangiopathie<br>thrombotique:<br>Avis spécialisé en urgence<br>(CNR MAT)")
         oui --> valve("Anémie hémolytique<br>isolée avec<br>valve cardiaque") --> cardiologue(Avis cardiologique)

@@ -24,7 +24,7 @@ todo = "flow | relecture"
 
 {{%article-summary%}}
 
-- L'inhalation prolongée d'amiante expose à des cancers et pathologies graves respiratoires et pleurales non guérissables
+- L'inhalation prolongée de fibres d'amiante expose à des cancers et pathologies graves respiratoires et pleurales non guérissables
 - Les travailleurs exposés à l'amiante nécessitent un suivi régulier avec la médecine du travail pendant l'ensemble de leur carrière, en coordination avec le Centre Régional de Pathologies Professionnelles et Environnementales (CRPPE)
 - En fin de carrière, ils reçoivent le relevé d'exposition qui est partagé avec la Caisse d'assurance maladie et le CRPPE
 - En cas d'exposition intermédiaire à forte à l'amiante pendant au moins 1 an, un suivi par scanner thoracique basse dose est instauré après 20-30 ans du début de l'exposition, puis répété tous les 5 à 10 ans
@@ -34,7 +34,7 @@ todo = "flow | relecture"
 {{%collapse "Définition" %}}
 
 Amiante (n.m., anciennement *asbeste*)
-: Minéraux à texture fibreuse de la famille des silicates utilisés dans l'industrie (propriétés ininflammables, isolantes ...), classés cancérigènes en 1977 (*CIRC*) et interdits d'usage en France depuis le 1^er^ janvier 1997. La toxicité est principalement liée à son inhalation.
+: Minéraux à texture fibreuse de la famille des silicates utilisés dans l'industrie (propriétés ininflammables, isolantes ...), classés cancérigènes en 1977 (*CIRC*) et interdits d'usage en France depuis le 1^er^ janvier 1997. La toxicité est principalement liée à l'inhalation de fibres de matériaux amiantés dégradés.
 : Pathologies indemnisables au titre du FIVA (latence d'apparition précisée): plaques pleurales, épaississements pleuraux ou pleurésies exsudatives (< 15 ans), asbestose (10 à 20 ans), cancer broncho-pulmonaire (30 ans), mésothéliome pleural (30 à 40 ans).
 : Pathologies reconnaissables en maladie professionnelle: cancer broncho-pulmonaire,du larynx ou des ovaires, pathologies diverses ([Tableaux des maladies professionnelles liées à l'amiante](https://www.inrs.fr/publications/bdd/mp/recherche.html?typeRegime=R&field_activites_nuisances=amiante&field_maladies=&field_numeroCAS=&mot_cles_tableau=&motsCles=&valid_RECHERCHE_MOTSCLES=Rechercher&introspection=)).
 
@@ -138,6 +138,7 @@ Autres mesures du suivi de l'exposition à l'amiante:
 {{% /collapse %}}
 {{%sources%}}
 
+- [Haut Conseil de la Santé Publique.  Avis relatif à la proposition de réponses aux personnes qui ont été exposées à l'amiante. 2025.](https://www.hcsp.fr/explore.cgi/avisrapportsdomaine?clefr=1496) (*HCSP*)
 - [Santé Publique France. L'amiante : un sujet toujours d'actualité. 12/12/2024.](https://www.anses.fr/fr/content/lamiante-sujet-toujours-dactualite)
 - [HAS. Suivi post-professionnel des personnes exposées à l'amiante - Mise à jour du protocole et de la grille de lecture d'imagerie. 2019.](https://www.has-sante.fr/jcms/p_3099768/fr/suivi-post-professionnel-des-personnes-exposees-a-l-amiante-mise-a-jour-du-protocole-et-de-la-grille-de-lecture-d-imagerie)
 - [HAS. Suivi post-professionnel après exposition à l'amiante. 2010.](https://www.has-sante.fr/jcms/c_935546/fr/suivi-post-professionnel-apres-exposition-a-l-amiante)

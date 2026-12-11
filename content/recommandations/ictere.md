@@ -7,7 +7,7 @@ synonyms = ["Jaunisse"]
 auteurs = ["Jean-Baptiste FRON"]
 date = "2023-07-18T13:33:02+02:00"
 publishdate = "2023-07-21"
-lastmod = "2023-12-15"
+lastmod = "2026-12-10"
 specialites = ["hépato-gastro-entérologie"]
 annees = "2022"
 sources = ["CDU-HGE", "BSG"]
@@ -17,29 +17,31 @@ sctid = "18165001"
 icd10 = ["R17", "E80.4"]
 image = true
 imageSrc = "Ictère faisant découvrir un cancer du pancréas. James Heilman, MD, CC BY 3.0, via Wikimedia Commons"
+rank = "false"
+writing = "ok"
 flowchart = true
 +++
 
 {{%article-summary%}}
 
-- L'ictère est dit à bilirubine non conjuguée (si la bilirubinémie non conjuguée est supérieure à 70 % de la bilirubine totale), conjuguée ou mixte
-- Le bilan de l'ictère comporte: NFS, bilirubinémie totale et conjuguée et un bilan hépatique (ASAT, ALAT, GGT, PAL) à la recherche d'une cholestase ou d'une cytolyse associée
-- Le bilan de l'ictère est complété selon que la bilirubinémie est conjuguée ou non conjuguée
-- Le syndrome de Gilbert est la première cause d'ictère à bilirubine non conjuguée. Il est bénin et ne nécessite pas d'explorations
+- L'ictère est une coloration jaune de la peau ou des conjonctives par hyperbilirubinémie conjuguée ou non conjuguée
+- Il est dit à bilirubine non conjuguée (si la bilirubinémie non conjuguée est supérieure à 70 % de la bilirubine totale), conjuguée ou mixte
+- Le bilan de l'ictère comporte: NFS, bilirubinémie totale et conjuguée et un bilan hépatique (ASAT, ALAT, GGT, PAL) à la recherche d'une cholestase ou d'une cytolyse associée. Il est complété selon que la bilirubinémie est conjuguée ou non conjuguée
 - L'échographie abdominale est le premier examen à demander en cas d'ictère à bilirubine conjuguée à la recherche d'une dilatation des voies biliaires
-- Le traitement et la prise en charge de l'ictère dépend de l'étiologie identifiée
+- Le syndrome de Gilbert est la première cause d'ictère à bilirubine non conjuguée. Il est bénin et ne nécessite pas d'explorations
+- Le traitement et la prise en charge de l'ictère dépendent de l'étiologie
 
 {{%/article-summary%}}
-{{%collapse "Définition" %}}
+{{%collapse "Définitions" %}}
 
 Ictère
-: Coloration jaunes des téguments ou des conjonctives par **hyperbilirubinémie conjuguée ou non conjuguée**. L'ictère apparaît souvent pour une bilirubinémie supérieure à **50 µmol/L**.
+: Coloration jaune des téguments ou des conjonctives par **hyperbilirubinémie conjuguée ou non conjuguée**. L'ictère apparaît souvent pour une bilirubinémie supérieure à **50 µmol/L**.
 
 Ictère à bilirubine non conjuguée
 : Ictère avec une bilirubinémie non conjuguée supérieure à **70 % de la bilirubinémie totale**. Sinon il s'agit d'un ictère à bilirubine conjuguée ou mixte.
 
 Syndrome de Gilbert (*ex* maladie de Gilbert)
-: Situation **bénigne** familiale récessive atteignant 5 à 8 % de la population donnant une hyperbilirubinémie non conjuguée modérée et fluctuante (toujours inférieure à 80 µmol/L). Le bilan hépatique est normal par ailleurs.
+: Situation **bénigne**, familiale et récessive, atteignant 5 à 8 % de la population et donnant une hyperbilirubinémie non conjuguée modérée et fluctuante (toujours inférieure à 80 µmol/L). Le bilan hépatique est normal par ailleurs.
 : Le syndrome de Gilbert est lié à une mutation du gène de la glucuronyl-transférase. Il est aggravé par la fatigue, le jeûne et les infections.
 
 ### Abréviations
@@ -64,19 +66,19 @@ VBP
 {.dl-inline}
 
 {{% /collapse %}}
-{{%collapse "Étiologie de l'ictère" %}}
+{{%collapse "Étiologie" %}}
 
-Les causes d'ictère sont nombreuses et classées selon qu'elles sont à bilirubine conjuguée ou non conjuguée.
+Les causes d'ictère sont nombreuses et classées selon qu'elles sont à **bilirubine conjuguée** ou **non conjuguée**.
 
-### Ictère à bilirubine non conjuguée
+### Étiologie de l'ictère à bilirubine non conjuguée
 
 - **Syndrome de Gilbert**
 - Hémolyse
 - Dysérythropoïèse
 
-### Ictère à bilirubine conjuguée ou mixte
+### Étiologie de l'ictère à bilirubine conjuguée ou mixte
 
-- Ictère par cholestase: augmentation des PAL, [GGT]({{% relref "augmentation-gamma-gt.md" %}}) et de la bilirubine conjuguée
+- Ictère par cholestase: augmentation des phosphatases alcalines (PAL), [Gamma-GT]({{% relref "augmentation-gamma-gt.md" %}}) et de la bilirubine conjuguée
   - Pathologie des canaux biliaires: [cholangite sclérosante primitive]({{% relref "cholangite-sclerosante-primitive.md" %}})
   - **Obstruction des canaux biliaires** surtout: [cancer du pancréas]({{% relref "cancer-pancreas.md" %}}), cholangiocarcinome et lithiase de la voie biliaire principale. Autres causes: sténose post-opératoire, [pancréatite chronique]({{% relref "pancreatite-chronique.md" %}}) calcifiante, adénopathie ou [cholangite sclérosante primitive]({{% relref "cholangite-sclerosante-primitive.md" %}})
   - Pathologie des canalicules biliaires: médicamenteuse, auto-immune ([cholangite biliaire primitive]({{% relref "cholangite-biliaire-primitive.md" %}})), virale, génétique
@@ -86,16 +88,18 @@ Les causes d'ictère sont nombreuses et classées selon qu'elles sont à bilirub
 {{% /collapse %}}
 {{%collapse "Clinique" %}}
 
-Urgence à rechercher devant un ictère: angiocholite et insuffisance hépatique (cirrhose, [hépatite](/tags/hepatite/)). **Signe de gravité:** encéphalopathie hépatique avec baisse de TP et facteur V < 50 %.
-{.alert .alert-warning}
+> [!WARNING]
+> Les urgences à rechercher devant un ictère sont l'angiocholite et l'insuffisance hépatique (cirrhose, [hépatite](/tags/hepatite/)). Les signes de gravité sont l'encéphalopathie hépatique avec baisse de TP et facteur V < 50 %.
 
-### Tableau clinique de l'ictère à bilirubine non conjuguée
+### Tableaux cliniques de l'ictère
+
+Ictère à bilirubine non conjuguée:
 
 - Urines claires
 - Selles normales
 - En cas d'hémolyse intravasculaire: urines foncées (<< Coca-Cola >>), augmentation des réticulocytes et LDH, diminution de l'haptoglobine voire anémie
 
-### Tableau clinique de l'ictère à bilirubine conjuguée
+Ictère à bilirubine conjuguée:
 
 - Urines foncées
 - Selles décolorées
@@ -106,16 +110,16 @@ Urgence à rechercher devant un ictère: angiocholite et insuffisance hépatique
 
 ### Interrogatoire
 
-- Antécédents personnels  
-  [Hépatite](/tags/hepatite/), cirrhose, [déficit en G6PD]({{% relref "deficit-g6pd.md" %}})
+- Antécédents  
+  [Hépatite](/tags/hepatite/), cirrhose, [déficit en G6PD]({{% relref "deficit-g6pd.md" %}}).
 - Antécédents familiaux  
   Syndrome de Gilbert, [cancer du pancréas]({{% relref "cancer-pancreas.md" %}}).
 - Alcool, tabac
 - Traitements en cours
 - Voyage tropical dans les 3 mois ([paludisme]({{% relref "paludisme.md" %}}))
 - Rapports sexuels à risque
-- Symptômes
-  - Généraux: fièvre, frissons
+- Symptômes:
+  - Signes généraux: fièvre, frissons
   - Coloration des urines et des selles
   - [Prurit](/tags/prurit/)
   - Douleur de l'hypochondre droit irradiant à l'épaule
@@ -123,6 +127,7 @@ Urgence à rechercher devant un ictère: angiocholite et insuffisance hépatique
 
 ### Examen clinique
 
+- Pression artérielle, fréquence cardiaque
 - Température
 - Poids, taille, IMC et variations
 - Coloration de la peau et des muqueuses
@@ -145,8 +150,6 @@ Bilan de première intention en cas d'ictère:
 
 > -- *CDU-HGE 2022*
 
-Autres examens selon le contexte.
-
 *Note de la rédaction*: intérêt de répéter les dosages de bilirubine.
 
 ### Bilan d'ictère de 2e intention selon l'orientation étiologique
@@ -165,14 +168,14 @@ Autres examens selon le contexte.
 {{% /collapse %}}
 {{%collapse "Traitement" %}}
 
-Le traitement et la prise en charge de l'ictère dépend de l'étiologie retrouvée.
+Le traitement et la prise en charge de l'ictère dépendent de l'étiologie identifiée.
 
-Information du patient: [guide AFEF](https://afef.asso.fr/jaunisse/)
+Information du patient: [guide AFEF ictère](https://afef.asso.fr/jaunisse/).
 
 {{% /collapse %}}
 {{%collapse "Prise en charge d'un ictère" "show" %}}
 
-{{< mermaid title="Conduite à tenir pour la prise en charge d'un ictère chez un adulte. Dr JB Fron d'après CDU-HGE 2022 et BSG" >}}
+{{< mermaid title="Conduite à tenir devant ictère et bilan recommandé chez un adulte. Dr JB Fron d'après CDU-HGE et BSG" >}}
 graph TB
 ictère[Ictère] --> clinique(Examen clinique) --> biologie("<b>Bilan</b><br>—<br>- NFS<br>- Bili totale et conjuguée<br>- ASAT, ALAT, GGT, PAL")
 style ictère stroke:#4150f5, stroke-width:1px

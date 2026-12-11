@@ -407,7 +407,7 @@ Il est déconseillé de descendre sous **1600 kcal/j** (même en situation d'[ob
   1^re^ grossesse sauf carte de groupe.
 - ± RAI  
   Si Rh- ou antécédent de transfusion.
-- Sérologies {{%tooltip "Sauf vaccination double dose documentée"%}}rubéole{{%/tooltip%}}, toxoplasmose, syphilis, VIH, VHC, {{%tooltip "AgHBs sans vaccination"%}}anti-HBs{{%/tooltip%}}
+- Sérologies rubéole, toxoplasmose, CMV, syphilis, VIH, VHC, anti-HBs
 - ± glycémie à jeun  
   ≥ 35 ans, surpoids, antécédent de diabète gestationnel ou macrosomie ou familial de diabète type 2.
 - ± TSH si symptômes aspécifiques {{< modal-btn modal-fdr-hypothyroidie >}}et facteurs de risque{{< /modal-btn >}}

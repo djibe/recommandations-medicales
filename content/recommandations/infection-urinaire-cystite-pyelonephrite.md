@@ -326,6 +326,7 @@ graph TB
 {{% /collapse %}}
 {{%sources%}}
 
+- [Comité des Pratiques Professionnelles de l'AFU (CPP-AFU). Recommandation de bonne pratique << Place de l'ECBU avant une prise en charge urologique chirurgicale ou interventionnelle chez l'adulte et modalités de traitement en cas de colonisation >>. 2026.](https://sfar.org/recommandation-de-bonne-pratique-place-de-lecbu-avant-une-prise-en-charge-urologique-chirurgicale-ou-interventionnelle-chez-ladulte-et-modalites-de-traitement-en-cas-de-coloni/?utm_source=rss&utm_medium=rss&utm_campaign=recommandation-de-bonne-pratique-place-de-lecbu-avant-une-prise-en-charge-urologique-chirurgicale-ou-interventionnelle-chez-ladulte-et-modalites-de-traitement-en-cas-de-coloni)
 - [SPILF. Info-antibio N°107. 25/12/2025. (PDF)](https://www.infectiologie.com/UserFiles/File/spilf/atb/info-antibio/info-antibio-dureeatb.pdf)
 - [Laekeman G. La poudre de canneberge pour prévenir les infections urinaires récurrentes ?. Minerva. 2025.](https://minerva-ebp.be/FR/Analysis/928)
 - [HAS, SPILF. Choix et durées d'antibiothérapies : Pyélonéphrite aiguë de la femme. Recommander les bonnes pratiques. 2025.](https://www.has-sante.fr/jcms/c_2722914/fr/choix-et-durees-d-antibiotherapies-pyelonephrite-aigue-de-la-femme)

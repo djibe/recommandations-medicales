@@ -90,7 +90,7 @@ IU
 
 Colonisation urinaire
 : Présence d'au moins un germe à l'ECBU en l'absence de symptômes.
-: Pas de dépistage ni de traitement, sauf avant intervention urologique.
+: Pas de dépistage ni de traitement, sauf avant intervention urologique (*ex.* bilan urodynamique, RTUP, RTUV).
 
 En cas de bactériurie documentée associée à des symptômes non spécifiques (confusion, perte d'autonomie aiguë, aggravation soudaine, décompensation organique, marche instable ou chutes) et l'absence de signes de cystite, on parle de **bactériurie d'importance clinique indéterminée**. Elle survient surtout chez l'homme après 75 ans.
 
@@ -226,6 +226,7 @@ Recommandations pour l'**antibiothérapie de la pyélonéphrite aiguë** de l'ho
 
 - [SPILF. Info-antibio N°109. 25/06/2026. (PDF)](https://www.infectiologie.com/UserFiles/File/spilf/atb/info-antibio/info-antibio-2026-06-ium.pdf)
 - [Lafaurie M, Bruyère F, Boutfol W, et al. Updated guidelines for management of community-acquired urinary tract infections in adult men by the French infectious disease society (SPILF). Infect Dis Now. 2026.](https://www.sciencedirect.com/science/article/abs/pii/S2666991926000692) (SPILF, AFU, CNGE, SFGG, SFM, SFMU, SFPT, SNFMI)
+- [Comité des Pratiques Professionnelles de l'AFU (CPP-AFU). Recommandation de bonne pratique << Place de l'ECBU avant une prise en charge urologique chirurgicale ou interventionnelle chez l'adulte et modalités de traitement en cas de colonisation >>. 2026.](https://sfar.org/recommandation-de-bonne-pratique-place-de-lecbu-avant-une-prise-en-charge-urologique-chirurgicale-ou-interventionnelle-chez-ladulte-et-modalites-de-traitement-en-cas-de-coloni/?utm_source=rss&utm_medium=rss&utm_campaign=recommandation-de-bonne-pratique-place-de-lecbu-avant-une-prise-en-charge-urologique-chirurgicale-ou-interventionnelle-chez-ladulte-et-modalites-de-traitement-en-cas-de-coloni)
 - [SPILF. Info-antibio N°107. 25/12/2025. (PDF)](https://www.infectiologie.com/UserFiles/File/spilf/atb/info-antibio/info-antibio-dureeatb.pdf)
 - {{< references/aderim >}}
 
