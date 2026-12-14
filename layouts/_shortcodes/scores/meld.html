@@ -1,0 +1,124 @@
+
+<p class="mb-3">Le score <dfn><abbr title="Model for End-stage Liver Disease" lang="en">MELD</abbr></dfn> (Model for End-stage Liver Disease) est un score biologique de référence,
+  valider pour évaluer la gravité d'une <strong>cirrhose hépatique</strong> et le risque de mortalité à court terme.</p>
+<p>Il est notamment utilisé pour déterminer la priorité d’accès à la transplantation hépatique.</p>
+<div id="score-meld">
+  <div class="form-group floating-label textfield-box form-ripple">
+    <label for="meld-1">Bilirubine totale (µmol/L)</label>
+    <input aria-describedby="meld-1" class="form-control" id="meld-1" type="number" min="0.1" step="any" required>
+  </div>
+  <div class="form-group floating-label textfield-box form-ripple">
+    <label for="meld-2">Créatinine (µmol/L)</label>
+    <input aria-describedby="meld-2" class="form-control" id="meld-2" type="number" min="0.1" max="352" step="any" required>
+  </div>
+  <div class="form-group floating-label textfield-box form-ripple">
+    <label for="meld-3">INR (%)</label>
+    <input aria-describedby="meld-3" class="form-control" id="meld-3" type="number" min="0.1" step="any" required>
+  </div>
+  <div class="form-check mb-3">
+    <input class="form-check-input" id="meld-dialysis" type="checkbox">
+    <label class="form-check-label" for="meld-dialysis">Patient dialysé</label>
+  </div>
+  <div class="form-check mb-3">
+    <input class="form-check-input" id="meld-avk" type="checkbox">
+    <label class="form-check-label" for="meld-avk">Patient traité par antivitamine K (AVK)</label>
+  </div>
+  <div class="form-group floating-label textfield-box form-ripple" id="meld-factor-v-group" hidden>
+    <label for="meld-4">Facteur V (%)</label>
+    <input aria-describedby="meld-4" class="form-control" id="meld-4" type="number" min="0.1" step="any">
+    <small class="form-text text-muted">Utilisé pour estimer l'INR chez les patients sous AVK.</small>
+  </div>
+</div>
+<div class="alert bg-light d-flex mt-md-4">
+  <div class="d-flex flex-column align-items-center justify-content-evenly" style="min-width: 5rem;">
+    <p class="typography-overline score-output-title">MELD</p>
+    <output class="score-output" id="meldScore">-</output>
+  </div>
+  <p id="meldText" class="lead m-auto">Veuillez compléter les informations</p>
+</div>
+<p>Le score MELD varie de 6 à 40. Plus il est élevé, plus le risque de mortalité est important.
+  Il ne prend toutefois pas en compte toutes les complications de la cirrhose, notamment l’ascite et l’encéphalopathie hépatique.</p>
+<blockquote class="mt-4">
+  <p class="small" lang="en">
+    <a
+      href="https://pubmed.ncbi.nlm.nih.gov/11172350/"
+      rel="external nofollow noopener">
+      Kamath PS, Wiesner RH, Malinchoc M, et al. A model to predict survival in patients with end-stage liver disease. Hepatology. 2001;33(2):464-470. doi:10.1053/jhep.2001.22172
+    </a> <br>et
+    <a
+      href="https://www.agence-biomedecine.fr/IMG/pdf/french-liver-allocation-policy-handbook.pdf"
+      rel="external nofollow noopener"
+      >Agence de la biomédecine. French Liver Allocation Policy Handbook. MELD score.</a>
+  </p>
+</blockquote>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const scoreMeld = document.getElementById('meldScore')
+  const textMeld = document.getElementById('meldText')
+  const bilirubinElem = document.getElementById('meld-1')
+  const creatinineElem = document.getElementById('meld-2')
+  const inrElem = document.getElementById('meld-3')
+  const factorVElem = document.getElementById('meld-4')
+  const dialysisElem = document.getElementById('meld-dialysis')
+  const avkElem = document.getElementById('meld-avk')
+  const factorVGroup = document.getElementById('meld-factor-v-group')
+  const isPositive = element => {
+    const value = Number(element.value)
+    return element.value.trim() !== '' && Number.isFinite(value) && value > 0
+  }
+  const calcMeld = () => {
+    const bilirubin = Number(bilirubinElem.value)
+    const creatinine = Number(creatinineElem.value)
+    const dialysis = dialysisElem.checked
+    const avk = avkElem.checked
+    const allInputsValid =
+      isPositive(bilirubinElem) &&
+      (dialysis || isPositive(creatinineElem)) &&
+      (avk ? isPositive(factorVElem) : isPositive(inrElem))
+    if (!allInputsValid) {
+      scoreMeld.textContent = '-'
+      textMeld.textContent = 'Veuillez compléter les informations clinico-biologiques'
+      return
+    }
+    const bilirubinMgDl = Math.max(1, bilirubin * 0.06)
+    const creatinineMgDl = dialysis
+      ? 4
+      : Math.min(4, Math.max(1, creatinine * 0.0113))
+    const inr = avk
+      ? Math.pow(Number(factorVElem.value) / 94.9, -0.81)
+      : Number(inrElem.value)
+    const inrCorrected = Math.max(1, inr)
+    const initialScore =
+      0.957 * Math.log(creatinineMgDl) +
+      0.378 * Math.log(bilirubinMgDl) +
+      1.120 * Math.log(inrCorrected) +
+      0.6431
+    const score = Math.min(
+      40,
+      Math.max(6, Math.round(10 * Math.max(0, initialScore)))
+    )
+    scoreMeld.textContent = score
+    let message = 'Score MELD calculé selon la formule classique.'
+    if (dialysis) {
+      message += ' Créatinine retenue : 4 mg/dL (dialyse).'
+    }
+    if (avk) {
+      message += ' INR estimé à partir du facteur V.'
+    }
+    textMeld.textContent = message
+  }
+  const updateFields = () => {
+    const avk = avkElem.checked
+    inrElem.disabled = avk
+    factorVGroup.hidden = !avk
+    calcMeld()
+  }
+  ;[bilirubinElem, creatinineElem, inrElem, factorVElem].forEach(input => {
+    input.addEventListener('input', calcMeld)
+  })
+
+  dialysisElem.addEventListener('change', calcMeld)
+  avkElem.addEventListener('change', updateFields)
+  updateFields()
+})
+</script>
