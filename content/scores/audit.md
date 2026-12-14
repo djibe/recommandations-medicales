@@ -1,6 +1,5 @@
 +++
 title = "Questionnaire AUDIT (alcool)"
-titleSeo = "Questionnaire AUDIT (alcool)"
 description = "Le questionnaire AUDIT est un score de référence, validé pour le repérage d'un mésusage de l'alcool"
 longHtml = true
 noSearchContent = true

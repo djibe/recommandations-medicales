@@ -315,6 +315,6 @@ D'autres traitements médicamenteux sont possibles: stimulants (amphétamine) ou
 - [ANSM. Méthylphénidate : données d'utilisation et de sécurité d'emploi en France. 2021.](https://ansm.sante.fr/actualites/methylphenidate-donnees-dutilisation-et-de-securite-demploi-en-france)
 - [Wolraich ML, et al. Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of Attention-Deficit/Hyperactivity Disorder in Children and Adolescents. Pediatrics. 2019.](https://pmc.ncbi.nlm.nih.gov/articles/pmid/31570648/)
 - Prescrire
-- [NICE. Attention deficit hyperactivity disorder: diagnosis and management. NICE guideline. 2019.](https://www.nice.org.uk/guidance/ng87)
+- [NICE. Attention deficit hyperactivity disorder: diagnosis and management. NICE guideline. 2026.](https://www.nice.org.uk/guidance/ng87)
 
 {{%/sources%}}

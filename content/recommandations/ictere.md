@@ -170,7 +170,7 @@ Bilan de première intention en cas d'ictère:
 
 Le traitement et la prise en charge de l'ictère dépendent de l'étiologie identifiée.
 
-Information du patient: [guide AFEF ictère](https://afef.asso.fr/jaunisse/).
+Information du patient: [guide SNFGE](https://www.snfge.org/grand-public/maladies-digestives/jaunisse-ictere) et [guide AFEF](https://afef.asso.fr/jaunisse/).
 
 {{% /collapse %}}
 {{%collapse "Prise en charge d'un ictère" "show" %}}
