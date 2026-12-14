@@ -8,10 +8,10 @@ synonyms = []
 auteurs = ["Jean-Baptiste FRON"]
 date = "2021-04-30T19:57:00+02:00"
 publishdate = "2021-05-01"
-lastmod = "2026-10-03"
+lastmod = "2026-12-14"
 specialites = ["endocrinologie", "gynécologie-obstétrique"]
-annees = "2025"
-sources = ["HAS", "SFD", "CNGOF"]
+annees = "2026"
+sources = ["SFD", "CNGOF", "HAS"]
 tags = ["diabète", "grossesse", "insuline"]
 english = ["Gestational diabetes mellitus (GDM)"]
 sctid = "11687002"
@@ -20,22 +20,23 @@ flowchart = true
 image = true
 imageSrc = "Illustration du diabète gestationnel par vectorjuice / Freepik"
 rank = "ok"
-writing = "ok"
-todo = "garabedjan, TODO: TOUTES AU 1er TRI EN FRANCE, capteur possible, pas de risque si démarrage sous metformine, HGPO à M3 post partum (OMS)"
+writing = "false"
+todo = "TODO: pas de risque si démarrage sous metformine"
 +++
 
 {{%article-summary%}}
 
 - Le diabète gestationnel (DG) est une hyperglycémie transitoire à jeun pendant la grossesse (absence d'hyperglycémie pré-existante)
-- Dépistage du diabète gestationnel:
-  - Indications au dépistage du DG: âge ≥ 35 ans, surpoids, antécédent familial au 1^er^ degré de diabète type 2, antécédent de macrosomie, de diabète gestationnel ou de chirurgie bariatrique, [SOPK]({{% relref "syndrome-ovaires-polykystiques-sopk.md" %}}) (nécessite une HGPO)
-  - Dépister par glycémie à jeun au premier trimestre puis par hyperglycémie provoquée par voie orale 75g (HGPO) entre 24 et 28 semaines d'aménorrhée (SA)
-- Le diagnostic de diabète gestationnel est biologique: glycémie à jeun ≥ 0,92 g/L ou HGPO H0 ≥ 0,92 g/L et/ou H1 > 1,80 g/L et/ou H2 ≥ 1,53 g/L
+- Le dépistage du diabète gestationnel est recommandé en cas de facteur de risque:
+  - Âge ≥ 40 ans, obésité, antécédent familial au 1^er^ degré de diabète type 2, antécédent d'enfant macrosome ou de diabète gestationnel
+  - Dépister par glycémie à jeun de 10 à 14 SA puis par hyperglycémie provoquée par voie orale 75 g (HGPO) de 24 à 28 semaines d'aménorrhée (SA)
+- Le diagnostic de diabète gestationnel est biologique: glycémie à jeun ≥ 0,95 g/L ou HGPO H0 ≥ 0,92 g/L et/ou H1 > 1,80 g/L et/ou H2 ≥ 1,53 g/L
 - La prise en charge du diabète gestationnel est spécialisée en diabétologie ou à la maternité:
-  - Autosurveillance glycémique et diététique, capteur possible
-  - Objectifs glycémiques du diabète gestationnel: glycémie à jeun < 0,7 - 0,95 g/L et post-prandiale H2 < 1,20 g/L
-  - Objectif de terme de grossesse: 39 SA
-  - Surveillance de la glycémie à la consultation post-natale puis tous les 1 à 3 ans à vie
+  - Autosurveillance glycémique et diététique
+  - Objectifs glycémiques du diabète gestationnel: glycémie à jeun dans la tranche 0,7 - 0,95 g/L et post-prandiale H2 < 1,20 g/L
+  - En cas de macrosomie suspectée: échographie supplémentaire à 36-37 SA, césarienne à partir de 4,5 kg
+  - Nouvelle HGPO 4 à 12 semaines après l'accouchement, puis tous les 1 à 3 ans à vie
+  - Maintenir le changement du mode de vie de façon pérenne pour la mère et une vie dynamique pour l'enfant
 
 Chapitre lié: [diabète type 2 pré-existant]({{% relref "diabete-type-2.md" %}})
 
@@ -43,11 +44,11 @@ Chapitre lié: [diabète type 2 pré-existant]({{% relref "diabete-type-2.md" %}
 {{%collapse "Définition" %}}
 
 Diabète gestationnel (DG)
-: Hyperglycémie à jeun gravidique sans hyperglycémie avant la grossesse.  
+: Hyperglycémie à jeun gravidique sans hyperglycémie avant la grossesse. Il est dit précoce avant 20 SA.  
 C'est un facteur de risque de complications obstétricales:  
-    - Maternelles: [pré-éclampsie]({{% relref "pre-eclampsie.md" %}}), césarienne, traumatisme périnéal
+    - Maternelles: [pré-éclampsie]({{% relref "pre-eclampsie.md" %}}), HTA gravidique césarienne, traumatisme périnéal
     - Fœtales: macrosomie, hydramnios (rare), hyperbilirubinémie, dystocie des épaules, mortalité, hypoglycémie, prématurité
-: La prévalence du diabète gestationnel est de 8 % (2012) et en augmentation. Le risque à long terme de [diabète de type 2]({{% relref "diabete-type-2.md" %}}) est multiplié par 7.
+: La prévalence du diabète gestationnel est de 16,4 % (2021), en augmentation. Le risque à long terme de [diabète de type 2]({{% relref "diabete-type-2.md" %}}) est multiplié par 7.
 : Le diabète gestationnel est sur-dépisté: 76 % des femmes enceintes versus 42 % attendus (*Regnault 2012*).
 
 Rappels sur le diabète gestationnel:
@@ -101,44 +102,44 @@ T1
 
 ### Indications au dépistage du diabète gestationnel
 
-Indication au dépistage du diabète gestationnel en présence d'au moins un facteur de risque parmi:
+Indication au dépistage du diabète gestationnel (10-14 puis 24-28 SA) en présence d'au moins un facteur de risque parmi:
 
 {{%info%}}
 
-1. Âge maternel ≥ 35 ans
-2. IMC ≥ 25 kg/m²
+1. Âge maternel ≥ 40 ans
+2. Obésité (IMC ≥ 30 kg/m²)
 3. Antécédent familial de [diabète](/tags/diabete/) au 1^er^ degré
-4. Antécédent personnel de diabète gestationnel ou de chirurgie bariatrique
-5. Antécédent de macrosomie  
-  Poids de naissance ≥ 4 kg.
-6. [Syndrome des ovaires polykystiques]({{% relref "syndrome-ovaires-polykystiques-sopk.md" %}}) (SOPK/SMOP -- *ESHRE 2023*)  
-  Dès le désir de grossesse ou rattrapage à 24-28 SA.
+4. Antécédent personnel de diabète gestationnel
+5. Antécédent d'enfant macrosome (≥ 4 kg)
 
-> -- *HAS 2025*, reprenant *CNGOF/SFD 2010*, *BARIA-MAT*
+> -- *CNGOF/SFD 2026*
 {{%/info%}}
+
+**NB.** En cas de **grossesse gémellaire** et de facteur de risque, un seul dépistage au 1^er^ trimestre.
 
 ### Critères diagnostiques du diabète gestationnel
 
 Recommandations pour le diagnostic du diabète gestationnel:
 
-- Au premier trimestre: **glycémie à jeun ≥ 0,92 g/L** (*HAS 2025* reprenant *IADPSG*)
-- Entre 24 et 28 semaines d'aménorrhée (SA) par l'**HGPO 75 g**:  
+- De 10 à 14 semaines d'aménorrhée (SA) (1^er^ trimestre): **glycémie à jeun de 0,95 à 1,25 g/L**  
+  Diabète préexistant méconnu ≥ 1,26 g/L.
+- De 24 à 28 SA par l'**HGPO 75 g**:  
   Glycémie H0 ≥ ==0,92 g/L== et/ou H1 ≥ 1,80 g/L et/ou ==H2 ≥ 1,53 g/L==.
 
 ---
 
-Au diagnostic, adresser en diabétologie ou à la maternité de son choix pour la mise en place d'une auto-surveillance glycémique et des consultations diététiques.
-
-> Le jeûne ou un régime pauvre en glucide dans les 3 jours précédant l'hyperglycémie provoquée par voie orale (HGPO) peuvent augmenter la glycémie et fausser les résultats (*ADA 2023*).
+Au diagnostic, adresser en **diabétologie** ou à la **maternité** de son choix pour la mise en place d'une auto-surveillance glycémique et des consultations diététiques.
 
 > [!WARNING]
-> Une glycémie à jeun supérieure à 1,26 g/L en début de grossesse (à 2 reprises) est un diagnostic de [diabète de type 2]({{% relref "diabete-type-2.md" %}}).
+> Une glycémie à jeun supérieure à 1,26 g/L en début de grossesse (à 2 reprises), ou supérieure à 2 g/l avec des signes hyperglycémiques, est un diagnostic de [diabète de type 2]({{% relref "diabete-type-2.md" %}}).
 
 {{% /collapse %}}
 {{%collapse "Traitement du diabète gestationnel" %}}
 
 > [!INFO]
-> Objectifs glycémiques du diabète gestationnel ou d'une grossesse chez la diabétique: glycémie à jeun < 0,95 g/L et 2 heures après le début du repas < 1,20 g/L.
+> Les objectifs glycémiques du diabète gestationnel (ou d'une grossesse chez la diabétique) sont: glycémie à jeun < 0,95 g/L et 2 heures après le début du repas < 1,20 g/L.
+
+Le suivi du diabète gestationnel peut être réalisé en consultation ou par télésurveillance avec un dispositif médical connecté.
 
 ### Mesures hygiéno-diététiques (RHD)
 
@@ -152,9 +153,14 @@ Prise en charge hygiéno-diététique recommandée pour toutes les femmes ayant 
 
 ### Auto-surveillance glycémique (ASG)
 
-- Capteur de glycémie ou autosurveillance pour suivi de la glycémie à jeun et post-prandiale (H2)
-- Si glycémie à jeun (GAJ) ≥ 0,95 g/L à jeun ou ≥ 1,20 g/L 2 heures après le repas pendant 7 à 10 jours malgré les mesures hygiéno-diététiques: recours à l'insulinothérapie
+- **Autosurveillance glycémique** pour le suivi de la glycémie à jeun et post-prandiale (H2)  
+  Le matin à jeun, puis trois glycémies post-prandiales à 2 heures.
+- Si glycémie à jeun (GAJ) ≥ **0,95 g/L à jeun** ou ≥ **1,20 g/L 2 heures après** le repas pendant 7 à 10 jours malgré les mesures hygiéno-diététiques: recours à l'insulinothérapie, 4-6 glycémies/j
+- En cas d'efficacité des changements du mode de vie sous 7-14 jours: surveillance 1 jour/2
 - Auto-surveillance glycémique poursuivie en [post-partum]({{% relref "post-partum.md" %}}) immédiat
+
+> [!INFO]
+> << Les données actuelles sont insuffisantes en qualité et en nombre pour émettre une recommandation quant à l'utilisation de la mesure continue du glucose. >> -- *CNGOF/SFD 2026*
 
 ### Indications à l'insuline au cours du diabète gestationnel
 
@@ -174,21 +180,17 @@ Insulines utilisées en sécurité pour le traitement du diabète gestationnel: 
 
 ### Pour en savoir plus: surveillance obstétricale périnatale du diabète gestationnel
 
-- Diabète gestationnel bien équilibré  
-  Pas de suivi spécialisé particulier si pas de pathologie ou facteur de risque surajouté.
-- Diabète type 2 découvert pendant la grossesse  
-  Renforcer la surveillance fœtale après 32 semaines d'aménorrhée (SA).
-- Si maturation pulmonaire fœtale par corticoïdes:  
-  Auto-surveillance glycémique stricte ± insuline.
-- Objectif de terme: **39 SA**
-- Césarienne proposée quand poids fœtal > 4250-4500 g (grade C)
-- Si DG + ATCD césarienne:  
-  Césarienne non systématique (grade C)
+- Diabète gestationnel bien équilibré: pas de suivi spécialisé supplémentaire en l'absence de pathologie ou de facteur de risque surajouté.
+- Diabète type 2 découvert pendant la grossesse: renforcer la surveillance fœtale après 32 semaines d'aménorrhée (SA)
+- En cas de suspicion de macrosomie, poids fœtal > 90^e^ percentile ou déséquilibre du diabète: **échographie obstétricale** supplémentaire à 36-37 SA
+- Si maturation pulmonaire fœtale par corticoïdes: aAuto-surveillance glycémique stricte ± insuline
+- En cas de DG difficile à équilibrer ou de suspicion de macrosomie fœtale: objectif de terme entre 38 et 39 SA
+- **Césarienne** proposée quand poids fœtal ≥ 4500 g
 
 {{% /collapse %}}
 {{%collapse "Suivi en post-partum et à long terme" %}}
 
-Les complications métaboliques sont élevées: risque de récidive de diabète gestationnel de 30 à 84%, de {{< modal-btn modal-metabolique >}}syndrome métabolique{{< /modal-btn >}} (RR 2-5), de diabète type 2 (RR 7) et de maladie cardiovasculaire (RR 1,7).
+Les complications métaboliques après un diabète gestationnel sont élevées: risque de récidive de diabète gestationnel de 50 %, de diabète type 2 (RR 6-9) et de maladie cardiovasculaire (RR 2).
 {.alert .alert-info}
 
 Le suivi après un diabète gestationnel comprend:
@@ -197,14 +199,14 @@ Le suivi après un diabète gestationnel comprend:
 - Si autres facteurs de risque cardiovasculaire: [contraception]({{% relref "contraception.md" %}}) par DIU préférable
 - Information de la patiente
   - En cas de nouvelle grossesse: dépistage du diabète gestationnel
-  - Glycémie à jeun à la consultation post-natale
+  - **HGPO 75 g** entre 4 et 12 semaines post partum
   - avant nouvelle grossesse
   - et **tous les 1 à 3 ans à vie** (au moins 25 ans)
 - Mesures hygiéno-diététiques
   - Activité physique régulière 30 à 60 minutes 5 jours par semaine
   - Alimentation équilibrée
   - [Arrêt du tabac]({{% relref "arret-tabac.md" %}})
-- Pour l'enfant: surveillance pondérale et activité physique régulière
+- **Pour l'enfant:** surveillance pondérale et activité physique régulière
 
 {{% /collapse %}}
 {{%collapse "Nutrition et diabète gestationnel" %}}
@@ -217,19 +219,19 @@ Le développement d'un diabète gestationnel ne modifie pas les consignes valabl
 {{% /collapse %}}
 {{%collapse "Prise en charge du diabète gestationnel" "show" %}}
 
-{{< mermaid title="Conduite à tenir pour le dépistage et la prise en charge du diabète gestationnel. Dr JB Fron d'après HAS 2025, SFD/CNGOF 2010" >}}
+{{< mermaid title="Conduite à tenir pour le dépistage et la prise en charge du diabète gestationnel. Dr JB Fron d'après SFD/CNGOF 2026" >}}
 graph TB
-fdr["<b>Facteurs de risque de<br>diabète gestationnel</b><br>—<br>1. Âge ≥ 35 ans<br>2. IMC ≥ 25 kg/m²<br>3. ATCD familial 1<sup>er</sup> degré de DT2<br>4. ATCD de DG<br>5. ATCD de macrosomie<br>6. SOPK (HGPO)"]
+fdr["<b>Facteurs de risque de<br>diabète gestationnel</b><br>—<br>1. Âge ≥ 40 ans<br>2. IMC ≥ 30 kg/m²<br>3. ATCD familial 1<sup>er</sup> degré de diabète<br>4. ATCD de diabète gestationnel<br>5. ATCD de macrosomie"]
 style fdr stroke:#4150f5, stroke-width:1px
-  fdr -- Oui --> gaj("<b>1<sup>er</sup> trimestre de grossesse</b><br>Glycémie à jeun")
-    gaj -- "&lt; 0,92 g/L" --> hgpo("<b>24-28 SA: HGPO 75 g</b><br>—<br>≥ 1 critère mesuré ?<br>- H0 ≥ 0,92 g/L<br>- H1 ≥ 1,83 g/L<br>- H2 ≥ 1,53 g/L")
+  fdr -- Oui --> gaj("<b>10-14 SA</b> (T1)<br>—<br>Glycémie à jeun")
+    gaj -- "&lt; 0,95 g/L" --> hgpo("<b>24-28 SA:</b><br>HGPO 75 g<br>—<br>≥ 1 critère mesuré ?<br>- H0 ≥ 0,92 g/L<br>- H1 ≥ 1,83 g/L<br>- H2 ≥ 1,53 g/L")
       hgpo -- Non --> arret2(Arrêt des bilans)
       hgpo -- Oui --> DG
-    gaj -- "≥ 0,92 g/L" --> DG(Diabète gestationnel)
+    gaj -- "0,95-1,25 g/L" --> DG(Diabète gestationnel)
       DG --> diabeto(Diabétologue)
-    gaj -- "≥ 1,26 g/L<br>à 2 reprises" --> DT2(Diabète type 2)
+    gaj -- "≥ 1,26 g/L<br>à 2 reprises<br>ou 2 g/L<br>avec signes" --> DT2(Diabète type 2)
       DT2 --> diabeto
-  fdr -- Non --> arret(Pas de dépistage du DG)
+  fdr -- Non --> arret(Pas de dépistage<br> du DG)
 {{< /mermaid >}}
 
 {{% /collapse %}}
@@ -237,6 +239,7 @@ style fdr stroke:#4150f5, stroke-width:1px
 
 {{< card-link-external title="e-learning EASD" url="https://easd-elearning.eu/courses/gestational-diabetes-mellitus/">}}
 
+- [Garabedian C, et al. Diabète gestationnel : recommandations pour la pratique clinique du Collège National des Gynécologues et Obstétriciens Français et de la Société Francophone du Diabète. Gynecol Obstet Fertil Senol. 2026.](https://www.sciencedirect.com/science/article/abs/pii/S2468718926003296) (payant, *CNGOF/SFD 2026*)
 - [Ministère de la Santé. Arrêté du 12 février 2026 portant modification des conditions d'inscription des activités de télésurveillance médicale de diabète gestationnel inscrite sur la liste prévue à l'article L. 162-52 du code de la sécurité sociale. Legifrance. 2026.](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053494253)
 - {{< references/sfd-dt2-2025 >}}
 - [HAS. Parcours de soins du patient adulte vivant avec un diabète de type 2. 2025.](https://www.has-sante.fr/jcms/p_3634754/fr/parcours-de-soins-du-patient-adulte-vivant-avec-un-diabete-de-type-2)
@@ -253,7 +256,6 @@ style fdr stroke:#4150f5, stroke-width:1px
 
 ### Bibliographie en attente
 
-- [Garabedian C, et al. Diabète gestationnel : recommandations pour la pratique clinique du Collège National des Gynécologues et Obstétriciens Français et de la Société Francophone du Diabète. Gynecol Obstet Fertil Senol. 2026.](https://www.sciencedirect.com/science/article/abs/pii/S2468718926003296) (payant)
 - [Garabedian C, et al. Diabète antérieur à la grossesse : consensus formalisé d'experts du collège national des gynécologues et obstétriciens français et de la société française de diabétologie. Gynecol Obstet Fertil Senol. 2026. (PDF)](https://cngof.fr/app/uploads/2026/05/CFE-diabete-anterieur-2026.pdf)
 - [Louvet et al; SFD. Nutrition et diabète gestationnel. Recommandations de bonnes pratiques. 2022. (PDF)](https://www.sfdiabete.org/sites/www.sfdiabete.org/files/files/ressources/reco_nutrition_diabete_gestationnel_2022_v2_0.pdf)
 - Collège gynéco

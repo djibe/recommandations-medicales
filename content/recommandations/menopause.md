@@ -178,7 +178,7 @@ Diagnostics à évoquer devant des sueurs et des cycles irréguliers:
 - Antécédents: cardiovasculaires, fracturaires, chirurgicaux
 - Antécédents familiaux: cancers
 - Facteurs de risque cardiovasculaire  
-  +60 ans, ancienneté de la ménopause (dernières règles), antécédent de prééclampsie ou diabète gestationnel.
+  +60 ans, ancienneté de la ménopause (dernières règles), antécédent de prééclampsie ou [diabète gestationnel]({{% relref "diabete-gestationnel.md" %}}).
 - Poids, taille, IMC, pression artérielle aux 2 bras, pouls périphériques
 - Symptômes cardiovasculaires  
   - [Douleurs thoraciques, angor]({{% relref "syndrome-coronarien-chronique.md" %}})

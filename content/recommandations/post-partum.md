@@ -169,8 +169,8 @@ La consultation post natale doit avoir lieu dans les 6-8 semaines après l'accou
 - Si [pré-éclampsie]({{% relref "pre-eclampsie.md" %}}): voir le chapitre dédié
 - Si [diabète gestationnel]({{% relref "diabete-gestationnel.md" %}}):
   - Évolution des glycémies capillaires
-  - Glycémie à jeun
-  - Répétées tous les 1 à 3 ans à vie
+  - HGPO à 4-12 semaines
+  - Glycémies répétées tous les 1 à 3 ans à vie
 - Si cholestase gravidique: suivi du bilan hépatique pour contrôle de la normalisation sous 8 à 12 semaines
 
 {{% /collapse %}}

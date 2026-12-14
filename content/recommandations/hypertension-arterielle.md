@@ -254,7 +254,7 @@ Le brassard est spécifique de chaque appareil.
 
 - Facteurs de risque d'hypertension
   - Antécédents personnels et familiaux  
-    Diabète, HTA, maladie cardiovasculaire, AIT/AVC, maladie rénale, [goutte]({{% relref "goutte.md" %}}), complications gravidiques ([pré-éclampsie]({{% relref "pre-eclampsie.md" %}}), diabète gestationnel, accouchement prématuré ...), [ménopause précoce]({{% relref "insuffisance-ovarienne-prematuree.md" %}}), [cancer](/tags/cancer/).
+    Diabète, HTA, maladie cardiovasculaire, AIT/AVC, maladie rénale, [goutte]({{% relref "goutte.md" %}}), complications gravidiques ([pré-éclampsie]({{% relref "pre-eclampsie.md" %}}), [diabète gestationnel]({{% relref "diabete-gestationnel.md" %}}), accouchement prématuré ...), [ménopause précoce]({{% relref "insuffisance-ovarienne-prematuree.md" %}}), [cancer](/tags/cancer/).
   - Apnées du sommeil
   - Migraine avec aura, maladie inflammatoire, VIH
 - Date du diagnostic de l'hypertension, valeurs au diagnostic, aggravation rapide
