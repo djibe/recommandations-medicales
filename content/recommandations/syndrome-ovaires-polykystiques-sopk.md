@@ -1,9 +1,9 @@
 +++
 id = "0190e8cc-f261-70f5-9766-e7e3a7a13270"
-title = "Syndrome métabolique ovarien polyendocrinien (SMOP) ou Syndrome des ovaires polykystiques (SOPK)"
+title = "Syndrome ovarien métabolique polyendocrinien (SOMP) ou Syndrome des ovaires polykystiques (SOPK)"
 titleSeo = "Syndrome ovaires polykystiques SOPK"
 prefix = "le "
-description = "Recommandations pour le diagnostic et la prise en charge du syndrome des ovaires polykystiques (SOPK). Echographie pelvienne, bilan hormonal, metformine"
+description = "Recommandations pour le diagnostic et la prise en charge du syndrome ovarien métabolique polyendocrinien (SOMP) ou Syndrome des ovaires polykystiques (SOPK)"
 longHtml = true
 synonyms = ["Syndrome des ovaires micropolykystiques"]
 auteurs = ["Jean-Baptiste FRON"]

@@ -103,7 +103,7 @@ Bilan complémentaire à considérer:
 Une **analyse génétique du fœtus** pourrait être réalisée à visée étiologique avec conseil génétique du couple en cas d'anomalie.
 
 > [!WARNING]
-> Bilans **non recommandés** pour les fausses couches répétées: typage HLA, dépistage de [SOPK]({{% relref "syndrome-ovaires-polykystiques-sopk.md" %}})/SMOP, glycémie à jeun, androgènes, évaluation de la réserve ovarienne, d'une insuffisance lutéale, thrombophilie (non suggéré sauf facteurs de risque).
+> Bilans **non recommandés** pour les fausses couches répétées: typage HLA, dépistage de [SOPK]({{% relref "syndrome-ovaires-polykystiques-sopk.md" %}})/SOMP, glycémie à jeun, androgènes, évaluation de la réserve ovarienne, d'une insuffisance lutéale, thrombophilie (non suggéré sauf facteurs de risque).
 
 {{% /collapse %}}
 {{%collapse "Traitement des fausses couches répétées" %}}
