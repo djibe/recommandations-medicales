@@ -80,21 +80,21 @@ Les principales causes de cirrhose sont la consommation excessive d'alcool, les 
 
 | Cause | Arguments diagnostiques |
 | --- | --- |
-| Alcool | Consommation, rapport ASAT/ALAT > 2, GGT élevées et PAL subnormales |
-| Hémochromatose génétique | Hyperferritinémie, CST > 45 %, mutation C282Y |
-| Hépatite chronique B | AgHBs+, PCR VHB+ |
-| Hépatite chronique C | anti-VHC+, PCR VHC+ |
-| Stéatopathie métabolique | Surpoids, diabète type 2, hypertension artérielle, dyslipidémie |
-{caption="Causes les plus fréquentes de cirrhose. CDU-HGE" class="table-wrap"}
+| [Alcool]({{% relref "sevrage-alcool.md" %}}) | Consommation, rapport ASAT/ALAT > 2, GGT élevées et PAL subnormales |
+| [Hémochromatose génétique]({{% relref "hemochromatose.md" %}}) | Hyperferritinémie, CST > 45 %, mutation C282Y |
+| [Hépatite chronique B]({{% relref "hepatite-b.md" %}}) | AgHBs+, PCR VHB+ |
+| [Hépatite chronique C]({{% relref "hepatite-c.md" %}}) | anti-VHC+, PCR VHC+ |
+| [Stéatopathie métabolique]({{% relref "steatose-hepatique-et-nash.md" %}}) | Surpoids, diabète type 2, hypertension artérielle, dyslipidémie |
+{caption="Principales causes de cirrhose. CDU-HGE" class="table-wrap"}
 
 ### Causes moins fréquentes de cirrhose
 
 | Cause | Arguments diagnostiques |
 | --- | --- |
-| Cholangite biliaire primitive | Femme +40 ans, auto-immunité, cholestase, anti-mitochondries |
-| Cholangite sclérosante primitive | MICI, cholestase, bili-IRM |
+| [Cholangite biliaire primitive]({{% relref "cholangite-biliaire-primitive.md" %}}) | Femme +40 ans, auto-immunité, cholestase, anti-mitochondries |
+| [Cholangite sclérosante primitive]({{% relref "cholangite-sclerosante-primitive.md" %}}) | MICI, cholestase, bili-IRM |
 | Cirrhose biliaire secondaire | Antécédent d'obstacle prolongé sur les voies biliaires |
-| Hépatite auto-immune | Cytolyse, IgG, AAN, anti-muscle lisse |
+| [Hépatite auto-immune]({{% relref "hepatite-autoimmune.md" %}}) | Cytolyse, IgG, AAN, anti-muscle lisse |
 | Hépatite chronique B-Delta | AgHBs, anti-VHD, PCR VHD+ |
 | Syndrome de Budd-Chiari | Pathologie prothrombotique, images d'obstruction des veines hépatiques |
 {caption="Causes moins fréquentes de cirrhose. CDU-HGE" class="table-wrap"}
@@ -124,7 +124,7 @@ La cirrhose est très longtemps **asymptomatique** (dite << compensée >>).
 
 L'examen clinique peut être normal en cas de cirrhose compensée.
 
-- Poids et variations, taille, IMC
+- Poids et variations, taille, **IMC**
 - Périmètre abdominal
 - Pression artérielle, fréquence cardiaque
 - {{< modal-btn modal-rcv >}}Risque cardiovasculaire{{< /modal-btn >}}
@@ -138,6 +138,8 @@ L'examen clinique peut être normal en cas de cirrhose compensée.
   - **Syndrome hépato-rénal**  
     Ascite importante avec insuffisance rénale.
 - Score de **Child-Pugh** (plus bas), score **{{< modal-btn modal-meld >}}MELD{{< /modal-btn >}}**
+- Rechercher une **dénutrition**: surtout si IMC < 18,5 ou Child C.  
+  Prévalence de 20 % quand compensée, 50 % si décompensée.
 - État général: {{< modal-btn modal-OMS >}}score OMS/ECOG-PS{{< /modal-btn >}}
 - À partir de 70 ans: dépistage gériatrique ({{< modal-btn modal-g8 >}}G8{{< /modal-btn >}}, VES13, FOG ...)
 
@@ -159,7 +161,7 @@ En cas de suspicion de cirrhose ou d'hépatopathie, l'avis spécialisé est syst
 - Albumine
 - ± Créatinine et DFG {{< modal-btn modal-ckd-epi >}}CKD-EPI{{< /modal-btn >}}, RAC
 - **Échographie-doppler abdominale**
-- **Élastométrie impulsionnelle** (Fibroscan®)
+- **Élastométrie impulsionnelle** (ex. Fibroscan®)
 
 > **NB.** Le bilan hépatique et l'échographie peuvent être faussement normaux (cirrhose compensée).
 
@@ -176,7 +178,8 @@ En cas de suspicion de cirrhose ou d'hépatopathie, l'avis spécialisé est syst
 - **Bilan complémentaire de dépistage et prévention des complications:**
   - Alpha-fœtoprotéine (AFP)
   - Sérologie VHA
-  - Ostéodensitométrie
+  - Vitamine D (*EASL*)
+  - Ostéodensitométrie (lombaire et fémorale)
   - Si doute sur une encéphalopathie hépatique: électroencéphalogramme (EEG, *AFEF*)
   - Si encéphalopathie (hépatique): IRM cérébrale (*AFEF*)
   - **Endoscopie digestive haute**
@@ -239,10 +242,11 @@ En cas d'hépatite virale B (± D) ou C, un antiviral est utilisé.
   - **[Sevrage alcoolique]({{% relref "sevrage-alcool.md" %}})** définitif
   - [Sevrage tabagique]({{% relref "arret-tabac.md" %}})
   - Arrêt de tous les toxiques
-  - Suivi diététique, contrôle du poids
+  - **Suivi diététique**/nutritionniste, contrôle du poids, protéines 1,2-1,5 g/kg/j
   - Activité physique adaptée
 - Adaptation des médicaments
 - Éviction des sédatifs
+- [Évaluation calcium]({{% relref "apports-calcium.md" %}})-vitamine D, ostéodensitométrie tous les 2-3 ans (*EASL 2019*)
 - Vaccinations: hépatite A, hépatite B (suggérée), pneumocoque, grippe/covid, VRS (+50 ans)
 - En l'absence de complication sévère: participation au dépistage organisé des cancers
 - Soutien psychologique
@@ -284,6 +288,7 @@ La **transplantation hépatique** (ou greffe de foie) est indiquée en cas d'hé
 - {{< references/afef-foie-non-invasif >}}
 - [Dharancy S, et al; AFEF. Indications de la transplantation hépatique chez l'adulte et l'enfant - Recommandations d'experts 2018. Hépato-Gastro et Oncologie digestive. 2020.](https://afef.asso.fr/recommandation/recommandations-afef-sur-indications-de-transplantation-hepatique-chez-ladulte-et-lenfant/)
 - [Thabut D, et al; AFEF. Diagnostic et prise en charge de l'encéphalopathie hépatique sur cirrhose. Recommandations formalisées d'experts. 2019.](https://afef.asso.fr/recommandation/recommandations-afef-sur-diagnostic-et-prise-en-charge-de-lencephalopathie-hepatique-sur-cirrhose/)
+- [European Association for the Study of the Liver. EASL Clinical Practice Guidelines on nutrition in chronic liver disease. J Hepatol. 2019.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6657019/)
 - [HAS. Critères diagnostiques et bilan initial de la cirrhose non compliquée. 2008.](https://www.has-sante.fr/jcms/c_476486/fr/criteres-diagnostiques-et-bilan-initial-de-la-cirrhose-non-compliquee)
 - [HAS. Surveillance des malades atteints de cirrhose non compliquée et prévention primaire des complications. 2007.](https://www.has-sante.fr/jcms/c_606530/fr/surveillance-des-malades-atteints-de-cirrhose-non-compliquee-et-prevention-primaire-des-complications)
 - [HAS. Prise en charge des complications chez les malades atteints de cirrhose. 2007.](https://www.has-sante.fr/jcms/c_606527/fr/prise-en-charge-des-complications-chez-les-malades-atteints-de-cirrhose)
@@ -294,7 +299,6 @@ La **transplantation hépatique** (ou greffe de foie) est indiquée en cas d'hé
 
 - [European Association for the Study of the Liver. EASL Clinical Practice Guidelines on acute-on-chronic liver failure. J Hepatol. 2023.](https://pubmed.ncbi.nlm.nih.gov/37364789/) (payant)
 - [European Association for the Study of the Liver. EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol. 2018.](https://pubmed.ncbi.nlm.nih.gov/29653741/) (payant)
-- [European Association for the Study of the Liver. EASL Clinical Practice Guidelines on nutrition in chronic liver disease. J Hepatol. 2019.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6657019/)
 - [Vilstrup H, et al. Hepatic encephalopathy in chronic liver disease: 2014 Practice Guideline by the American Association for the Study of Liver Diseases and the European Association for the Study of the Liver. Hepatology. 2014.](https://pubmed.ncbi.nlm.nih.gov/25042402/) (payant)
 - [European Association for the Study of the Liver. EASL clinical practice guidelines on the management of ascites, spontaneous bacterial peritonitis, and hepatorenal syndrome in cirrhosis. J Hepatol. 2010.](https://pubmed.ncbi.nlm.nih.gov/20633946/) (payant)
 
