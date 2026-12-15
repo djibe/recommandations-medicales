@@ -166,7 +166,7 @@ Recommandations pour la prise en charge de l'angine:
 
 - Angine streptococcique: éviction scolaire les 48 premières heures suivant l'instauration de l'antibiothérapie
 - Antalgique, antipyrétique  
-  Paracétamol voire [tramadol]({{% relref "antalgie-enfant.md" %}}), ibuprofène possible si insuffisant avec angine bactérienne non sévère et non compliquée (*HAS 2025*, *SFORL 2019*).
+  Paracétamol voire [tramadol]({{% relref "antalgie-enfant.md" %}}).
 - Pas de corticoïdes
 - La persistance de fièvre, dysphagie après 3 jours doit faire évoquer une infection intercurrente.
 - Scarlatine: traitement et éviction identiques

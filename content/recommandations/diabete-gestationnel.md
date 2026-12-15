@@ -224,7 +224,7 @@ graph TB
 fdr["<b>Facteurs de risque de<br>diabète gestationnel</b><br>—<br>1. Âge ≥ 40 ans<br>2. IMC ≥ 30 kg/m²<br>3. ATCD familial 1<sup>er</sup> degré de diabète<br>4. ATCD de diabète gestationnel<br>5. ATCD de macrosomie"]
 style fdr stroke:#4150f5, stroke-width:1px
   fdr -- Oui --> gaj("<b>10-14 SA</b> (T1)<br>—<br>Glycémie à jeun")
-    gaj -- "&lt; 0,95 g/L" --> hgpo("<b>24-28 SA:</b><br>HGPO 75 g<br>—<br>≥ 1 critère mesuré ?<br>- H0 ≥ 0,92 g/L<br>- H1 ≥ 1,83 g/L<br>- H2 ≥ 1,53 g/L")
+    gaj -- "&lt; 0,95 g/L" --> hgpo("<b>Bilan à 24-28 SA:</b><br>HGPO 75 g<br>—<br>≥ 1 critère mesuré ?<br>- H0 ≥ 0,92 g/L<br>- H1 ≥ 1,83 g/L<br>- H2 ≥ 1,53 g/L")
       hgpo -- Non --> arret2(Arrêt des bilans)
       hgpo -- Oui --> DG
     gaj -- "0,95-1,25 g/L" --> DG(Diabète gestationnel)
