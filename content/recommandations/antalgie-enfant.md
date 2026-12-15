@@ -9,7 +9,7 @@ synonyms = ["Antidouleurs en pédiatrie"]
 auteurs = ["Jean-Baptiste FRON"]
 date = "2020-12-26T00:12:41+02:00"
 publishdate = "2020-12-26"
-lastmod = "2025-02-06"
+lastmod = "2026-12-15"
 specialites = ["oncologie", "pédiatrie"]
 annees = "2021"
 sources = ["Collège", "HAS", "Pediadol"]
@@ -43,7 +43,7 @@ Traitement de première intention pour les douleurs faibles (EVA/EN 1-3) à mod�
 
 ### Paracétamol
 
-**Posologie du paracétamol:** 15 mg/kg/6h (max 80 mg/kg/j sans dépasser 4 g/j).
+**Posologie du paracétamol:** 15 mg/kg/6h (max 80 mg/kg/j pendant 72h, sans dépasser 4 g/j).
 
 {{< outils/paracetamol >}}
 
@@ -51,7 +51,7 @@ Traitement de première intention pour les douleurs faibles (EVA/EN 1-3) à mod�
 
 ### AINS - Ibuprofène
 
-Chez le plus de 3 mois uniquement, **posologie:** 10 mg/kg/8h ou 7,5 mg/kg/6h par voie orale (max 30 mg/kg/j avec max 400 mg/prise) sur une période courte (3 jours si fièvre, 5 jours si douleurs -- *ANSM*).
+Chez le plus de 3 mois uniquement, **posologie:** 10 mg/kg/8h ou 7,5 mg/kg/6h par voie orale (max 30 mg/kg/j avec max 400 mg/prise) sur une période courte (24h de 3 à 6 mois, 3 jours si fièvre, 5 jours si douleurs -- *ANSM*).
 
 Formes: sirop, capsule, comprimé.
 
@@ -238,6 +238,7 @@ graph TB
 {{% /collapse %}}
 {{%sources%}}
 
+- [HAS, SPILF. Choix et durées d'antibiothérapies : angine aiguë de l'enfant. Recommander les bonnes pratiques. 2025.](https://www.has-sante.fr/jcms/p_3529229/fr/choix-et-durees-d-antibiotherapies-angine-aigue-de-l-enfant)
 - [Pessano S, et al. Ibuprofen for acute postoperative pain in children. Cochrane Database of Systematic Reviews. 2024.](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD015432.pub2/full/fr)
 - [ANSM. Anti-inflammatoires non stéroïdiens (AINS) et complications infectieuses graves. 28/04/2023.](https://ansm.sante.fr/actualites/anti-inflammatoires-non-steroidiens-ains-et-complications-infectieuses-graves)
 - [Pillai Riddell RR, et al. Non-pharmacological management of infant and young child procedural pain. Cochrane Database Syst Rev. 2023.](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD006275.pub4/full)
