@@ -337,11 +337,12 @@ Les tests sanguins ({{< modal-btn modal-fib4 >}}score FIB-4{{< /modal-btn >}}, F
 
 ### Surveillance de l'hépatite B chronique non traitée
 
-Suivi minimum des patients AgHBs + non traités, en l'absence de, cirrhose et en l'absence de maladie grave du foie dans la famille:
+Suivi minimum des patients AgHBs + non traités, en l'absence de [cirrhose]({{% relref "cirrhose.md" %}}) et en l'absence de maladie grave du foie dans la famille:
 
 - ALAT, PCR VHB, ASAT, créatininémie tous les 6 mois (3 mois la première année)  
   voire 6-12 mois si AgHBe- et AgHBs < 1000 UI/mL.
 - Échographie abdominale + alpha-fœtoprotéine annuels
+- Élastométrie impulsionnelle
 - Selon l'AgHBs quantitatif:
   - +1000 UI/mL: AgHBs quantitatif tous les 3 ans
   - < 1000 UI/mL: AgHBs quantitatif annuel

@@ -258,7 +258,7 @@ Le suivi de la maladie de Wilson est spécialisé, avec un rythme adapté à la 
 - Bilan biologique: NFS, ionogramme, créatinine, bilan hépatique, TP, Facteur V, cuivre échangeable, cuprurie des 24 heures
   - Chélateurs du cuivre: anticorps anti-nucléaires, protéinurie des 24h si D-Pénicillamine
   - Sels de zinc: lipase si douleurs abdominales, bilan lipidique, zincémie, zincurie des 24h
-- Échodoppler hépatique annuel (semestrielle si cirrhose)
+- Échodoppler hépatique annuel (semestrielle si [cirrhose]({{% relref "cirrhose.md" %}}))
 - Si anneau de Kayser-Fleischer: suivi ophtalmologique annuel
 
 {{% /collapse %}}

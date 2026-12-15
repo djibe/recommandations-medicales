@@ -295,7 +295,7 @@ Rechercher les complications d'un mésusage de l'alcool et proposer un suivi sp�
   - Érythrose du visage, hyperémie conjonctivale
   - Troubles digestifs
   - Maladie du foie liée à l'alcool (MFLA)  
-    Stéatose > [stéato-hépatite]({{% relref "steatose-hepatique-et-nash.md" %}}) (90 % des buveurs excessifs) > cirrhose (10-20 % des buveurs excessifs).
+    Stéatose > [stéato-hépatite]({{% relref "steatose-hepatique-et-nash.md" %}}) (90 % des buveurs excessifs) > [cirrhose]({{% relref "cirrhose.md" %}}) (10-20 % des buveurs excessifs).
   - Polynévrite
   - Dépister une [dénutrition]({{% relref "denutrition.md" %}}) ({{< modal-btn modal-mna >}}questionnaire MNA{{< /modal-btn >}})
 
@@ -421,7 +421,7 @@ Indications à l'hospitalisation pour une abstinence:
 - Présence ou antécédent de crise convulsive ou de delirium tremens
 - Autres toxiques à doses élevées (dont BZD)
 - Contre-indication aux benzodiazépines  
-  Insuffisance respiratoire, cirrhose décompensée, TP < 50%, obésité, personne âgée.
+  Insuffisance respiratoire, [cirrhose décompensée]({{% relref "cirrhose.md" %}}), TP < 50 %, obésité, personne âgée.
 - Isolement, SDF
 - Syndrome de Korsakoff ou encéphalopathie de Gayet-Wernicke
 - Envisager dans les situations suivantes

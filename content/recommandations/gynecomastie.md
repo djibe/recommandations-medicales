@@ -64,7 +64,7 @@ Causes de gynécomastie chez l'homme (et fréquence):
     Déficit secondaire (**obésité**, andropause, orchidectomie bilatérale, syndrome de Kallmann, hyperprolactinémie, opiacés), déficit primaire (**alcool**, syndrome de Klinefelter ++, orchite, chimiothérapie).
   - Hyperthyroïdie
   - Tumeurs: testiculaires (1 %, cellules germinales, de Leydig ou de Sertoli), sein (0,4 %), surrénaliennes (androgènes ou œstrogènes), production ectopique d'hCG
-  - **Cirrhose** (5 %), dénutrition
+  - **[Cirrhose]({{% relref "cirrhose.md" %}})** (5 %), dénutrition
   - Néphropathie sévère
 - Causes rares
   - Anomalies enzymatiques de la testostérone

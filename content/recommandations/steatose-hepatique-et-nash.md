@@ -208,7 +208,7 @@ Le suivi est réalisé avec les méthodes non invasives selon le niveau de fibro
 
 - F0 à F2: méthode non invasive tous les 3 ans (2 ans si +50 ans, diabète, hypertension, {{< modal-btn modal-metabolique >}}syndrome métabolique{{< /modal-btn >}}, cytolyse hépatique)
 - F3 à F4: même méthode mais annuelle
-- Cirrhose: suivi semestriel comme pour les autres hépatopathies chroniques
+- [Cirrhose]({{% relref "cirrhose.md" %}}): suivi semestriel comme pour les autres hépatopathies chroniques
 
 {{% /collapse %}}
 {{% collapse "Prise en charge de la NASH" "show" %}}

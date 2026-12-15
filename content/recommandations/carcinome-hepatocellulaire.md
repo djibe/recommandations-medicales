@@ -33,7 +33,7 @@ flowchart = true
 - Le diagnostic de CHC peut être radiologique en cas de lésion typique sur foie cirrhotique, dans tous les autres cas le diagnostic de carcinome hépatocellulaire est histologique sur la biopsie hépatique
 - Dépister le carcinome hépatocellulaire (CHC) en cas de cirrhose (si un traitement est envisageable): échographie-doppler abdominale tous les 6 mois, << probablement associée >> au dosage de l'alpha-fœtoprotéine (AFP)
 
-Chapitres liés: [sevrage de l'alcool]({{% relref "sevrage-alcool.md" %}}, [hépatite B]({{% relref "hepatite-b.md" %}}), [hépatite C]({{% relref "hepatite-c.md" %}})
+Chapitres liés: [cirrhose]({{% relref "cirrhose.md" %}}), [sevrage de l'alcool]({{% relref "sevrage-alcool.md" %}}, [hépatite B]({{% relref "hepatite-b.md" %}}), [hépatite C]({{% relref "hepatite-c.md" %}})
 
 {{%/article-summary%}}
 {{%collapse "Définition" %}}
@@ -181,7 +181,7 @@ Avis spécialisé hépatologique semi-urgent avec le bilan et/ou présentation e
 Vérifier que le bilan est complet au diagnostic: IRM hépatique multiphasique injectée avec scanner thoracique ou scanner thoraco-abdomino-pelvien injecté et alpha-fœtoprotéine.
 {.alert .alert-info}
 
-- Score de {{< modal-btn modal-score-child >}}Child-Pugh{{< /modal-btn >}}, score MELD, score ALBI
+- Score de {{< modal-btn modal-score-child >}}Child-Pugh{{< /modal-btn >}}, score [MELD]({{% relref "meld.md" %}}), score ALBI
 - Alpha-fœtoprotéine (AFP)
 - Endoscopie digestive haute (recherche de signe d'HTP)
 - Imagerie chez le patient cirrhotique:

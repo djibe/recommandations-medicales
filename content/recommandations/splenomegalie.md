@@ -58,7 +58,7 @@ Orientation devant une splénomégalie selon le tableau clinique.
 La splénomégalie n'est qu'un symptôme:
 
 - Bactérien
-  Septicémies (cirrhose décompensée), typhoïde, [tuberculose]({{% relref "tuberculose.md" %}}), [maladie d'Osler]({{% relref "endocardite.md" %}}).
+  Septicémies ([cirrhose décompensée]({{% relref "cirrhose.md" %}})), typhoïde, [tuberculose]({{% relref "tuberculose.md" %}}), [maladie d'Osler]({{% relref "endocardite.md" %}}).
 - Viral  
   [Mononucléose infectieuse]({{% relref "mononucleose-infectieuse.md" %}}), [VIH]({{% relref "vih-sida.md" %}}), [hépatite virale](/tags/hepatite/).
 - Parasitaire  

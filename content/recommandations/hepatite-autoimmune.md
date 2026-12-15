@@ -162,7 +162,7 @@ Recommandations générales pour la prise en charge de l'hépatite autoimmune:
 - Vaccins: Covid-19, grippe, pneumocoque, VHA, VHB et rappel dTPolio tous les 10 ans
 - Information du patient: [guide AFEF](https://afef.asso.fr/hepatite-auto-immune/), [guide SNFGE](https://www.snfge.org/grand-public/maladies-digestives/hepatite-auto-immune)
 - Association de patients: [albi France](https://albi-france.org), [association maladies foie enfants (AMFE)](https://www.amfe.fr)
-- Déclarer l'[ALD n°6]({{% relref "affection-longue-duree.md" %}}) en cas de cirrhose ou syndrome de chevauchement ou une **ALD 31** à défaut
+- Déclarer l'[ALD n°6]({{% relref "affection-longue-duree.md" %}}) en cas de [cirrhose]({{% relref "cirrhose.md" %}}) ou syndrome de chevauchement ou une **ALD 31** à défaut
 
 ### Pour en savoir plus: les traitements de l'hépatite auto-immune
 

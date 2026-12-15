@@ -143,7 +143,7 @@ Rechercher un hyperaldostéronisme secondaire en cas d'hypertension avec hypokal
 
 ### Interrogatoire
 
-- Antécédents: hypokaliémie, [hypertension artérielle]({{% relref "hypertension-arterielle.md" %}}), cardiopathie, hyperaldostéronisme, cirrhose, anorexie, boulimie
+- Antécédents: hypokaliémie, [hypertension artérielle]({{% relref "hypertension-arterielle.md" %}}), cardiopathie, hyperaldostéronisme, [cirrhose]({{% relref "cirrhose.md" %}}), anorexie, [boulimie]({{% relref "boulimie-hyperphagie.md" %}})
 - Traitements en cours  
   **Digoxine** (facteur aggravant), diurétiques, salbutamol, insuline, laxatifs, vérapamil, corticoïdes ...
 - Femme: grossesse

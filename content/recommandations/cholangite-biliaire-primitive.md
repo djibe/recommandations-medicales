@@ -197,7 +197,7 @@ Autres traitements possibles:
 - De l'ostéoporose: supplémentation vitamino-calcique, traiter quand T-score fémoral < -1,5
 - Surveillance des vitamines liposolubles (A, D, E, K)
 
-La transplantation hépatique (TH) est envisagée si: bilirubinémie > 100 µmol/L, cirrhose décompensée ou [carcinome hépatocellulaire]({{% relref "carcinome-hepatocellulaire.md" %}}) non avancé.
+La transplantation hépatique (TH) est envisagée si: bilirubinémie > 100 µmol/L, [cirrhose décompensée]({{% relref "cirrhose.md" %}}) ou [carcinome hépatocellulaire]({{% relref "carcinome-hepatocellulaire.md" %}}) non avancé.
 
 {{% /collapse %}}
 {{%collapse "Suivi" %}}

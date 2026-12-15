@@ -77,7 +77,7 @@ Signes et symptômes à rechercher pour étayer un nodule hépatique. L'enjeu co
 ### Interrogatoire
 
 - Antécédents  
-  **[Cancer](/tags/cancer/)**, cirrhose et **facteurs de risque d'hépatopathie**: [hépatite virale](/tags/hepatite/), transfusion, tatouage, drogues IV, alcool, syndrome métabolique, [diabète](/tags/diabete/).
+  **[Cancer](/tags/cancer/)**, [cirrhose]({{% relref "cirrhose.md" %}}) et **facteurs de risque d'hépatopathie**: [hépatite virale](/tags/hepatite/), transfusion, tatouage, drogues IV, alcool, syndrome métabolique, [diabète](/tags/diabete/).
 - Antécédents familiaux: cancer, hépatopathie
 - Traitements en cours et passés: [contraception]({{% relref "contraception.md" %}}), [méthotrexate]({{% relref "methotrexate.md" %}}), [tamoxifène]({{% relref "cancer-sein.md" %}}), androgènes
 - Alcool, tabac

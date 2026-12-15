@@ -66,7 +66,7 @@ Une origine rénale est suspectée en cas d'antécédents personnels ou familiau
 
 - **Hématuries néphrologiques microscopiques**
   - Glomérulonéphrite à dépôts d'IgA primitive (maladie de Berger)
-  - Glomérulonéphrite à dépôts d'IgA secondaire: purpura rhumatoïde, cirrhose
+  - Glomérulonéphrite à dépôts d'IgA secondaire: [purpura rhumatoïde]({{% relref "purpura-rhumatoide.md" %}}), [cirrhose]({{% relref "cirrhose.md" %}})
   - Glomérulonéphrite rapidement progressive
   - Glomérulonéphrite aiguë post-infectieuse
   - Glomérulonéphrite membrano-proliférative

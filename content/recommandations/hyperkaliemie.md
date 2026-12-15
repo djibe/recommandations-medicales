@@ -102,7 +102,7 @@ Liste de l'ensemble des étiologies de l'hyperkaliémie.
 - Diminution du débit rénal distal
   - Insuffisance rénale aiguë, maladie rénale chronique
   - Insuffisance cardiaque
-  - Cirrhose
+  - [Cirrhose]({{% relref "cirrhose.md" %}})
 - Hypoaldostéronisme
   - Syndrome d'hyporéninisme hypoaldostéronisme  
     Hyperkaliémie chronique isolée chez un diabétique, PVVIH ou +65 ans. Neuropathie autonome avec diminution de la sécrétion de rénine.

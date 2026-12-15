@@ -110,7 +110,7 @@ TR
 - Causes fonctionnelles
   - Hyperprolactinémie
   - Carence nutritionnelle  
-    Anorexie mentale, maladies chroniques ([cancer](/tags/cancer/), cirrhose, [insuffisance rénale]({{% relref "insuffisance-renale-chronique.md" %}})), activité physique excessive avec malnutrition relative.
+    Anorexie mentale, maladies chroniques ([cancer](/tags/cancer/), [cirrhose]({{% relref "cirrhose.md" %}}), [insuffisance rénale]({{% relref "insuffisance-renale-chronique.md" %}})), activité physique excessive avec malnutrition relative.
   - [Syndrome de Cushing]({{% relref "syndrome-cushing.md" %}})
   - Tumeurs testiculaires ou surrénaliennes sécrétant des œstrogènes (gynécomastie associée)
 

@@ -476,7 +476,7 @@ Autres examens **annuels** de suivi: **ECG**, **fond d'œil** (tous les 2 ans si
 - 1 autopiqueur annuel
 - Lecteur de glycémie  
   - 1 lecteur remboursé tous les 4 ans
-  - **Indications à l'autosurveillance glycémique:** **insuline** envisagée ou en cours, insulinosécréteur (sulfamide, glinide), visée pédagogique lorsque la cible n'est pas atteinte, déséquilibre aigu (infection, corticoïdes, suspension du traitement), (désir de) **grossesse**, **comorbidité faussant l'HbA~1c~** (anémie, hémoglobinopathie, hémolyse, insuffisance rénale sévère, cirrhose)
+  - **Indications à l'autosurveillance glycémique:** **insuline** envisagée ou en cours, insulinosécréteur (sulfamide, glinide), visée pédagogique lorsque la cible n'est pas atteinte, déséquilibre aigu (infection, corticoïdes, suspension du traitement), (désir de) **grossesse**, **comorbidité faussant l'HbA~1c~** (anémie, hémoglobinopathie, hémolyse, insuffisance rénale sévère, [cirrhose]({{% relref "cirrhose.md" %}})
   - Sous insuline (préférer un capteur): 2 à 4 contrôles quotidiens (insuline basale seule), 4 à 6 dans les autres cas. Globalement cible avant le repas 0,7 - 1,2 g/L, post-prandiale (H2) < 1,8 g/L
   - Insuline envisagée: 2-4/j
   - Insulinosécréteur: 2/semaine à 2/j

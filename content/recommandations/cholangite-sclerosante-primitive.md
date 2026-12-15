@@ -204,8 +204,8 @@ Autres traitements possibles: endoscopies biliaires, études (bézafibrate, acid
 
 La transplantation hépatique est le seul traitement efficace mais ses indications sont limitées:
 
-- Cirrhose décompensée
-- Insuffisance hépatique sévère ({{< modal-btn modal-score-child >}}score de Child-Pugh B/C{{< /modal-btn >}} ou MELD ≥ 15)
+- [Cirrhose décompensée]({{% relref "cirrhose.md" %}})
+- Insuffisance hépatique sévère ({{< modal-btn modal-score-child >}}score de Child-Pugh B/C{{< /modal-btn >}} ou [MELD]({{% relref "meld.md" %}}) ≥ 15)
 - Cholestase majeure avec ictère chronique: hyperbilirubinémie ≥ 80 µmol/L
 - Angiocholites à répétition
 
@@ -223,7 +223,7 @@ Le suivi de la cholangite sclérosante primitive est spécialisé au centre de c
 - Coloscopie: chromo-coloscopie annuelle si MICI, tous les 5 ans sans MICI
 - Ostéodensitométrie: tous les 2 à 4 ans et dosage de la vitamine D
 
-La surveillance est intensifiée en cas de cirrhose.
+La surveillance est intensifiée en cas de [cirrhose]({{% relref "cirrhose.md" %}}).
 
 {{% /collapse %}}
 {{%collapse "Prise en charge de la cholangite sclérosante primitive" "show" %}}

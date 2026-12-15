@@ -78,7 +78,7 @@ L'hyperplasie nodulaire focale est le plus souvent asymptomatique (**incidentalo
 ### Interrogatoire
 
 - Antécédents  
-  **[Cancer](/tags/cancer/)**, cirrhose et **facteurs de risque d'hépatopathie**: [hépatite virale](/tags/hepatite/), transfusion, tatouage, drogues IV, alcool, syndrome métabolique, [diabète](/tags/diabete/).
+  **[Cancer](/tags/cancer/)**, [cirrhose]({{% relref "cirrhose.md" %}}) et **facteurs de risque d'hépatopathie**: [hépatite virale](/tags/hepatite/), transfusion, tatouage, drogues IV, alcool, syndrome métabolique, [diabète](/tags/diabete/).
 - Maladies vasculaires du foie: syndrome de Budd-Chiari, veinopathie portale oblitérante ...
 - Antécédents familiaux: cancer, hépatopathie
 - Traitements en cours et passés: [contraception]({{% relref "contraception.md" %}}), [méthotrexate]({{% relref "methotrexate.md" %}}), [tamoxifène]({{% relref "cancer-sein.md" %}}), androgènes

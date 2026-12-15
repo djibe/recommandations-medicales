@@ -99,7 +99,7 @@ vWF
   - Facteur VII: [hypertriglycéridémie]({{% relref "hypertriglyceridemie.md" %}}), obésité, diabète, hormonothérapie  
     Traitement d'épreuve à la vitamine K.
   - Facteur X: [amylose AL]({{% relref "amylose-al.md" %}}) surtout
-  - Fibrinogène: cirrhose, [carcinome hépatocellulaire]({{% relref "carcinome-hepatocellulaire.md" %}})
+  - Fibrinogène: [cirrhose]({{% relref "cirrhose.md" %}}, [carcinome hépatocellulaire]({{% relref "carcinome-hepatocellulaire.md" %}})
 
 #### Déficits constitutionnels de la coagulation
 

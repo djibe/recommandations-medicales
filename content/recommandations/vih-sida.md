@@ -411,7 +411,7 @@ Recommandations pour la prise en charge du patient traité par antirétroviral:
 - Grossesse  
   Grossesse à risque préparée avec équipe pluridisciplinaire.  
   AMP identique à la population générale.
-- Si (pré-)cirrhose: échographie hépatique x 2/an
+- Si (pré-)[cirrhose]({{% relref "cirrhose.md" %}}): échographie hépatique semestrielle
 - Ostéodensitométrie  
   Indication: homme VIH+ > 60 ans, < 60 ans avec IMC < 20.
 - [Maladie à signalement obligatoire anonyme]({{% relref "maladies-signalement-obligatoire.md" %}})

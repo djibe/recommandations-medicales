@@ -102,7 +102,7 @@ Les signes cliniques d'une surcharge en fer par hémochromatose génétique surv
   - Ongles blancs, plats, koïlonychie (ongles concaves)
   - La mélanodermie est exceptionnelle
 - Signes graves de stade 4
-  - Cirrhose avec hypertension portale: {{< clinique/hypertension-portale >}}  
+  - [Cirrhose]({{% relref "cirrhose.md" %}}) avec hypertension portale: {{< clinique/hypertension-portale >}}  
     et insuffisance hépato-cellulaire: {{< clinique/insuffisance-hepato-cellulaire >}}
   - Carcinome hépatocellulaire
   - Myocardiopathie dilatée: dyspnée, œdèmes, palpitations, (troubles du rythme dont [ACFA]({{% relref "fibrillation-atriale.md" %}}), [insuffisance cardiaque]({{% relref "insuffisance-cardiaque-chronique.md" %}}))

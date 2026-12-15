@@ -111,7 +111,7 @@ Ictère à bilirubine conjuguée:
 ### Interrogatoire
 
 - Antécédents  
-  [Hépatite](/tags/hepatite/), cirrhose, [déficit en G6PD]({{% relref "deficit-g6pd.md" %}}).
+  [Hépatite](/tags/hepatite/), [cirrhose]({{% relref "cirrhose.md" %}}), [déficit en G6PD]({{% relref "deficit-g6pd.md" %}}).
 - Antécédents familiaux  
   Syndrome de Gilbert, [cancer du pancréas]({{% relref "cancer-pancreas.md" %}}).
 - Alcool, tabac

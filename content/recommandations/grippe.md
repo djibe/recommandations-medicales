@@ -93,7 +93,7 @@ Sujets à risque de forme grave de grippe saisonnière pour qui la vaccination a
 - Néphropathies  
   Néphropathies chroniques graves, syndromes néphrotiques
 - Drépanocytoses, homozygotes et doubles hétérozygotes S/C, thalasso-drépanocytose
-- Maladie hépatique chronique avec ou sans cirrhose
+- Maladie hépatique chronique avec ou sans [cirrhose]({{% relref "cirrhose.md" %}})
 - Déficits immunitaires primitifs ou acquis
   - Pathologies oncologiques et hématologiques, transplantations d'organe et de cellules souches hématopoïétiques, déficits immunitaires héréditaires
   - Maladies inflammatoires et/ou auto-immunes recevant un traitement immunosuppresseur,

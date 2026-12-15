@@ -212,7 +212,7 @@ La prise en charge de l'hyperferritinémie associe:
   - Correction d'un surpoids
   - [Sevrage alcoolique]({{% relref "sevrage-alcool.md" %}})
   - Arrêt de toute automédication
-- En cas de cirrhose: dépistage du carcinome hépatocellulaire
+- En cas de [cirrhose]({{% relref "cirrhose.md" %}}): dépistage du carcinome hépatocellulaire
 - En cas de d'hémopathie, transfusion itératives: surveillance annuelle de la ferritine
 
 Pas de surveillance de la ferritine pour les pathologies ne pouvant pas donner de surcharge en fer significative (ex. cause métabolique).

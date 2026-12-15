@@ -35,7 +35,7 @@ Adaptation des recommandations de l'*AFEF* et la *HAS* pour la prise en charge s
 - La prise en charge de l'hépatite C associe: traitement antiviral par Epclusa® ou Maviret® pendant respectivement 12 ou 8 semaines, mesures d'hépatoprotection à vie
 - Suivi à vie de la cirrhose et de la charge virale (guérison, réinfection)
 
-Chapitres liés: [carcinome hépatocellulaire]({{% relref "carcinome-hepatocellulaire.md" %}}), [hépatite B]({{% relref "hepatite-b.md" %}})
+Chapitres liés: [carcinome hépatocellulaire]({{% relref "carcinome-hepatocellulaire.md" %}}), [cirrhose]({{% relref "cirrhose.md" %}}), [hépatite B]({{% relref "hepatite-b.md" %}})
 
 {{%/article-summary%}}
 {{%collapse "Définition" %}}
@@ -128,7 +128,7 @@ Dépister les personnes à risque d'hépatite C:
 ### Examen clinique
 
 - Poids, taille, **IMC**, pression artérielle ({{< modal-btn modal-metabolique >}}syndrome métabolique{{< /modal-btn >}})
-- Signes de cirrhose
+- **Signes de [cirrhose]({{% relref "cirrhose.md" %}})**
   - Insuffisance hépato-cellulaire  
     {{< clinique/insuffisance-hepato-cellulaire >}}
   - Hypertension portale  
