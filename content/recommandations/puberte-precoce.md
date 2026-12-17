@@ -143,41 +143,7 @@ Sécrétion de **stéroïdes sexuels** par une gonade autonome.
 
 ### Calculer la taille cible
 
-<div class="card-body card-util rounded-lg border mb-3" style="max-width: 280px" id="target-height">
-  <div class="form-group floating-label textfield-box form-ripple">
-    <label for="height-father">Taille du père (cm)</label>
-    <input class="form-control" id="height-father" type="number" min="120" max="220">
-  </div>
-  <div class="form-group floating-label textfield-box form-ripple">
-    <label for="height-mother">Taille de la mère (cm)</label>
-    <input class="form-control" id="height-mother" type="number" min="120" max="200">
-  </div>
-  <div class="form-group">
-    <p class="typography-overline text-black-secondary">Taille cible (cm)</p>
-    <output class="form-control text-black-secondary">Fille: <span id="height-female">Compléter les mesures</span></output>
-    <output class="form-control text-black-secondary">Garçon: <span id="height-male">Compléter les mesures</span></output>
-  </div>
-  <p class="typography-caption">Formule de la taille cible: <code>(taille père + taille mère ) / 2 - (6,5 si fille ou + 6,5 si garçon)</code>.</p>
-</div>
-<script>
-window.addEventListener('load', () => {
-  const fatherHeightElem = document.getElementById('height-father');
-  const motherHeightElem = document.getElementById('height-mother');
-  const resultFElem = document.getElementById('height-female');
-  const resultMElem = document.getElementById('height-male');
-  [...document.querySelectorAll('#target-height input[type="number"]')].forEach((elem) => { elem.addEventListener('input', () => calcTargetHeight() ) })
-  const calcTargetHeight = () => {
-    let heightMale = 0;
-    let heightFemale = 0;
-    if (fatherHeightElem.value > 0 && motherHeightElem.value > 0) {
-      heightMale = ((parseInt(fatherHeightElem.value, 10) + parseInt(motherHeightElem.value, 10)) / 2) + 6.5;
-      heightFemale = ((parseInt(fatherHeightElem.value, 10) + parseInt(motherHeightElem.value, 10)) / 2) - 6.5;
-      resultFElem.innerText = heightFemale;
-      resultMElem.innerText = heightMale;
-    }
-  }
-})
-</script>
+{{< scores/taille-cible >}}
 
 {{% /collapse %}}
 {{%collapse "Examens complémentaires" %}}
@@ -232,7 +198,7 @@ Des tests de provocation cutanée (Prick tests) sont réalisés au préalable.
 Les effets indésirables des analogues du GnRH disparaissent après quelques semaines ou relèvent de traitement symptomatique.
 
 {{% /collapse %}}
-{{%collapse "Surveillance de la puberté précoce" %}}
+{{%collapse "Suivi" %}}
 
 - Courbes de croissance
 - Activité physique soutenue en cas de surpoids

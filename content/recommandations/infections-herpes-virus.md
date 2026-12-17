@@ -234,7 +234,7 @@ Prise en charge urgente de la primo-infection herpétique oro-faciale:
 
 ### Récurrence d'herpès labial ou autre
 
-Abstention, voire, si débuté dans les 12 heures et avec une efficacité modeste: [aciclovir 5%](https://base-donnees-publique.medicaments.gouv.fr/medicament/62022480/extrait#tab-rcp) crème 1 application x 5/j pendant 5 à 10 jours (*Prescrire*)
+**Abstention**, voire, si débuté dans les 12 heures et avec une efficacité très modeste: [aciclovir 5%](https://base-donnees-publique.medicaments.gouv.fr/medicament/62022480/extrait#tab-rcp) crème 1 application x 5/j pendant 5 à 10 jours (*Prescrire*)
 {.alert .alert-info}
 
 > [!INFO]
@@ -328,6 +328,7 @@ Pour en savoir plus, les critères d'hospitalisation de la kératite herpétique
 {{% /collapse %}}
 {{%sources%}}
 
+- [Lin HS, et al. Interventions for treatment of herpes labialis (cold sores on the lips). Cochrane Database of Systematic Reviews. 2026.](https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD015216.pub2/full/fr)
 - Prescrire Redaction. Herpès labial chez un adulte. Premiers Choix Prescrire. Rev Prescrire. 2025.
 - [HAS, ANRS, CNS. Prise en charge thérapeutique du patient atteint d'herpès génital. 2024.](https://www.has-sante.fr/jcms/p_3562501/fr/prise-en-charge-therapeutique-du-patient-atteint-d-herpes-genital)
 - [CMIT. Infections à herpès virus du sujet immunocompétent. Item 168. ECN.Pilly. 2023. (PDF)](https://www.infectiologie.com/UserFiles/File/pilly-etudiant/items-edition-2023/pilly-2023-item-168.pdf)

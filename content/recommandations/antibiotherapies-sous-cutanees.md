@@ -35,6 +35,9 @@ Chapitres liés: [Perfadom]({{% relref "perfusions-domicile-perfadom.md" %}})
 {{%/article-summary%}}
 {{%collapse "Définition" %}}
 
+> [!INFO]
+> À connaître également: l'adaptation des antibiotiques en situation d'obésité: [AbxBMI](https://abxbmi.com/fr/).
+
 ### Abréviations
 
 IM

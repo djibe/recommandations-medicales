@@ -31,6 +31,9 @@ todo = "liens > flow > Kanban | design, update 2027"
 
 {{%/article-summary%}}
 
+> [!INFO]
+> À connaître également: l'adaptation des antibiotiques en situation d'obésité: [AbxBMI](https://abxbmi.com/fr/).
+
 *La présentation sera progressivement améliorée.*
 
 ## Adapter les posologies des antibiotiques à la fonction rénale chez l'adulte {.my-5}
@@ -152,7 +155,7 @@ todo = "liens > flow > Kanban | design, update 2027"
 
 {{%sources%}}
 
-- [Omedit Pays de la Loire. Adaptation des antibiotiques à la fonction rénale. v2.3. Avril 2026. (PDF)](https://www.omedit-paysdelaloire.fr/wp-content/uploads/2021/06/20260427_ATB-et-IR_version-ETS_V2.3.pdf)
+- [Omedit Pays de la Loire. Adaptation des antibiotiques à la fonction rénale. v2.3. Avril 2026. (PDF)](https://www.omedit-paysdelaloire.fr/bon-usage-des-produits-de-sante/medicaments/antibiotiques/antibiotiques-outils-de-bon-usage/)
 
 {{%/sources%}}
 

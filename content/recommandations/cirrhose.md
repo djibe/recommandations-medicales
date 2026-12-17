@@ -17,7 +17,7 @@ sctid = "19943007"
 icd10 = ["K74.6"]
 image = true
 imageSrc = "Volumineuse ascite et dilatation des veines collatérales signant une hypertension portale au cours d'une cirrhose décompensée. James Heilman, MD, CC BY-SA 3.0, via Wikimedia Commons"
-rank = "false"
+rank = "ok"
 writing = "ok"
 todo = "flow > Kanban"
 +++
@@ -214,7 +214,7 @@ Le **dépistage** de la cirrhose par **élastométrie** est recommandé chez les
 - Hommes buvant +50 unités d'alcool par semaine depuis plusieurs semaines
 - Femmes buvant +35 unités d'alcool par semaine depuis plusieurs semaines
 - Maladie hépatique du foie liée à l'alcool (MFLA)
-- MASLD avec fibrose hépatique avancée
+- MASLD, au diagnostic (ou NAFLD Fibrosis Score, Fibrotest, Fibromètre, ELF -- *AFEF*), puis tous les 1 à 3 ans (avis spécialisé)
 
 > -- *NICE 2023*
 

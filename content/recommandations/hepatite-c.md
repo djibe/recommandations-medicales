@@ -271,7 +271,7 @@ Contrôle de la charge virale VHC 12 à 24 semaines après la fin du traitement:
 La prise en charge de l'hépatite C est spécialisée lorsque les conditions d'accès aux soins le permettent, que les conditions de prise en charge en premier recours ne sont pas remplies (voir *Conditions du traitement...*) ou en cas de persistance d'une charge virale 12 semaines après la fin du traitement antiviral.
 
 {{% /collapse %}}
-{{% collapse "Suivi après hépatite C" %}}
+{{% collapse "Suivi" %}}
 
 ### Surveillance pendant le traitement
 
@@ -286,7 +286,7 @@ Le suivi après la guérison d'une hépatite C dépend de l'atteinte hépatique 
 - Mesures d'hépatoprotection à vie  
   [Arrêt de l'alcool]({{% relref "sevrage-alcool.md" %}}), {{< modal-btn modal-metabolique >}}syndrome métabolique{{< /modal-btn >}}, automédication.
 - Si cirrhose ou valeurs anormales avant traitement: [dépistage du CHC]({{% relref "carcinome-hepatocellulaire.md" %}})
-  Valeurs anormales signes d'hépatopathie avancée: élastographie hépatique ≥ 10 kPa, Fibrotest® > 0,58 ou Fibromètre® > 0,78.
+  Valeurs anormales devant faire dépister le CHC: élastographie hépatique ≥ 10 kPa, Fibrotest® > 0,58 ou Fibromètre® > 0,78.
 
 En l'absence de ces facteurs de risque et de toute comorbidité hépatique (alcool, {{< modal-btn modal-metabolique >}}syndrome métabolique{{< /modal-btn >}}, co-infection VHB, hypertension portale), le patient ne nécessite pas de surveillance particulière. (*AFEF 2020*)
 

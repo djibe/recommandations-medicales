@@ -66,7 +66,7 @@ SFC
 L'hypotension orthostatique devrait être mesurée:
 
 - Au diagnostic d'hypertension artérielle
-- À chaque consultation (régulièrement) chez le sujet à risque:
+- À chaque consultation (régulièrement) chez le **sujet à risque**:
   - **Sujet âgé** (+65 ans)
   - [Diabète](/tags/diabete/)
   - Maladie neurologie dégénérative: [Parkinson]({{% relref "maladie-parkinson.md" %}}), démence
@@ -83,6 +83,7 @@ Signes et symptômes à rechercher lorsqu'une hypotension orthostatique est susp
 
 ### Interrogatoire
 
+- **Facteurs de risque:** +65 ans, antihypertenseurs, Parkinson, diabète, insuffisance rénale
 - Antécédents  
   [Hypertension artérielle]({{% relref "hypertension-arterielle.md" %}}), [diabète](/tags/diabete/), [maladie de Parkinson]({{% relref "maladie-parkinson.md" %}}), [maladie cardiovasculaire](/tags/risque-cardiovasculaire/).
 - **Traitements en cours**  
@@ -178,6 +179,7 @@ graph TB
 {{% /collapse %}}
 {{%sources%}}
 
+- [Omerovic A, et al. État des lieux du dépistage et de la prise en charge de l'hypotension orthostatique dans une population gériatrique. Le Pharmacien Clinicien. 2026.](https://www.sciencedirect.com/science/article/abs/pii/S2772953226004119)
 - [McEvoy J, et al, ESC Scientific Document Group. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension: Developed by the task force on the management of elevated blood pressure and hypertension of the European Society of Cardiology (ESC) and endorsed by the European Society of Endocrinology (ESE) and the European Stroke Organisation (ESO). European Heart Journal. 2024.](https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehae178/7741010)
 - {{< references/esh-2023 >}}
 - {{< references/esc-hta >}}

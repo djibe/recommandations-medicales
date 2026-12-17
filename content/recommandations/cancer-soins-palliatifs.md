@@ -75,6 +75,8 @@ Ne pas utiliser:
 
 ### Bibliographie en attente
 
+- SGU: <https://www.afsos.org/fiche-referentiel/syndrome-genito-urinaire-feminin/>
+- Constipation: <https://www.afsos.org/fiche-referentiel/constipation-en-oncologie/>
 - [INCa](https://www.cancer.fr/professionnels-de-sante/recommandations-et-aide-a-la-pratique/medicaments-anticancereux/prevention-suivi-et-gestion-des-effets-indesirables/referentiels-medicament-anticancereux)
 - [Onco Paca-Corse. Soins palliatifs précoces et prise en charge de la douleur pour un cancer de mauvais pronostic. 2023. (PDF)](https://www.oncopacacorse.org/sites/default/files/guide-bonnes-pratiques-soins_palliatifs_precoces-juin2023.pdf)
 

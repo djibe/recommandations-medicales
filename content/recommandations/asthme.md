@@ -590,6 +590,7 @@ graph TB
 
 {{< video poster="https://splf.fr/wp-content/uploads/2021/11/Webinaire-2021-12-06-1300-500.jpg" mp4="https://dts.podtrac.com/redirect.mp4/docs.splf.fr/videos/Webinaires/2021/Webinaire-asthme-2021-12-09.mp4" description="Mise à jour des recommandations 2021 pour la prise en charge des patients asthmatiques adultes (SPLF)" >}}
 
+- [Hequet R, et al. PED-ASTHMACORT : évaluation de l'exposition et de la pertinence de la prescription des corticoïdes généraux chez des enfants asthmatiques - étude observationnelle, prospective, monocentrique. Perfectionnement en Pédiatrie. 2026.](https://www.sciencedirect.com/science/article/abs/pii/S2588932X26001890)
 - [Drummond D, et al. Recommandations de la SP2A (Société pédiatrique de pneumologie et d'allergologie) pour la prise en charge de l'asthme de l'enfant de 6 à 12 ans - Prise en charge thérapeutique et adaptation du traitement de fond. Rev Mal Respir. 2024.](https://www.sciencedirect.com/science/article/pii/S0761842524002444)
 - [GINA. Global strategy for the asthma management and prevention. 2024.](https://ginasthma.org/archived-reports/)
 - [Collège des Enseignants de Pneumologie (CEP). Hypersensibilité et allergies respiratoires chez l'adulte. Asthme, rhinite. Item 188. 2023.](https://cep.splf.fr/8eme-edition-du-referentiel-du-college-des-enseignants-de-pneumologie-cep-pour-la-preparation-des-epreuves-dematerialisees-nationales-edn/)
