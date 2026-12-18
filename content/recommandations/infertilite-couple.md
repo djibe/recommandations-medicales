@@ -3,15 +3,15 @@ id = "0192fd62-5e36-7d55-8542-236d0ad0c8a2"
 title = "Infertilité du couple"
 titleSeo = "Infertilité du couple"
 prefix = "l'"
-description = "Recommandations pour la prise en charge de l'infertilité du couple. Bilan après 12 mois examen clinique, bilan hormonal FSH, échographie pelvienne, spermogramme"
+description = "Recommandations pour le diagnostic et la prise en charge de l'infertilité du couple. Bilan après 12 mois bilan hormonal FSH, échographie pelvienne, spermogramme"
 synonyms = []
 auteurs = ["Jean-Baptiste FRON"]
 date = "2023-09-28T16:02:04+02:00"
 publishdate = "2023-10-02"
-lastmod = "2024-03-15"
+lastmod = "2026-12-18"
 specialites = ["gynécologie-obstétrique", "urologie"]
-annees = "2023"
-sources = ["CNGOF", "ESHRE", "AFU"]
+annees = "2026"
+sources = ["HAS", "CNGOF", "ESHRE", "AFU"]
 tags = ["cancer", "coeliaque", "douleur pelvienne", "infertilité", "vaccin"]
 english = ["Infertility"]
 sctid = "8619003"
@@ -19,26 +19,25 @@ icd10 = ["N97", "N97.9", "N46"]
 image = true
 imageSrc = "L'infertilité du couple. vectorjuice / Freepik"
 rank = "ok"
-writing = "false"
-todo = "relecture demandée, update 2027"
+writing = "ok"
+todo = "update 2027"
 chart = true
 flowchart = true
 +++
 
 {{%article-summary%}}
 
-- L'infertilité est définie comme l'absence de grossesse après plus de 12 mois de rapports sexuels réguliers sans contraception. Le bilan est débuté dès 6 mois chez la femme à partir de 35 ans
-- Les facteurs pronostiques principaux chez la femme: âge, poids et tabagisme
+- L'infertilité est définie comme l'absence de grossesse après plus de 12 mois de rapports sexuels réguliers sans contraception. Le bilan est souvent débuté dès 6 mois (femme +35 ans, homme +45 ans, pathologie à risque)
 - L'examen clinique avec un interrogatoire exhaustif concerne l'homme et la femme et recherche d'autres facteurs de risque (pathologie pelvienne, infections génito-urinaires, traitement gonadotoxique ...)
-- Le bilan d'infertilité de la femme comporte: TSH, sérologies IST, prélèvement vaginal, échographie pelvienne endovaginale 3D à J2-J3, AMH si AMP. Si {{< modal-btn modal-reserve-ovarienne >}}signe de baisse de la réserve ovarienne{{< /modal-btn >}}: bilan hormonal FSH, LH, œstradiol, AMH
-- Bilan d'infertilité de l'homme: sérologies IST, spermogramme, spermocytogramme et spermoculture
-- La prise en charge de l'infertilité associe des mesures hygiéno-diététique comme l'arrêt du tabac (voir *Traitement*), un régime méditerranéen et un suivi spécialisé dans un centre d'**Assistance Médicale à la Procréation** (AMP, [annuaire](https://www.procreation-medicale.fr/les-centres-autorises/))
+- Le bilan d'infertilité de la femme comporte: TSH, bilan hormonaux, sérologies IST, prélèvement vaginal, échographie pelvienne
+- Le bilan d'infertilité de l'homme comprend: spermogramme, sérologies IST et bilans complémentaires en cas d'anomalies cliniques ou biologiques
+- La prise en charge de l'infertilité associe des mesures hygiéno-diététique avec l'arrêt du tabac, un régime méditerranéen et un suivi spécialisé dans un centre d'Assistance Médicale à la Procréation (AMP, [annuaire](https://www.procreation-medicale.fr/les-centres-autorises/))
 
 {{%/article-summary%}}
 {{%collapse "Définitions" %}}
 
 Infertilité (ou infécondité)
-: Selon l'*OMS*: absence de grossesse après plus de 12 mois de rapports sexuels réguliers sans contraception. Elle est primaire ou secondaire selon la survenue antérieure de grossesse dans le couple.
+: Selon l'*OMS 2010*: absence de grossesse après plus de 12 mois de rapports sexuels réguliers sans contraception. Elle est primaire ou secondaire selon la survenue antérieure de grossesse dans le couple.
 : Elle est dite **inexpliquée** en cas de bilan normal du couple avant 40 ans.
 : Facteurs pronostiques principaux chez la femme: âge, poids (IMC > 35 divise par 2 à 4), tabagisme (dose-dépendant).
 : Un couple sur 5 consulte pour infertilité.
@@ -79,8 +78,14 @@ ESHRE
 GEU
 : grossesse extra-utérine
 
+HAS
+: Haute Autorité de Santé
+
 HSG
 : hystérosalpingographie
+
+HyFoSy
+: hystéro-salpingo-sonographie-mousse
 
 ICSI
 : injection intracytoplasmique de spermatozoïde
@@ -93,11 +98,11 @@ SALF
 
 La fertilité est maximale avant 25 ans, diminue dès 31 ans, chute après 35 ans, dépasse 50 % à partir de 40 ans et devient quasi nulle à 45 ans (où la grossesse devient à très haut risque).
 
-En *AMP* les chances de grossesse avec naissance vivante sont très diminuées à partir de 40 ans et quasi nulles à partir de 43 ans. L'Assurance Maladie prend en charge l'AMP (IU, FIV et transferts d'embryons) jusqu'à 44 ans.
+En *AMP* les chances de grossesse avec naissance vivante sont très diminuées à partir de 40 ans et quasi nulles à partir de 43 ans. L'Assurance Maladie prend en charge l'AMP (IU, FIV et transferts d'embryons) jusqu'à 44 ans chez la femme et 60 ans chez l'homme.
 
 Chaque femme a une réserve ovarienne différente, maximale à la naissance.
 
-Les marqueurs de **réserve ovarienne** sont: âge de la patiente, FSH et E2, AMH et compte des follicules antraux.
+Les marqueurs de **réserve ovarienne** sont: l'âge de la patiente, FSH et E2, AMH et le compte des follicules antraux.
 
 {{< figure-chart title="Taux d'accouchement par ponction en FIV (ICSI) en intraconjugal selon l'âge de la femme à la ponction en 2022 (Tableaux AMP15 et AMP23). Dr JB Fron d'après [Agence de la Biomédecine](https://rams.agence-biomedecine.fr/2023/amp-dpi/principaux-chiffres-de-l-activite)" >}}
 
@@ -115,7 +120,7 @@ const chartOptions1 = {
     type: 'column',
     data: [17.7, 17.3, 13.7, 10.1, 6.5, 1.5]
   }],
-  title: { text: 'Taux d’accouchement par ponction en FIV (ICSI et hors ICSI) selon l’âge de la femme' },
+  title: { text: 'Taux d’accouchement par ponction en FIV selon l’âge de la femme' },
   xaxis: { categories: ['< 30', '30-34', '35-37', '38-39', '40-42', '≥ 43'] },
   yaxis: [
     {
@@ -133,6 +138,10 @@ const chartOptions1 = {
       { formatter: function(value) { return `${value} %`; }}
     ] },
   dataLabels: {
+    enabled: true,
+    style: {
+      colors: ['#57595c'] // or an array per series
+    },
     formatter: function(value) { return `${value} %`; }
   }
 }
@@ -153,6 +162,7 @@ L'examen clinique concerne chaque membre du couple.
 
 ### Interrogatoire
 
+- Âge des partenaires
 - Comorbidités: diabète, épilepsie, maladie auto-immune
 - Antécédents gynécologiques  
   Gestité, parité, [SOPK]({{% relref "syndrome-ovaires-polykystiques-sopk.md" %}})/SOMP, hyperprolactinémie, [aménorrhée]({{% relref "amenorrhee.md" %}}), infections génitales dont IST, [salpingite]({{% relref "infections-genitales-hautes.md" %}}), [endométriose]({{% relref "endometriose.md" %}}), [IVG]({{% relref "interruption-volontaire-grossesse.md" %}}), [GEU]({{% relref "grossesse-extra-uterine.md" %}}), chirurgies pelviennes ([appendicectomie]({{% relref "appendicite-aigue.md" %}}), myomectomie).
@@ -161,6 +171,7 @@ L'examen clinique concerne chaque membre du couple.
 - Antécédents familiaux (consanguinité, hypofertilité, médicaments pendant la grossesse, thrombophilie, [ménopause précoce]({{% relref "insuffisance-ovarienne-prematuree.md" %}}), mucoviscidose)
 - Traitements en cours
 - Toxiques: [alcool]({{% relref "sevrage-alcool.md" %}}), [tabac]({{% relref "arret-tabac.md" %}}) (consommation, paquets-années), cannabis, autres
+- Profession, travail de nuit ou posté
 - Activité physique
 - Régime alimentaire, dépister un TCA ({{< modal-btn modal-scoff >}}questionnaire SCOFF{{< /modal-btn >}}) (*HAS/FFAB 2019*)
 - Suivi gynécologique, dernier frottis cervico-vaginal
@@ -169,7 +180,7 @@ L'examen clinique concerne chaque membre du couple.
 - **Signes de baisse de la réserve ovarienne**
   {{< clinique/reserve-ovarienne >}}
 - Symptômes: dysménorrhée, douleurs pelviennes
-- Fréquence et distribution sur le cycle des rapports sexuels (fenêtre ovulatoire, troubles relationnels)
+- Fréquence et distribution des rapports sur le cycle des rapports sexuels (fenêtre ovulatoire, troubles relationnels)
 - Troubles sexuels: dyspareunie, [dysfonction érectile]({{% relref "dysfonction-erectile.md" %}}) ou sexuelle ([éjaculation prématurée]({{% relref "ejaculation-prematuree.md" %}}) ...)
 - Situation de précarité, vulnérabilité
 - Vaccinations
@@ -177,14 +188,16 @@ L'examen clinique concerne chaque membre du couple.
 ### Examen clinique
 
 - Poids et variations, taille, IMC
-- Pression artérielle
-- Femme
+- Tour de taille
+- Pression artérielle, fréquence cardiaque
+- Chez la femme:
   - Signes d'hyperandrogénie  
     {{< clinique/hyperandrogenie >}}.
   - Examen des seins, galactorrhée
   - Examen gynécologique (spéculum, toucher vaginal)
-- Homme
-  - Hypogonadisme: pilosité, [gynécomastie]({{% relref "gynecomastie.md" %}})
+- Chez l'homme:
+  - Orifices herniaires
+  - Hypogonadisme: musculature, pilosité, [gynécomastie]({{% relref "gynecomastie.md" %}})
   - L'examen physique par un urologue ou andrologue: hypospadias, varicocèle, verge, volume testiculaire et consistance, épididyme, canaux déférents
 
 {{% /collapse %}}
@@ -192,40 +205,49 @@ L'examen clinique concerne chaque membre du couple.
 
 > << Aucune exploration invasive ne doit avoir lieu tant que les investigations de base, moins invasives, n'ont pas été réalisées >>. -- *CNGOF 2010*
 
-L'*OMS* préconise le bilan **à partir du stade d'infertilité** (12 mois de rapports réguliers sans contraception). Les *CNGOF*, *ABM/CMG* dès ==6 mois après 35 ans== et 12 mois avant 35 ans.
+Le bilan est recommandé **à partir du stade d'infertilité** (12 mois de rapports réguliers sans contraception) sauf:
 
-Évaluation selon les facteurs de risque chez la femme après **35 ans** ou en cas de facteur spécifique (traitement gonadotoxique, salpingite, ou de l'homme: cryptorchidie, épididymite, torsion aiguë du cordon spermatique, traumatisme testiculaire, cure de hernie inguinale dans l'enfance, monorchidie, varicocèle).
+- après 35 ans chez la femme et 45 ans chez l'homme  
+  Réaliser le bilan dès ==**6 mois**== sans grossesse (ou en cas de situation à risque d'hypofertilité -- *HAS*, *CNGOF*, *ABM/CMG*)
+- en cas d'**âge limite pour l'AMP**: adresser sans délai en AMP
+
+Évaluation selon les facteurs de risque chez la femme après **35 ans**  ou en cas de **facteur spécifique** (traitement gonadotoxique, salpingite, ou de l'homme: cryptorchidie, épididymite, torsion aiguë du cordon spermatique, traumatisme testiculaire, cure de hernie inguinale dans l'enfance, monorchidie, varicocèle).
 
 ### Bilan de l'infertilité chez la femme
 
 - [TSH](/tags/tsh/)
-- Sérologies [VIH]({{% relref "vih-sida.md" %}}), [VHB]({{% relref "hepatite-b.md" %}}), [VHC]({{% relref "hepatite-c.md" %}}), [syphilis]({{% relref "syphilis.md" %}}), rubéole, toxoplasmose ± [varicelle]({{% relref "varicelle.md" %}})
-- Prélèvement vaginal
+- Progestérone à J22-J23  
+  Confirmation de l'ovulation si > 3 ng/mL. Répéter à J7 si < 3 ng/mL.
+- À J2-J4 du cycle: œstradiol, LH, FSH
+- Si hyperandrogénie: testostérone, 17-OHP à J2-J4
+- Si aménorrhée ou cycles irréguliers: hCG, prolactine
+- Si AMP envisagée: AMH
+- En cas de symptômes de [maladie cœliaque]({{% relref "maladie-coeliaque.md" %}}): IgA totales, IgA anti-transglutaminase
+- Sérologies [VIH]({{% relref "vih-sida.md" %}}), [VHB]({{% relref "hepatite-b.md" %}}), [VHC]({{% relref "hepatite-c.md" %}}), [syphilis]({{% relref "syphilis.md" %}}), rubéole, toxoplasmose, ± [varicelle]({{% relref "varicelle.md" %}}), ± [sérologie *Chlamydia*]({{% relref "chlamydia-trachomatis.md" %}})
+- Prélèvement vaginal avec PCR
 - Échographie pelvienne endo-vaginale 3D à J2-J3
-- Si {{< modal-btn modal-reserve-ovarienne >}}signe de baisse de la réserve ovarienne{{< /modal-btn >}}: bilan hormonal (à J3 du cycle): **FSH**, LH, œstradiol, AMH
-- **Si AMP** (à J3 du cycle): FSH, LH, œstradiol, TSH, prolactine (*ABM/CMG*)
-- [Sérologie cœliaque]({{% relref "maladie-coeliaque.md" %}}): IgA totales, IgA anti-transglutaminase (*ESsCD*)
-- Considérer: [sérologie *Chlamydia*]({{% relref "chlamydia-trachomatis.md" %}})
+- Hystérosalpingographie (HSG) ou hystéro-salpingo-sonographie-mousse (HyFoSy) en première partie de cycle
 - Suspicion de pathologie tubo-pelvienne (GEU, appendicite compliquée, chirurgie pelvienne, maladie inflammatoire pelvienne, endométriose, *Chlamydia* ou hydrosalpynx):
-  - Hystérosalpingographie (HSG) ou hystérosonographie en première partie de cycle  
-    En première intention selon *CNGOF 2010*.
   - Cœlioscopie
 - Suspicion d'anomalie endo-cavitaire: hystéroscopie
-- Bilan normal avant 30 ans: proposer cœlioscopie
+- Bilan normal avant 30 ans: proposer une cœlioscopie
 
+**NB.** J1 = 1^er^ jour des règles.  
 En cas de découverte d'endométriose minime à légère, l'infertilité n'est plus décrite comme *inexpliquée*.
 
-> Les tests non cités ci-dessus (ex. test post-coïtal, prolactine) ne sont pas recommandés en dehors d'une prescription par un centre spécialisé.
+> [!WARNING]
+> Les tests non cités ci-dessus (ex. test post-coïtal) ne sont pas recommandés en dehors d'une prescription par un centre spécialisé.
 
 ### Bilan de l'infertilité chez l'homme
 
 Bilan à la recherche d'une cause d'infertilité masculine:
 
-- Sérologies VIH, VHB, VHC, syphilis
-- Spermogramme, spermocytogramme et spermoculture  
-  Après 2-7 jours d'abstinence (*AFU/SALF*), dans un laboratoire expérimenté. En cas de résultat < 5^e^ percentile, nouvel examen à 3 mois.
+- Spermogramme de moins d'un an  
+  Après 2-7 jours d'abstinence (*AFU/SALF*), dans un laboratoire expérimenté. En cas de résultat < 5^e^ percentile, nouveau spermogramme à 3 mois.
+- En cas de symptômes de maladie cœliaque: IgA totales, IgA anti-transglutaminase
+- Troubles sexuels, hypogonadisme, gynécomastie, anomalie du spermogramme: testostérone totale, LH, FSH, estradiol, prolactine (le matin entre 8 et 11h)
 - Anomalie du spermogramme, pathologie testiculaire suspectée ou bilan du couple normal: échographie testiculaire
-- Hypogonadisme, anomalie du spermogramme, troubles sexuels: FSH et testostérone libre entre 8 et 11h
+- Sérologies VIH, VHB, VHC, syphilis
 
 Consultation d'andrologie en cas d'anomalie du spermogramme.
 
@@ -236,7 +258,7 @@ Consultation d'andrologie en cas d'anomalie du spermogramme.
 > << Il est donc recommandé de ne pas proposer de prise en charge médicale d'infécondité à une patiente au-delà de 45 ans >>. -- *CNGOF 2010* (évolution depuis les 43 ans du texte original)
 > << Il est recommandé de discuter au cas par cas la prise en charge de l'homme infécond à partir de l'âge de 60 ans >>. -- *CNGOF 2010*
 
-Informer sur la chute de la fertilité liée à l'âge.
+**Informer** sur la chute de la fertilité liée à l'âge.
 
 La prise en charge spécialisée de l'infertilité après un an relève du centre d'**Assistance Médicale à la Procréation** (AMP, [annuaire](https://www.procreation-medicale.fr/les-centres-autorises/)).
 
@@ -269,17 +291,18 @@ En centre spécialisé, différents traitements sont possibles: citrate de clomi
 {{% /collapse %}}
 {{% collapse "Prise en charge de l'infertilité du couple" "show" %}}
 
-{{< mermaid title="Prise en charge de l'infertilité du couple. Drs Alaedine Benani et JB Fron d'après CNGOF et ESHRE 2023, AFU">}}
+{{< mermaid title="Prise en charge de l'infertilité du couple. Drs Alaedine Benani et JB Fron d'après HAS, CNGOF, ESHRE, AFU">}}
 graph TB
-  diagnostic("<b>Infertilité</b><br>—<br>Absence de grossesse<br>pendant 12 mois<br>(6 mois si F +35 ans)") --> clinique("<b>Clinique</b><br>—<br>- Antécédents<br>- Traitements, toxiques<br>- Mode de vie<br>-Ancienneté<br>- Cycles, rapports<br>- Symptômes<br>- Examen clinique") -- Homme --> bilan("<b>Bilan de l'homme</b><br>—<br>- Sérologies IST<br>- Spermogramme avec<br>spermocytogramme<br>et spermoculture<br>- Selon comorbidités: hormones,<br>échographie testiculaire") --> AMP("Centre d'Assistance Médicale<br>à la Procréation (AMP)")
-    bilan -- Spermogramme anormal --> andrologue("Échographie testiculaire<br>et andrologue") -.-> AMP
+  diagnostic("<b>Infertilité</b><br>—<br>Absence de grossesse<br>pendant 12 mois<br>6 mois si: F +35 | H +45 ans,<br>situation hypofertilité") --> clinique("<b>Clinique</b><br>—<br>- Antécédents<br>- Traitements, toxiques<br>- Mode de vie<br>-Ancienneté<br>- Cycles, rapports<br>- Symptômes<br>- Examen clinique") -- Homme --> bilan("<b>Bilan de l'homme</b><br>—<br>- Spermogramme<br>- Sérologies IST<br>- Selon comorbidités: hormones") --> AMP("Centre d'Assistance Médicale<br>à la Procréation (AMP)")
+    bilan -- Spermogramme anormal --> andrologue("Hormones,<br>échographie testiculaire<br>et andrologue") -.-> AMP
   style diagnostic stroke:#4150f5, stroke-width:1px
-    clinique -- Femme --> bilanFemme("<b>Bilan de la femme</b><br>—<br>- TSH<br>- Sérologies IST voire autres<br>- Prélèvement vaginal<br>- Échographie pelvienne<br>endo-vaginale 3D à J2-J3<br>- AMH si AMP<br>- Selon critères: hormones") --> AMP
+    clinique -- Femme --> bilanFemme("<b>Bilan de la femme</b><br>—<br>- TSH<br>- Progestérone J22-J23<br>J3: E2, LH, FSH<br>- Sérologies IST<br>- Prélèvement vaginal<br>- Échographie pelvienne<br>endo-vaginale 3D à J2-J3<br>- AMH si AMP<br>- Hyperandrogénie: testo, 17-OHP à J3"<br>- Aménorrhée, cycles irrég.: hCG, prolactine) --> AMP
 {{< /mermaid >}}
 
 {{% /collapse %}}
 {{%sources%}}
 
+- [HAS. Santé sexuelle et reproductive - Volet 2. Infertilité : exploration en première intention. 2026.](https://www.has-sante.fr/jcms/p_3632767/fr/sante-sexuelle-et-reproductive-fertilite-et-sante-globale-exploration-d-une-infertilite-consultation-preconceptionnelle)
 - [Collège de la médecine générale, Agence de la Biomédecine. Accompagner nos patients dans les étapes du parcours AMP. 2026. (PDF)](https://www.cmg.fr/wp-content/uploads/2026/05/EtapesduparcoursAMP2026.pdf) (CMG)
 - [Al-Toma A, et al. European Society for the Study of Coeliac Disease 2025 Updated Guidelines on the Diagnosis and Management of Coeliac Disease in Adults. Part 1: Diagnostic Approach. United European Gastroenterol J. 2025.](https://onlinelibrary.wiley.com/doi/10.1002/ueg2.70119)
 - [Sonigo C, et al. Prise en charge de première intention du couple infertile: Mise à jour des RPC 2010 du CNGOF [First line management of infertile couple. Guidelines for Clinical Practice of the French College of Obstetricians and Gynecologists 2022.]. Gynecol Obstet Fertil Senol. 2024.](https://www.sciencedirect.com/science/article/abs/pii/S2468718924000370)
